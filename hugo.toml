@@ -50,10 +50,6 @@ Content = "这一切都是命运石之门的选择！"
 name = "github"
 url = "https://github.com/16bh"
 
-[[params.socialIcons]]
-name = "rss"
-url = "https://16bh.github.io/index.xml"
-
 [params.assets]
 disableHLJS = false
 disableFingerprinting = true
