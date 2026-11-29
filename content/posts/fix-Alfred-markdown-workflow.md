@@ -1,10 +1,10 @@
 ---
 title: "markdown图片链接生成的Alfred脚本微调整"
 date: 2016-07-08T12:04:14+08:00
-slug: "fix-Alfred-markdown-workflow"
 categories: ["Software"]
 tags: ["Markdown", "alfred"]
 summary: "注意：这是一篇过时的文章，博客的图片上传有更好的实践方式，见此文 github上有个天才作者，开发了一个方便的图片上传实用工具，可以方便、快速地在截图之后通过脚本把图片上传到七牛云然后得到一个图片链接 作者加入的这样的设"
+slug: "fix-alfred-markdown-workflow"
 ---
 
 > 注意：这是一篇过时的文章，博客的图片上传有更好的实践方式，见[此文](/2018/10/15/a-cool-way-to-blog-by-hexo-and-typora/)

@@ -1,10 +1,10 @@
 ---
 title: "XML报错:XML declaration allowed only at the start of the document"
 date: 2016-07-20T11:01:15+08:00
-slug: "xml-error-XML-declaration-allowed-only-at-the-start-of-the-document"
 categories: ["It"]
 tags: ["XML", "排错"]
 summary: "错误信息: Warning: simplexml_load_string(): Entity: line 1: parser error : XML declaration allowed only at the sta"
+slug: "xml-error-xml-declaration-allowed-only-at-the-start-of-the-document"
 ---
 
 >错误信息:

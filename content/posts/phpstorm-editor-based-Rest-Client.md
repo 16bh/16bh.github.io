@@ -1,12 +1,12 @@
 ---
 title: "phpstorm可编辑的Rest客户端"
 date: 2018-05-07T17:51:59+08:00
-slug: "phpstorm-editor-based-Rest-Client"
 categories: ["Software"]
 tags: ["PhpStorm", "API"]
 ShowToc: true
 comments: true
 summary: "看了一篇文章快速测试 API 接口的新技能,说的是IDEA自带了Rest客户端，可以模拟接口请求 我就看看phpstorm能不能用的上 结果当然用的上啦n(*≧▽≦*)n 基本上，postman能实现的功能这里都可以搞定"
+slug: "phpstorm-editor-based-rest-client"
 ---
 
 看了一篇文章[快速测试 API 接口的新技能](https://toutiao.io/k/6tokkp),说的是IDEA自带了Rest客户端，可以模拟接口请求
