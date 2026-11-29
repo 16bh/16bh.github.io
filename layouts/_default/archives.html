@@ -28,7 +28,7 @@
     <sup class="archive-count">&nbsp;{{ len .Pages }}</sup>
   </h2>
   {{- range .Pages.GroupByDate "01" }}
-  {{- $month := replace .Key "01" "1" }}
+  {{- $month := strings.TrimLeft "0" .Key }}
   <div class="archive-month">
     <h3 class="archive-month-header" id="{{ $year }}-{{ $month }}">
       <a class="archive-header-link" href="#{{ $year }}-{{ $month }}">{{ $month }} 月</a>

@@ -19,30 +19,30 @@ posts = "/:year/:month/:day/:filename/"
 [outputs]
 home = ["HTML", "RSS", "JSON"]
 
-# 顶部导航：首页 / 归档 / 分类 / 标签 / 搜索
+# 顶部导航：首页（即时间归档）/ 分类 / 标签 / 搜索 / GitHub
 [[menu.main]]
 name = "首页"
 url = "/"
 weight = 10
 
 [[menu.main]]
-name = "归档"
-url = "/archives/"
-weight = 20
-
-[[menu.main]]
 name = "分类"
 url = "/categories/"
-weight = 30
+weight = 20
 
 [[menu.main]]
 name = "标签"
 url = "/tags/"
-weight = 40
+weight = 30
 
 [[menu.main]]
 name = "搜索"
 url = "/search/"
+weight = 40
+
+[[menu.main]]
+name = "GitHub"
+url = "https://github.com/16bh"
 weight = 50
 
 [params]
@@ -79,6 +79,7 @@ Content = "这一切都是命运石之门的选择！"
 [[params.socialIcons]]
 name = "github"
 url = "https://github.com/16bh"
+
 
 [params.assets]
 disableHLJS = false
