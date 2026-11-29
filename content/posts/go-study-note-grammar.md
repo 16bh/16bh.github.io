@@ -256,3 +256,82 @@ v := <-ch  // 从 ch 接收，并且赋值给 v
 - [官网tutorial](https://tour.go-zh.org/list)
 - [《Go语言学习笔记》，雨痕著](https://github.com/qyuhen/book)
 - [王垠：对Go语言的综合评价](http://www.yinwang.org/blog-cn/2014/04/18/golang)
+
+## 补充：几处会直接编译不过的地方
+
+### `strings.Join` 的第二个参数必须是 string
+
+原文示例写成 `strings.Join(s, '_')`，这行**编译不过**：
+
+```
+cannot use '_' (untyped rune constant 95) as string value in argument to strings.Join
+```
+
+单引号在 Go 里表示 rune（字符），双引号才是字符串。正确写法：
+
+```go
+strings.Join(s, "_")
+```
+
+如果确实拿一个 rune 当分隔符，得显式转换：`strings.Join(s, string('/'))`。这一点在新手代码里非常常见，因为 PHP/JS 里单双引号等价，肌肉记忆会带错。
+
+### `switch` 不需要 `break`，但 `fallthrough` 是另一回事
+
+原文说“Go 的 switch 每个 case 结束后会自动 break”，这是对的，也是 Go 相对 C/Java 最大的省事之处。但要注意反向的坑：**如果真想让上一个 case 继续往下执行，得显式写 `fallthrough`**，而且 `fallthrough` 只能用在 case 的最后一行、不能带条件。
+
+```go
+switch n {
+case 1:
+    fmt.Println("one")
+    fallthrough          // 会继续执行 case 2 的语句
+case 2:
+    fmt.Println("two")
+}
+```
+
+另外 Go 的 `switch` 可以不带表达式（等价于 `switch true`），这时每个 case 就是一个布尔条件，比一长串 `if/else if` 清爽得多。
+
+### `defer` 的求值时机
+
+原文提到 `defer` 在函数返回前执行，但漏了更关键的一半：**参数在 `defer` 语句出现的那一刻就求值了**，只是函数调用推迟。
+
+```go
+func f() {
+    i := 0
+    defer fmt.Println("defer:", i)  // 这里 i 已经确定是 0
+    i = 100
+    fmt.Println("now:", i)          // 输出 now: 100
+}
+// 输出：
+// now: 100
+// defer: 0
+```
+
+要延迟读取变量值，得用闭包：`defer func() { fmt.Println(i) }()`。这个区别决定了“`defer` 关文件/释放锁时到底关的是哪个对象”，尤其是循环里的 `defer`。
+
+### 循环里的 `defer` 与变量捕获
+
+```go
+for _, f := range files {
+    fp, err := os.Open(f)
+    if err != nil { return err }
+    defer fp.Close()      // 全部在函数结束时才关，文件句柄会一直占着
+}
+```
+
+大循环里这样写会耗尽文件描述符。应该把循环体抽成独立函数，让 `defer` 每次函数返回时就执行。顺带一提：**Go 1.22 起 `for` 循环变量每轮都是新变量**，之前那种“循环里起 goroutine 全都捕获到最后一个值”的经典 bug 已经不会发生了，但如果你读的是老代码或老教程，仍然要留意这个差异。
+
+### `map` 的遍历顺序是随机的
+
+原文列了 map 的用法但没提这点：Go 故意让 `range map` 的每次顺序不同，防止程序依赖顺序。需要有序输出必须自己排序：
+
+```go
+keys := make([]string, 0, len(m))
+for k := range m { keys = append(keys, k) }
+sort.Strings(keys)
+for _, k := range keys { fmt.Println(k, m[k]) }
+```
+
+Go 1.21 起也可以用 `slices.Sorted(maps.Keys(m))` 一行搞定。
+
+*本文整理于 2016 年，示例基于 Go 1.6/1.7。上述补充按 Go 1.21+ 的现状书写。*

@@ -82,3 +82,33 @@ echo $config->application->directory;
 ```
 
 
+
+## 补充：几个配置项在今天的行为
+
+### `yaf.environ` 决定读哪一份配置
+
+原文提到配置文件按环境分组（`application.ini` 里的 `[product]`、`[develop]` 段），但没强调这个开关的作用：`yaf.environ` 的值就是 Yaf 去 ini 文件里找的那个 section 名。
+
+```ini
+; application.ini
+[product : common]
+; 生产环境覆盖项
+
+[develop : common]
+yaf.debug = 1
+```
+
+`yaf.environ=develop` 时会先读 `common` 再读到 `develop`，同名键后者覆盖前者。**这个开关的值写错不会报错**，Yaf 会静默用空配置启动，表现是“所有自定义配置都拿不到”——排查这类问题时先 `php -i | grep yaf.environ` 确认值。
+
+### `yaf.use_namespace` 在 3.x 已废弃
+
+2.x 时代靠 `yaf.use_namespace=1` 切到命名空间风格的类名（`Yaf\Application`）。3.x 默认就是命名空间风格，这个配置项被移除，**如果 ini 里还留着它会输出“Unknown configuration directive”警告**。升级时把这一行删掉即可，代码不用改。
+
+### 两个容易配错的值
+
+| 配置 | 容易错在哪 |
+|---|---|
+| `application.directory` | 必须是**绝对路径**，写相对路径 Yaf 在 CLI 下能跑、在 PHP-FPM 下会因工作目录不同而失败 |
+| `application.dispatcher.throwException` | 原文若设成 `false`，控制器不存在时页面直接白屏；开发阶段应设 `true`，错误会变成带堆栈的异常 |
+
+*本文整理于 2017 年，配置项基于 Yaf 2.x + PHP 7.0。上述补充按 Yaf 3.x 书写。*

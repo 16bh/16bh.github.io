@@ -68,3 +68,39 @@ application.dispatcher.defaultModule = Index	//默认模块
 
 再次访问，就可以了
 ![20170613149732414586476.png](yaf-study-note-module/20170613149732414586476.png)
+
+## 补充：模块路由与常见 404
+
+### 路由顺序是 模块 / 控制器 / 方法
+
+原文演示了 `/post/list/view` 这样的三段路径，但没把这套约定写死。Yaf 默认路由规则是：
+
+```
+http://example.com/{module}/{controller}/{action}/{key}/{value}/...
+```
+
+也就是说 `/post/list/view` 拆成 **模块 post、控制器 List、方法 view**。三段都省略时补默认值（`Index/Index/Index`）；只给一段时它被当成**控制器名**，不是模块名——这是最容易记反的地方：
+
+| URL | 模块 | 控制器 | 方法 |
+|---|---|---|---|
+| `/` | Index | Index | index |
+| `/user` | Index | User | index |
+| `/user/info` | Index | User | info |
+| `/admin/user/info` | admin | User | info |
+
+只有当模块目录真实存在（`application/modules/admin/`）时，四段中的第一段才会被识别为模块，否则整条路径按控制器名解析。
+
+### “Could not find module” 的根因
+
+模块建好了但访问报 `Could not find module: admin`，基本只有两个原因：
+
+1. **`application.modules` 配置里没登记这个模块名**（Yaf 2.x 需要显式列出来）
+2. **模块目录名大小写和 URL 对不上**——Yaf 会把 URL 里的模块名首字母大写再找目录（`admin` → `Admin`），而 Linux 服务器上 `admin/` 和 `Admin/` 是两个目录，本地 macOS 默认大小写不敏感所以看不出来
+
+第 2 条是典型的“本地正常、上线 404”，排查时先 `ls -l application/modules/` 看真实大小写。
+
+### 模块的 MVC 目录不要手动抄
+
+每个模块下都要有 `controllers/`、`models/`、`views/` 三套目录，且命名要符合 `XxxController.php` + `XxxController` 类的约定。手抄容易漏 `views/` 下的子目录（比如 `views/user/index.phtml` 少建一层就不会报错、只渲染空白）。用 `yaf_cg` 生成比手写稳。
+
+*本文整理于 2017 年，示例基于 Yaf 2.x。上述补充按 Yaf 3.x 的默认路由规则书写。*
