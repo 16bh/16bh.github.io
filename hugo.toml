@@ -20,6 +20,7 @@ posts = "/:year/:month/:day/:filename/"
 home = ["HTML", "RSS", "JSON"]
 
 [params]
+ShowLastMod = false
 env = "production"
 # 站点语言（PaperMod 用 site.Language 作为 <html lang>，Hugo 默认优先 languageCode）
 # 站点语言（PaperMod 把 site.Language 写进 <html lang>；Hugo 0.158+ 只用 defaultContentLanguage，不再读取 languageCode/keywords 之类顶层键）
@@ -28,7 +29,7 @@ description = "小凡的个人博客：工作所得、软件收录、读书与�
 keywords = ["Blog", "Hexo", "Hugo", "IT"]
 author = "小凡"
 defaultTheme = "auto"
-ShowReadingTime = true
+ShowReadingTime = false
 ShowShareButtons = false
 ShowPostNavLinks = true
 ShowBreadCrumbs = true
