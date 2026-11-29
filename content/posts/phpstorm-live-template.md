@@ -61,3 +61,40 @@ $order = Mage::getModel('sales/order')->loadByIncrementId($END$);
 d  触发 $
 a  触发 =>
 o  触发 ->
+
+## 补充：Live Template 的实用细节
+
+### `$END$` 之外还有 `$SELECTION$`
+
+原文只用了 `$END$`（光标最终停留位置）。另一个高频用途是 `$SELECTION$`——把选中的代码包进模板里：
+
+```php
+try {
+    $SELECTION$
+} catch (\Exception $e) {
+    Mage::log($e->getMessage(), null, 'error.log');
+}
+```
+
+选中一段代码，按 `Cmd + Option + T`（macOS 的 Surround With），选这个模板，代码就被包进 try 块。这比自己写了再剪切粘贴快得多。
+
+### 多个同名变量自动联动
+
+原文截图演示了“多个位置设置成同一变量”。规则更精确的说法是：**模板里同名 `$VAR$` 的所有出现处会同步编辑**。配合 `$ORDER_ID$` 这种占位符，敲一次值全部填上。
+
+但要注意：同名变量的值会被**推导成默认值**，如果你只想在最后一处单独改，得先按 `Esc` 退出变量编辑模式。
+
+### 容易踩的两个坑
+
+1. **缩写和已有单词冲突**：原文最后把 `d` 设成 `$`、`a` 设成 `=>`、`o` 设成 `->`。这类单字母缩写会导致——正常敲 `data` 打到 `d` 就可能触发插入 `$`。真正生效的条件是“在可展开的上下文中按 Tab”，但如果你把 `Tab` 改成了别的展开键，或者在字符串里打字，行为就不一样了。单字母缩写建议只在自己非常确定的场景用。
+2. **模板存在项目级还是全局**：新增时 `Applicable in` 下方的 scope 决定它只在当前项目可用，还是全局可用。团队共用一套模板，应该导出成 `.jar` 放进仓库，而不是让每个人手动建。
+
+### 导入导出
+
+`File > Manage IDE Settings > Export Settings` 可以把 Live Templates 单独导出，这样换机器或分享给同事时不用一个个重建。原文的“d/a/o 三件套”如果能导出分享，比口口相传靠谱。
+
+### Emmet 已经内置
+
+如果你只是想快速写 HTML，不需要自己建模板——`Emmet` 是 PhpStorm 内置的，输入 `ul>li*3` 按 Tab 直接展开。原文写的“代码片段”和 Emmet 是两套机制，各管各的：Live Template 管你自己的重复代码，Emmet 管 HTML/CSS 的结构缩写。
+
+*本文整理于 2017-04，界面基于当时的 PhpStorm。上述补充按当前 PhpStorm 书写。*

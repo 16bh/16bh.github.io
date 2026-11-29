@@ -124,3 +124,46 @@ strict-ssl=false
 Atom - Snippets
 
 
+
+## 补充：Atom 已经停止维护了
+
+**Atom 在 2022 年 6 月被 GitHub 官方归档，仓库转入只读，不再有任何更新。** 2022 年底 atom.io 站点与 `apm` 包仓库下线，也就是说原文里的每一个 `apm install` 命令今天都会失败——这不是网络问题，是服务端没了。
+
+### 原文里的国内源配置已经双重失效
+
+```
+egistry=https://registry.npm.taobao.org/
+strict-ssl=false
+```
+
+三个问题叠在一起：
+
+1. **`egistry` 少了个 `r`**（应为 `registry`），这行本来就从来没生效过；
+2. `registry.npm.taobao.org` 这个域名已切换为 `registry.npmmirror.com`，旧域名只做跳转；
+3. `strict-ssl=false` 关掉了证书校验，在今天的网络环境下是实打实的安全风险——中间人可以直接下发恶意包。任何情况下都不要为了“装包快”关掉 TLS 校验。
+
+### 那个“爆炸效果”插件
+
+`activate-power-mode` 属于纯娱乐向插件，代价是明显增加输入延迟。原文自己也写了“安装太多插件后会卡”，这其实就是 Atom 最大的问题——**基于 Electron 的编辑器性能随插件数量下降**，也是它被放弃的主要原因之一。
+
+### 现在该用什么
+
+| 原文场景 | 今天的对应方案 |
+|---|---|
+| Atom 的 PHP 语法高亮 + 自动补全 | VS Code + `PHP Intelephense`（PHP 项目里事实上的标准） |
+| `apm` 管理插件 | VS Code 内置扩展市场，或 `code --install-extension` |
+| Atom 的 Git 集成 | VS Code 内置源代码管理面板，无需插件 |
+| 想要 Atom 的手感 | `Pulsar`（社区接手的 Atom 分支）或 `Zed` |
+
+VS Code 命令行安装扩展，适合写进脚本批量配置新机器：
+
+```bash
+code --install-extension bmewburn.vscode-intelephense-client
+code --install-extension xdebug.php-debug
+```
+
+### 值得留下的一条
+
+原文说“方法跳转不方便，没有 sublime 好用”，这在 2016 年是对的。今天 PHP 的方法跳转依赖语言服务器（LSP）提供索引，Atom 从来没有完整的 LSP 实现，所以它在这件事上一直没追上来。这也是判断一个编辑器是否还值得投入的实用标准：**有活跃的 LSP 客户端，才谈得上现代开发体验**。
+
+*本文整理于 2016-08，更新于 2017-07。上述补充写于 Atom 归档之后，原文记录的是当年的使用体验，已不可复现。*
