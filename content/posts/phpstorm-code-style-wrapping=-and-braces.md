@@ -7,6 +7,8 @@ aliases:
 categories: ["software"]
 tags: ["phpstorm"]
 comments: true
+summary: "- 格式化代码 - 变量按等号=对齐 - 数组键值对按=>对齐 选择Reformat Code后,phpStorm会按照设置好的code style，自动格式化代码 路径：Editor/Code Style/PHP/Wr"
+ShowToc: true
 ---
 
 ![20170406149148651479249.png](phpstorm-code-style-wrapping=-and-braces/20170406149148651479249.png)

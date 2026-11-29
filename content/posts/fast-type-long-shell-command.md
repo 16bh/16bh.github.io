@@ -5,6 +5,7 @@ slug: "fast-type-long-shell-command"
 categories: ["software"]
 tags: ["shell"]
 ShowToc: true
+summary: "本文介绍两种在mac下快捷输入长命令行的方法 以启动redis服务的命令/usr/local/bin/redis-server /etc/redis.conf为例 这样，别名就设置好了 直接在终端使用redis.star"
 ---
 
 本文介绍两种在mac下快捷输入长命令行的方法

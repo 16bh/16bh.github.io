@@ -6,6 +6,7 @@ categories: ["software"]
 tags: ["charles"]
 ShowToc: true
 comments: true
+summary: "安装好charles之后，设置以支持https抓包。 Proxy/SSL Proxying Settings 将Host和Port都设置为*，就可以抓取所有的https请求 Help/SSL Proxying/Insta"
 ---
 
 安装好charles之后，设置以支持https抓包。

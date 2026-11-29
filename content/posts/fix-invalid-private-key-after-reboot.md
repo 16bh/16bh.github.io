@@ -6,6 +6,7 @@ categories: ["It"]
 tags: ["git"]
 ShowToc: true
 comments: true
+summary: "通过ssh-add的方式添加私钥后，重启后会导致私钥无效，需要重新添加 原因是ssh-add的方法是将private key加入到ssh-agent中，而ssh-agent是用来临时存储私钥的session服务 整理了一"
 ---
 
 通过ssh-add的方式添加私钥后，重启后会导致私钥无效，需要重新添加

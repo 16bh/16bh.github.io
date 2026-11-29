@@ -5,6 +5,7 @@ slug: "homebrew-homebrew-cask-cakebrew"
 categories: ["It"]
 tags: ["brew"]
 ShowToc: true
+summary: "在终端运行brew命令可得到常用命令 Example usage: 查询包是否存在：brew search [TEXT|/REGEX/] 查询包信息及可用安装命令：brew (info|home|options) [FO"
 ---
 
 ## 一 用homebrew安装常用包

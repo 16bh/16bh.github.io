@@ -5,6 +5,7 @@ slug: "2018-reading-list"
 categories: ["reading"]
 ShowToc: true
 comments: true
+summary: "2018年共看了 有的人的书不用看就知道是精品，比如龙应台、严歌苓 、是枝裕和 打分标准如下： 极差 ★ 较差 ★★ 还行 ★★★ 推荐 ★★★★ 力荐 ★★★★★ - 《如父如子》是枝裕和 ★★★★★ - 《证明》松本"
 ---
 
 2018年共看了

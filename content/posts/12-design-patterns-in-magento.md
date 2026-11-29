@@ -6,6 +6,7 @@ categories: ["It"]
 tags: ["magento", "设计模式"]
 ShowToc: true
 comments: true
+summary: "发现一篇介绍magento的设计模式的英文文章，有空的时候翻译了一下 原文地址: http://magenticians.com/12-design-patterns-magento"
 ---
 
 发现一篇介绍magento的设计模式的英文文章，有空的时候翻译了一下

@@ -6,6 +6,7 @@ categories: ["it"]
 tags: ["AI", "Codex", "Claude", "skills", "AGENTS"]
 ShowToc: true
 comments: false
+summary: "同时使用 Claude Code、Codex、DSH 三个 Agent 和两台 Mac 时，同一套规则要改三遍、Skill 散在多处、换设备无法同步；这里记录把它收敛到单一数据源的做法"
 ---
 
 # 背景：为什么要统一维护

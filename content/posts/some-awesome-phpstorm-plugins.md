@@ -5,6 +5,8 @@ slug: "some-awesome-phpstorm-plugins"
 categories: ["software"]
 tags: ["phpstorm"]
 comments: true
+summary: "phpStorm已经是集成度很高的php开发的IDE了，但是个别插件可以起到如虎添翼的作用 让phpstorm支持sublime的minimap功能 值得一提的是，你在页面内搜索内容时，在minimap上的对应位置也会高"
+ShowToc: true
 ---
 
 phpStorm已经是集成度很高的php开发的IDE了，但是个别插件可以起到如虎添翼的作用

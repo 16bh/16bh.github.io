@@ -5,6 +5,7 @@ slug: "magento-new-module-add-system-config"
 categories: ["It"]
 tags: ["magento"]
 ShowToc: true
+summary: "在后台配置一些常量，比硬编码的方式更加灵活，不需要重新改写代码并上线才能生效，直接修改后台的配置就可以了 在模块的etc文件夹下新建system.xml和adminhtml.xml"
 ---
 
 > 在后台配置一些常量，比硬编码的方式更加灵活，不需要重新改写代码并上线才能生效，直接修改后台的配置就可以了
@@ -28,7 +29,9 @@ ShowToc: true
             <sort_order>9999999</sort_order>
         </appconfig>
     </tabs>
-    <sections>
+    
+<sections>
+
         <app_options translate="label" module="nano_app">    <!--app_options是配置的唯一标识-->
             <label>Settings</label>
             <tab>appconfig</tab>
@@ -55,7 +58,9 @@ ShowToc: true
                             <show_in_website>1</show_in_website>
                             <show_in_store>1</show_in_store>
                         </user_name>
-                        <pass_word>   <!--配置的密码的唯一标识-->
+                        
+<pass_word>
+   <!--配置的密码的唯一标识-->
                             <label>Password</label>
                             <frontend_type>text</frontend_type>
                             <comment>密码</comment>
@@ -63,12 +68,16 @@ ShowToc: true
                             <show_in_default>1</show_in_default>
                             <show_in_website>1</show_in_website>
                             <show_in_store>1</show_in_store>
-                        </pass_word>
+                        
+</pass_word>
+
                     </fields>
                 </app_setting>
             </groups>
         </app_options>
-    </sections>
+    
+</sections>
+
 </config>
 ```
 

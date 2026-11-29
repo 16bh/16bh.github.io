@@ -5,6 +5,7 @@ slug: "sublime-plugin-markdown-preview"
 categories: ["software"]
 tags: ["sublime", "markdown"]
 ShowToc: true
+summary: "sublime支持markdwon的编辑和预览 通过分别安装Markdown Preview和MarkdownEditing插件来实现 跟其他markdown编辑器比较，sublime编写环境更加美观"
 ---
 
 >sublime支持markdwon的编辑和预览

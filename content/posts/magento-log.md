@@ -5,6 +5,7 @@ slug: "magento-log"
 categories: ["It"]
 tags: ["magento"]
 ShowToc: true
+summary: "使用magento的过程中经常出现图示的错误页面 红框中的部分是错误日志的编号，以下是查看对应的错误日志的方法： 1. 在*项目根目录/var/report/错误日志编号*文件中即可查看对应的错误信息 2. 在页面上直接"
 ---
 
 # 一 关于错误日志

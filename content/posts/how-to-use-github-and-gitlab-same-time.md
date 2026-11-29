@@ -6,6 +6,7 @@ categories: ["software"]
 tags: ["git"]
 ShowToc: true
 comments: true
+summary: "用ssh的方式使用git平台的时候，需要先预先生成秘钥，在git平台设置了公钥，才可以使用 我们可以同时使用了多个git平台，如github和gitlab 只需要为他们生成不同的秘钥就可以了"
 ---
 
 用ssh的方式使用git平台的时候，需要先预先生成秘钥，在git平台设置了公钥，才可以使用

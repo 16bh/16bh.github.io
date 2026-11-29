@@ -6,6 +6,7 @@ categories: ["software"]
 tags: ["hexo", "qiniu"]
 ShowToc: true
 comments: true
+summary: "收到邮件，七牛云的测试域名过期了，之前都是免费试用的，看来七牛是发现太多人在白嫖了 博客的图片都是上传到七牛云的域名的 需要迁移出来"
 ---
 
 收到邮件，七牛云的测试域名过期了，之前都是免费试用的，看来七牛是发现太多人在白嫖了

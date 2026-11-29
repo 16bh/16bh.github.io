@@ -4,6 +4,7 @@ date: 2016-07-07T18:20:15+08:00
 slug: "mangeto-rewrite-core-model"
 categories: ["It"]
 tags: ["magento"]
+summary: "与复写controller比较类似的功能,在config.xml的配置上有一些差异 以复写Captcha模块下的Model下的Observer.php为例:"
 ---
 
 >与复写`controller`比较类似的功能,在`config.xml`的配置上有一些差异

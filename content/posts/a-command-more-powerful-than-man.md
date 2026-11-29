@@ -6,6 +6,7 @@ categories: ["It"]
 tags: ["shell"]
 ShowToc: true
 comments: true
+summary: "感谢duang duang给我介绍的一款实用的小工具:tldr tldr的官网介绍 tldr = too long don't read 通常我们碰到一个陌生或很长时间没用过的command命令的时候不会用，会用man来"
 ---
 
 感谢duang duang给我介绍的一款实用的小工具:tldr
@@ -27,7 +28,9 @@ NAME
      tar -- manipulate tape archives
 
 SYNOPSIS
-     tar [bundled-flags <args>] [<file> | <pattern> ...]
+     tar [bundled-flags <args>] [<file> | 
+<pattern>
+ ...]
      tar {-c} [options] [files | directories]
      tar {-r | -u} -f archive-file [options] [files | directories]
      tar {-t | -x} [options] [patterns]

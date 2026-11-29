@@ -5,6 +5,8 @@ slug: "my-thinking-about-redis"
 categories: ["It"]
 tags: ["redis"]
 comments: true
+summary: "性能有问题怎么办，加机器，做缓存 区别：memcached只支持简单的key-value格式，redis支持更多的格式，如hash, 列表页、详情页等经常请求而且变化频率不高的场景 1. 从缓存中取数据 2. 缓存命中，"
+ShowToc: true
 ---
 
 > 性能有问题怎么办，加机器，做缓存

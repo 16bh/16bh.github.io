@@ -5,6 +5,7 @@ slug: "oh-my-zsh-plugin-wd"
 categories: ["software"]
 tags: ["zsh"]
 ShowToc: true
+summary: "zsh的z插件可以随意跳转最近经常打开的文件夹 zsh的wd插件可以任意跳转你标记过的文件夹 > 前提，你必须要先安装iTerm2和oh my zsh 试想一下这种场景：你想要修改nginx的配置，只知道大概在/usr/"
 ---
 
 `zsh`的`z`插件可以随意跳转最近经常打开的文件夹

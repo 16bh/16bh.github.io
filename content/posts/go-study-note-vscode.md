@@ -5,6 +5,7 @@ slug: "go-study-note-vscode"
 categories: ["software"]
 tags: ["vscode", "go"]
 comments: true
+summary: "用vsc开发go。 command+,打开偏好设置 >否则使用vscode的调试功能的时候会报错： Failed to continue: \"Cannot find Delve debugger. Install fro"
 ---
 
 用vsc开发go。

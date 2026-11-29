@@ -5,6 +5,7 @@ slug: "redis-in-magento"
 categories: ["It"]
 tags: ["magento", "redis"]
 ShowToc: true
+summary: "php常用的缓存工具：memcached和redis,本文讲的是在magento框架中借助magento的模块来使用redis"
 ---
 
 php常用的缓存工具：memcached和redis,本文讲的是在magento框架中借助magento的模块来使用redis
@@ -25,10 +26,22 @@ php常用的缓存工具：memcached和redis,本文讲的是在magento框架中�
   <backend>Cm_Cache_Backend_Redis</backend>
   <backend_options>
     <server>127.0.0.1</server> <!-- or absolute path to unix socket -->
-    <port>6379</port>
-    <persistent></persistent> <!-- Specify unique string to enable persistent connections. E.g.: sess-db0; bugs with phpredis and php-fpm are known: https://github.com/nicolasff/phpredis/issues/70 -->
+    
+<port>
+6379
+</port>
+
+    
+<persistent>
+
+</persistent>
+ <!-- Specify unique string to enable persistent connections. E.g.: sess-db0; bugs with phpredis and php-fpm are known: https://github.com/nicolasff/phpredis/issues/70 -->
     <database>0</database> <!-- Redis database number; protection against accidental data loss is improved by not sharing databases -->
-    <password></password> <!-- Specify if your Redis server requires authentication -->
+    
+<password>
+
+</password>
+ <!-- Specify if your Redis server requires authentication -->
     <force_standalone>0</force_standalone>  <!-- 0 for phpredis, 1 for standalone PHP -->
     <connect_retries>1</connect_retries>    <!-- Reduces errors due to random connection failures; a value of 1 will not retry after the first failure -->
     <read_timeout>10</read_timeout>         <!-- Set read timeout duration; phpredis does not currently support setting read timeouts -->

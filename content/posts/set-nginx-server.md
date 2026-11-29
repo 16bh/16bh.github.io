@@ -5,6 +5,7 @@ slug: "set-nginx-server"
 categories: ["It"]
 tags: ["php", "nginx"]
 ShowToc: true
+summary: "搭建好了php的开发环境之后,用localhost就可以访问nginx或apache的文件根目录了,如果想用域名来访问的话，就需要设置虚拟主机了 已经搭建了nginx+mysql+php+php-fpm的开发环境 mac"
 ---
 
 >搭建好了php的开发环境之后,用`localhost`就可以访问`nginx`或`apache`的文件根目录了,如果想用域名来访问的话，就需要设置虚拟主机了

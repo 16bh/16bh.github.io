@@ -4,6 +4,7 @@ date: 2016-07-20T14:19:02+08:00
 slug: "magento-set-system-config-default-value"
 categories: ["It"]
 tags: ["magento"]
+summary: "在《magento新建模块的后台配置》 中设置了系统的后台配置选项后，可以在config.xml中设置后台配置的默认值 其中，app_options、app_setting、user_name、pass_word均为你在"
 ---
 
 在[《magento新建模块的后台配置》](/2016/07/10/magento-new-module-add-system-config/)
@@ -19,7 +20,11 @@ tags: ["magento"]
         <app_options>
             <app_setting>
                 <user_name>老王</user_name>
-                <pass_word>laowang</pass_word>
+                
+<pass_word>
+laowang
+</pass_word>
+
             </app_setting>
         </app_options>
     </default>

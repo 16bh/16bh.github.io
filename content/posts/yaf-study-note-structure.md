@@ -5,6 +5,8 @@ slug: "yaf-study-note-structure"
 categories: ["It"]
 tags: ["yaf"]
 comments: true
+summary: "以刚刚通过gc生成的demo项目为例，我们在终端执行tree命令,可以看到项目的目录结果如下所示： 注：tree命令不是自带的，有需要可以通过brew install tree安装"
+ShowToc: true
 ---
 
 ## 框架文件目录

@@ -6,9 +6,14 @@ categories: ["It"]
 tags: ["php", "promotheus"]
 ShowToc: true
 comments: true
+summary: "- 监控系统 - 报警机制 - 时间序列数据 - 支持Java,Go，PHP等 A prometheus client library written in PHP 第一步 将监控数据写入适配器，如redis、apc 第"
 ---
 
-<div class="github-widget" data-repo="Jimdo/prometheus_client_php"></div>
+
+<div class="github-widget" data-repo="Jimdo/prometheus_client_php">
+
+</div>
+
 
 <!--more-->
 
@@ -23,7 +28,11 @@ comments: true
 
 A prometheus client library written in PHP
 
-<div class="github-widget" data-repo="Jimdo/ prometheus_client_php"></div>
+
+<div class="github-widget" data-repo="Jimdo/ prometheus_client_php">
+
+</div>
+
 
 ## 对接prometheus系统
 

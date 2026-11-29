@@ -5,6 +5,8 @@ slug: "how-to-use-markdown"
 categories: ["software"]
 tags: ["markdown"]
 comments: true
+summary: "一篇关于markdown的简单介绍。 - ~~Mou~~ - MacDown（Mac推荐） - Typora (Mac推荐，所见即所得，跟Macdown是两种不同风格的编辑器) - Haroopad (Windows推荐"
+ShowToc: true
 ---
 
 一篇关于markdown的简单介绍。

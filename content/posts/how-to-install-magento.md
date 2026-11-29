@@ -5,6 +5,7 @@ slug: "how-to-install-magento"
 categories: ["It"]
 tags: ["magento"]
 ShowToc: true
+summary: "1. 搭建开发环境：nginx(apache)+php+php-fpm+mysql 2. 在mysql中新建magento要用的数据库 3. 注册magento官网账号，并下载magento https://magent"
 ---
 
 # 准备工作

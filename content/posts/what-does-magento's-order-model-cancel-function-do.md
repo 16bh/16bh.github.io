@@ -4,6 +4,8 @@ date: 2017-03-29T12:00:00+08:00
 slug: "what-does-magento-s-order-model-cancel-function-do"
 categories: ["It"]
 tags: ["magento"]
+summary: "用户下单未付款，用户付款后申请取消，...，这些场景时我们需要取消magento中生成的订单，取消的方式如下： 这种对象的方法实现的具体方式是怎样的呢？"
+ShowToc: true
 ---
 
 用户下单未付款，用户付款后申请取消，...，这些场景时我们需要取消magento中生成的订单，取消的方式如下：

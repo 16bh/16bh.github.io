@@ -6,6 +6,7 @@ categories: ["It"]
 tags: ["yaf"]
 ShowToc: true
 comments: true
+summary: "- [Yaf-Response-Abstract](http://php.net/manual/en/class.yaf-response-abstract.php) - [Yaf-Request-Abstract](h"
 ---
 
 <!--more-->

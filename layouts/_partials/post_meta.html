@@ -1,0 +1,32 @@
+{{- $scratch := newScratch }}
+
+{{- if not .Date.IsZero -}}
+    {{- $scratch.Add "meta" (slice (printf "<span title='%s'>%s</span>" (.Date) (.Date | time.Format (default ":date_long" site.Params.DateFormat)))) }}
+{{- end }}
+
+{{- if (.Param "ShowReadingTime") -}}
+    {{- $scratch.Add "meta" (slice (printf "<span>%s</span>" (i18n "read_time" .ReadingTime | default (printf "%d min" .ReadingTime)))) }}
+{{- end }}
+
+{{- if and (.Param "ShowWordCount") (eq .Kind "page") -}}
+    {{- $text := .Summary | plainify }}
+    {{- $chars := 0 }}
+    {{- range (findRE `[\p{Han}]|[A-Za-z]+|\p{Hiragana}|\p{Katakana}` $text 1000000) }}
+        {{- $chars = add $chars (len .) }}
+    {{- end }}
+    {{- $speed := site.Params.readingSpeed | default 300 }}
+    {{- $mins := math.Max 1 (int (math.Ceil (div (float $chars) (float $speed)))) }}
+    {{- $scratch.Add "meta" (slice (printf "<span>%d 字</span>" $chars) (printf "<span>约 %d 分钟</span>" (int $mins))) }}
+{{- end }}
+
+{{- if not (.Param "hideAuthor") -}}
+    {{- with (partial "author.html" .) }}
+        {{- $scratch.Add "meta" (slice (printf "<span>%s</span>" .)) }}
+    {{- end }}
+{{- end }}
+
+{{/* Combine all meta information into a single string with separators and render it as HTML.*/}}
+
+{{- with ($scratch.Get "meta") }}
+    {{- delimit . "&nbsp;·&nbsp;" | safeHTML -}}
+{{- end -}}

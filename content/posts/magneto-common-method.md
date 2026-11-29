@@ -5,6 +5,7 @@ slug: "magneto-common-method"
 categories: ["It"]
 tags: ["magento"]
 ShowToc: true
+summary: "汇总 Magento 开发中常用的方法：调用助手类与模型、读写配置、渲染区块、处理请求参数等日常写法速查"
 ---
 
 记录常用的Magento方法

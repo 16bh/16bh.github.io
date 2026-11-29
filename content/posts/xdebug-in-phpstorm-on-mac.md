@@ -5,6 +5,7 @@ slug: "xdebug-in-phpstorm-on-mac"
 categories: ["software"]
 tags: ["phpstorm", "xdebug"]
 ShowToc: true
+summary: "安装扩展(前提是你的php也是用brew安装的) 进入下面的目录打开xdebug配置文件： 编辑如下： 配置完成后要重启php-fpm:"
 ---
 
 # 给php安装xdebug扩展

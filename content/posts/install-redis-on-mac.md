@@ -5,6 +5,7 @@ slug: "install-redis-on-mac"
 categories: ["It"]
 tags: ["redis"]
 ShowToc: true
+summary: "在mac上安装redis服务。 安装了homebrew 安装了php、nginx（或apache）或集成环境 1. 通过homebrew安装 2. 直接下载安装 本人是用这种方法安装的，安装完后才发现可以用homebre"
 ---
 
 在mac上安装redis服务。
@@ -56,8 +57,8 @@ mv redis.conf /etc/reds.conf
 ***2 查看redis服务是否启动***
 ```shell
 ➜  16bh.github.io git:(gh-pages) ✗ ps aux |grep redis
-jimxu             3196  96.9  0.0  4321720   1500   ??  Rs   11:02PM   0:02.34 redis-server 127.0.0.1:6379
-jimxu             3207   0.0  0.0  4258736    192 s000  R+   11:02PM   0:00.00 grep --color=auto --exclude-dir=.bzr --exclude-dir=CVS --exclude-dir=.git --exclude-dir=.hg --exclude-dir=.svn redis
+your-user          3196  96.9  0.0  4321720   1500   ??  Rs   11:02PM   0:02.34 redis-server 127.0.0.1:6379
+your-user          3207   0.0  0.0  4258736    192 s000  R+   11:02PM   0:00.00 grep --color=auto --exclude-dir=.bzr --exclude-dir=CVS --exclude-dir=.git --exclude-dir=.hg --exclude-dir=.svn redis
 ```
 ***3 使用redis服务***
 >注：启动redis服务器后终端所在的窗口就不能输入别的命令了(如下图所示)，需要在终端打开新的窗口才能使用客户端功能

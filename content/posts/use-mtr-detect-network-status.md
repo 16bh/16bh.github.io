@@ -6,6 +6,7 @@ categories: ["software"]
 tags: ["mtr"]
 ShowToc: true
 comments: true
+summary: "mtr集成了traceroute、ping、nslookup功能 >mtr -h #提供帮助命令 >mtr -v #显示mtr的版本信息 >mtr -r #已报告模式显示 >mtr -s #用来指定ping数据包的大小 "
 ---
 
 mtr集成了traceroute、ping、nslookup功能

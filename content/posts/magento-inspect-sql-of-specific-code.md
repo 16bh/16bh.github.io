@@ -4,6 +4,7 @@ date: 2016-10-27T16:25:49+08:00
 slug: "magento-inspect-sql-of-specific-code"
 categories: ["It"]
 tags: ["magento"]
+summary: "查看一段代码运行期间执行的sql语句 便于查看sql性能 使用magento自带的读写适配器操纵数据库的时候，会调用lib/Zend/Db/Adapter/Abstract.php文件中的query方法,在query方法"
 ---
 
 查看一段代码运行期间执行的sql语句

@@ -5,6 +5,7 @@ slug: "brew-install-php-error-PHP-Startup-Unable-to-load-dynamic-library"
 categories: ["It"]
 tags: ["php", "brew"]
 ShowToc: true
+summary: "*注：可以直接查看最下面的解决方案* 事情的起因是这样的： 通过下面的命令安装imagic扩展（不要问我为什么装这玩意儿，抽风了可能） brew install php55-imagick 运行 php --versio"
 ---
 
 # 背景

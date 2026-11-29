@@ -4,6 +4,7 @@ date: 2016-04-22T15:00:35+08:00
 slug: "php-review-note-on-2016-04"
 categories: ["It"]
 tags: ["php", "review"]
+summary: "面试岗位：web开发工程师 时间： 2016-04-22 面试总结： 前端和后端数据库部分掌握不足 1、get和post区别以及另外的两个 1). get是从服务器上获取数据，post是向服务器传送数据。 2). get"
 ---
 
 面试岗位：web开发工程师

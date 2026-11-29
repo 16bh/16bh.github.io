@@ -5,6 +5,7 @@ slug: "yaf-study-note-mvc"
 categories: ["It"]
 tags: ["yaf"]
 comments: true
+summary: "当我们访问demo项目的时候，在页面上展示了Hello World! I am Stranger，其实是通过MVC模式实现的 运行流程如下图所示（摘自鸟哥文档）： Yaf运行流程(摘自鸟哥文档)"
 ---
 
 当我们访问demo项目的时候，在页面上展示了`Hello World! I am Stranger`，其实是通过MVC模式实现的
@@ -56,7 +57,7 @@ IndexController的indexAction的代码如下：
 * $name默认值是Stranger，我们可以通过下面的方式指定$name的值
 
 ```
-yaf.com/index/index/index/name/jimxu
+yaf.com/index/index/index/name/your-name
 ```
 
 ![2017061314973219814429.png](yaf-study-note-mvc/2017061314973219814429.png)

@@ -5,6 +5,8 @@ slug: "go-study-note"
 categories: ["It"]
 tags: ["go"]
 comments: true
+summary: "初步学习go语言，为GopherChina大会作准备 GO入门指南 GO语言圣经 - 大神开发 - google线上使用 - C过时，早晚淘汰 - C编译太慢，需要一门低级语言代替它 - GO吸收了包括C和JAVA等在内"
+ShowToc: true
 ---
 
 初步学习go语言，为GopherChina大会作准备

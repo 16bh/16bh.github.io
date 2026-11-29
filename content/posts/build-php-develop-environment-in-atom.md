@@ -5,6 +5,7 @@ slug: "build-php-develop-environment-in-atom"
 categories: ["software"]
 tags: ["php", "atom"]
 ShowToc: true
+summary: "1. atom一个字形容：酷，搭配active-power-mode的爆炸效果码字效果爽的不行； 2. github打造，完美支持git 3. 插件支持及其丰富，但最好别装太多 --- 截止16.7.12还存在以下问题："
 ---
 
 # 特点

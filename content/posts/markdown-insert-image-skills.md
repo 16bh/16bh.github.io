@@ -5,6 +5,8 @@ slug: "markdown-insert-image-skills"
 categories: ["software"]
 tags: ["markdown"]
 comments: true
+summary: "将图片上传到七牛云，获取图片的链接，粘贴到md文件中： - 通过Alfred的Workflow实现 - 通过U图床或iPic工具实现 - AutoHotkey"
+ShowToc: true
 ---
 
 将图片上传到七牛云，获取图片的链接，粘贴到md文件中：

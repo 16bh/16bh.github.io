@@ -4,6 +4,7 @@ date: 2016-07-07T20:37:15+08:00
 slug: "python-install-requests"
 categories: ["It"]
 tags: ["python"]
+summary: "墙裂推荐史上最简单的markdown图片使用方法：markdown图片实用工具。通过Alfred的工作流和七牛云存储相结合的方法，复制图片粘贴到编辑器自动生成图片链接 其中，Alfred用到的python脚本依赖requ"
 ---
 
 > 墙裂推荐史上最简单的`markdown`图片使用方法：[markdown图片实用工具](https://github.com/tiann/markdown-img-upload)。通过`Alfred`的工作流和七牛云存储相结合的方法，复制图片粘贴到编辑器自动生成图片链接

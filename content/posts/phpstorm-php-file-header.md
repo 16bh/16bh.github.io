@@ -5,6 +5,7 @@ slug: "phpstorm-php-file-header"
 categories: ["software"]
 tags: ["phpstorm"]
 comments: true
+summary: "phpstorm设置新建php文件时的头文件，一个帅气的头文件是不是让你码字的心情都更好了呢 Editor/ File and Code Templates / includes / PHP File Header 可以"
 ---
 
 phpstorm设置新建php文件时的头文件，一个帅气的头文件是不是让你码字的心情都更好了呢

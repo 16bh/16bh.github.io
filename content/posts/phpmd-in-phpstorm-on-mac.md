@@ -5,6 +5,8 @@ slug: "phpmd-in-phpstorm-on-mac"
 categories: ["software"]
 tags: ["phpmd", "phpstorm"]
 comments: true
+summary: "如果说phpcs规范了php代码的规范，那么phpmd就是aa检测php代码错误的利器 >phpmd,short of PHP Mess Detector,is a tool that checks if you are"
+ShowToc: true
 ---
 
 如果说phpcs规范了php代码的规范，那么phpmd就是aa检测php代码错误的利器

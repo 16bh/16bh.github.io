@@ -5,6 +5,8 @@ slug: "what-does-magento-s-order-model-save-function-do"
 categories: ["It"]
 tags: ["magento"]
 comments: true
+summary: "保存订单对象时除了更新sales_flat_order表，还会执行下面的一坨子方法： - _beforeSave方法 - _afterSave方法 - order_save_after事件"
+ShowToc: true
 ---
 
 保存订单对象时除了更新sales_flat_order表，还会执行下面的一坨子方法：

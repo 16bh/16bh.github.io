@@ -5,6 +5,7 @@ slug: "use-sublime-open-project"
 categories: ["software"]
 tags: ["sublime"]
 comments: true
+summary: "Mac下想要快速查看一个project内容的时候，右击发现菜单里根本没有满足条件的选项。 可以用自带的automator工具实现右击项目时可以选择用sublime打开"
 ---
 
 Mac下想要快速查看一个project内容的时候，右击发现菜单里根本没有满足条件的选项。

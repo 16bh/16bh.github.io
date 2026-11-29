@@ -6,6 +6,7 @@ categories: ["It"]
 tags: ["crontab"]
 ShowToc: true
 comments: true
+summary: "crontab用来定时执行脚本 为什么要定时执行脚本： - 异步处理，如下单赠品，计算用户会员等 - 自动化，如整点时间让用户可以签到，凌晨五点恢复游戏内体力等。"
 ---
 
 crontab用来定时执行脚本

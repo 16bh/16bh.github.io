@@ -5,6 +5,7 @@ slug: "phpstorm-develop-magento-skills"
 categories: ["software"]
 tags: ["magento", "phpstorm"]
 comments: true
+summary: "- 安装phpcs - 安装phpmd - 安装magicento插件 - 只索引有用的文件夹 - 常用magento代码片段"
 ---
 
 - 安装phpcs

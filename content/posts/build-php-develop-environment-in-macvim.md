@@ -4,6 +4,7 @@ date: 2016-07-01T02:23:07+08:00
 slug: "build-php-develop-environment-in-macvim"
 categories: ["It"]
 tags: ["php", "vim"]
+summary: "2018-10-16：现在老实多了，基本只用IDE，不瞎折腾编辑器了 --- php开发必备插件列表： （一）Vundle：管理vim插件的插件，必备 （二）nerdtree：文件目录 （三）nerdtree-git-p"
 ---
 
 2018-10-16：现在老实多了，基本只用IDE，不瞎折腾编辑器了

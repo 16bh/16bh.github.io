@@ -6,6 +6,7 @@ categories: ["It"]
 tags: ["mysql"]
 ShowToc: true
 comments: true
+summary: "出错原因：mysql5.7之后的版本默认设置不允许日期为空 解决方法: - 修改mysql的sql mode - 默认值设置为非空值"
 ---
 
 出错原因：mysql5.7之后的版本默认设置不允许日期为空

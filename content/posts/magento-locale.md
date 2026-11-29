@@ -4,6 +4,7 @@ date: 2016-07-11T15:28:42+08:00
 slug: "magento-locale"
 categories: ["It"]
 tags: ["magento"]
+summary: "通过安装中文语言包扩展的方法进行后台汉化 System>Magento Connect>Magento Connect Manager进入扩展安装界面 填写中文语言包key：http://connect20.magent"
 ---
 
 通过安装中文语言包扩展的方法进行后台汉化

@@ -6,6 +6,7 @@ categories: ["software"]
 tags: ["mac", "ntfs"]
 ShowToc: true
 comments: true
+summary: "提示 无法识别{你的硬盘名称}，无法找到原身 原因是无法识别ntfs格式的硬盘 解决方案： 1. [下载Paragon NTFS for Mac](https://www.paragon-software.com/hom"
 ---
 
 提示

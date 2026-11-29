@@ -6,6 +6,7 @@ categories: ["It"]
 tags: ["php", "xdebug"]
 ShowToc: true
 comments: true
+summary: "Maximum function nesting level of '256' reached, aborting!函数递归深度超过256"
 ---
 
 Maximum function nesting level of '256' reached, aborting!函数递归深度超过256

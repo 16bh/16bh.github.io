@@ -4,6 +4,7 @@ date: 2016-07-07T18:20:00+08:00
 slug: "magento-rewrite-core-controller"
 categories: ["It"]
 tags: ["magento"]
+summary: "我们想要对core中的一些模块的controller里的一些方法进行修改，自然不能直接在controller中修改，要通过复写(rewrite)的方法在local中操作 复写的原理是同名的模块会按优先级覆盖，优先级为：l"
 ---
 
 >我们想要对`core`中的一些模块的`controller`里的一些方法进行修改，自然不能直接在`controller`中修改，要通过复写(`rewrite`)的方法在`local`中操作

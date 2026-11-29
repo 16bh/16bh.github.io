@@ -5,6 +5,7 @@ slug: "how-to-add-module-in-magento"
 categories: ["It"]
 tags: ["magento"]
 ShowToc: true
+summary: "模块是magento的基本功能单位 因为业务的需求而新增一个模块是常见的需求，网上也有很多的教程，推荐《深入理解magento第二章》 一切的开始 首先，成立一个公司，就叫Nano吧（- - 说到底不过是为了存放模块用的"
 ---
 
 >模块是magento的基本功能单位

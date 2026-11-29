@@ -6,6 +6,7 @@ categories: ["It"]
 tags: ["mysql"]
 ShowToc: true
 comments: true
+summary: "通过brew安装mysql是很简单的，但是在使用的时候经常出现奇怪的错误 ，比如这样的The server quit without updating PID file,或者这样的 改用package安装"
 ---
 
 通过brew安装mysql是很简单的，但是在使用的时候经常出现奇怪的错误

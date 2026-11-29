@@ -5,6 +5,8 @@ slug: "magento-system-config-summary"
 categories: ["It"]
 tags: ["magento"]
 comments: true
+summary: "- 设置magento后台配置 - magento后台配置保存后触发的事件 以Core模块etc目录下的system.xml为例 有config - sections - groups - fields四个层级 如上面的"
+ShowToc: true
 ---
 
  - 设置magento后台配置
@@ -19,7 +21,9 @@ comments: true
 ``` xml app/code/core/Mage/Cron/etc/system.xml
 <?xml version="1.0"?>
 <config>
-    <sections>
+    
+<sections>
+
         <system>
             <groups>
                 <cron translate="label comment" module="cron">
@@ -44,7 +48,9 @@ comments: true
                 </cron>
             </groups>
         </system>
-    </sections>
+    
+</sections>
+
 </config>
 ```
 

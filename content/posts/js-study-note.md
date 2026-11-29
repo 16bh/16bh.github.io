@@ -5,6 +5,7 @@ slug: "js-study-note"
 categories: ["It"]
 tags: ["js"]
 ShowToc: true
+summary: "学习廖雪峰老师的javaScript教程笔记。 重点关注js与PHP的异同点 用var申明变量，后面跟变量名称，在方法体内不使用var申明的是全局变量，在方法体外申明的变量也是全局变量 在php中申明变量在变量名前面加上"
 ---
 
 学习廖雪峰老师的`javaScript`教程笔记。

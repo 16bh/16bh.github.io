@@ -6,6 +6,7 @@ categories: ["It"]
 tags: ["go"]
 ShowToc: true
 comments: true
+summary: "记录学习go语言过程中的一些语法知识。 - 语法简易 - 自动格式化代码，保证所有人代码风格一致 - 并发处理 - 垃圾回收 - 函数多返回值，返回错误 - 要有main包和main函数 - 变量必须要使用，引入的包必须"
 ---
 
 <img src="go-study-note-grammar/20170802150164469935152.png" width="492" height="297"/>

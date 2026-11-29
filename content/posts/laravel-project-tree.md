@@ -5,6 +5,7 @@ slug: "laravel-project-tree"
 categories: ["It"]
 tags: ["laravel"]
 comments: true
+summary: "laravel目录 * routes 路由 * app 模型 * resources/views blade视图 * app/Http/Controllers 控制器 * config 配置文件 * database 数"
 ---
 
 laravel目录

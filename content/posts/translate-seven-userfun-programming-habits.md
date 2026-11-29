@@ -6,6 +6,7 @@ categories: ["It"]
 tags: ["翻译"]
 ShowToc: true
 comments: true
+summary: "作者：BinarForge 原文链接：https://dev.to/binarforge/seven-useful-programming-habits"
 ---
 
 作者：BinarForge

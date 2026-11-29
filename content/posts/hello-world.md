@@ -7,6 +7,7 @@ categories: ["blog"]
 tags: ["hugo"]
 ShowToc: false
 comments: false
+summary: "站点从 Hexo 迁到 Hugo 与 PaperMod，文章地址保持 /年/月/日/文件名/ 不变；这里记下以后的写作方式与本地预览命令"
 ---
 
 ## 新博客从这里开始

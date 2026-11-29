@@ -5,6 +5,7 @@ slug: "wakatime-record-coding"
 categories: ["software"]
 tags: ["wakatime"]
 ShowToc: true
+summary: "和RescueTime等软件不同，WakaTime只专注于记录编程相关的活动，即所有你在编辑器中的操作 先上效果图： WakaTime的使用非常简单，先在[wakaTime的网站](https://wakatime.co"
 ---
 
 >和`RescueTime`等软件不同，`WakaTime`只专注于记录编程相关的活动，即所有你在编辑器中的操作
@@ -92,4 +93,8 @@ disable_submodules = false
 
 参考此处：
 
-<div class="github-widget" data-repo="wakatime/wakatime></div>
+
+<div class="github-widget" data-repo="wakatime/wakatime>
+
+</div>
+

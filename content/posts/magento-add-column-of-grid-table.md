@@ -5,6 +5,7 @@ slug: "magento-add-column-of-grid-table"
 categories: ["It"]
 tags: ["magento"]
 ShowToc: true
+summary: "来源：http://magento.stackexchange.com/questions/5973/adding-columns-to-customer-grid-using-observer-or-overridin"
 ---
 
 > 来源：http://magento.stackexchange.com/questions/5973/adding-columns-to-customer-grid-using-observer-or-overriding-the-customer-grid

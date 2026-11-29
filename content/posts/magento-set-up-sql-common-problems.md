@@ -5,6 +5,8 @@ slug: "magento-set-up-sql-common-problems"
 categories: ["It"]
 tags: ["magento", "mysql"]
 comments: true
+summary: "magento通过自带的升级脚本操作数据库，常见问题的解决方法如下 - sql目录下是否有升级脚 - 升级脚本是否正确（看Exception日志） - config.xml中有没有升级版本号 - 有没有清magento的"
+ShowToc: true
 ---
 
 magento通过自带的升级脚本操作数据库，常见问题的解决方法如下

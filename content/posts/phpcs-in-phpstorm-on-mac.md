@@ -5,6 +5,8 @@ slug: "phpcs-in-phpstorm-on-mac"
 categories: ["software"]
 tags: ["phpcs", "phpstorm"]
 comments: true
+summary: "phpStorm支持psr的规范 那么安装完成后的路径就是： /usr/local/Cellar/php-code-sniffer/2.8.1/bin/phpcs Preferences/Languages & Fram"
+ShowToc: true
 ---
 
 phpStorm支持psr的规范

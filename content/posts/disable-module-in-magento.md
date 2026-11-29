@@ -4,6 +4,7 @@ date: 2016-06-30T18:27:32+08:00
 slug: "disable-module-in-magento"
 categories: ["It"]
 tags: ["magento"]
+summary: "有时候，我们需要禁用一些不用的模块，如magento核心模块中的Authorizenet模块是国外支付用的一个模块，国内商城是用不上的，可以禁用，让magento更轻便 访问magento后台localhost/mage"
 ---
 
 > 有时候，我们需要禁用一些不用的模块，如magento核心模块中的Authorizenet模块是国外支付用的一个模块，国内商城是用不上的，可以禁用，让magento更轻便

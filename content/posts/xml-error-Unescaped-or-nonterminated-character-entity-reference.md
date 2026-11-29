@@ -5,6 +5,7 @@ slug: "xml-error-Unescaped-or-nonterminated-character-entity-reference"
 categories: ["It"]
 tags: ["xml"]
 comments: true
+summary: "xml的某个标签中的值包含了&，会报下面的错误 Unescaped & or nonterminated character/entity reference"
 ---
 
 xml的某个标签中的值包含了&，会报下面的错误

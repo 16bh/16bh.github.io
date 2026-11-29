@@ -5,6 +5,8 @@ slug: "yaf-study-note-config"
 categories: ["It"]
 tags: ["yaf"]
 comments: true
+summary: "yaf的配置有两种， - 一是Yaf自身的配置 - 二是生成的项目自己的配置，如项目所用的数据库、缓存配置等 在路径/usr/local/etc/php/7.0/conf.d下存放了各个扩展的配置文件"
+ShowToc: true
 ---
 
 yaf的配置有两种，

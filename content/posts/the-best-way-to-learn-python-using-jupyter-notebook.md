@@ -6,6 +6,7 @@ categories: ["software"]
 tags: ["python", "jupyter"]
 ShowToc: true
 comments: true
+summary: "之前一直是通过brew安装python的，后面发现有一种更简便的方法，如下: 通过miniconda安装python和jupyter 然后通过jupyter notebook学习python知识"
 ---
 
 之前一直是通过brew安装python的，后面发现有一种更简便的方法，如下:

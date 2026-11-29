@@ -5,6 +5,8 @@ slug: "rebuild-mac-develop-environment"
 categories: ["software"]
 tags: ["mac", "环境"]
 comments: true
+summary: "从零安装开发环境 - 登录apple账号 - 将不常用的app折叠到文件夹中 - 设置快捷键 - 设置触摸板（三指拖拽功能在辅助功能中设置） - 设置触发角 - 下载已购项目 - 设置dock 置于左侧 将窗口最小化为应"
+ShowToc: true
 ---
 
 从零安装开发环境

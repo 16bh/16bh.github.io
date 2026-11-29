@@ -5,6 +5,7 @@ slug: "sublime-build-js-develop-environment"
 categories: ["software"]
 tags: ["sublime", "js"]
 ShowToc: true
+summary: "开始学习js,先在sublime上搭建js的编译环境 > 确保你的电脑已经安装了node.js 编译环境的搭建同之前搭建php的编译环境 菜单栏Tools > Build System > New Build Syste"
 ---
 
 开始学习`js`,先在`sublime`上搭建`js`的编译环境

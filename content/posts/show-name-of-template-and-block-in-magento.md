@@ -5,6 +5,7 @@ slug: "show-name-of-template-and-block-in-magento"
 categories: ["It"]
 tags: ["magento"]
 ShowToc: true
+summary: "Magento 的执行控制器不直接将数据传给试图,相反的视图将直接引用模型,从模型取数据。这样的设计就导致了视图被拆分成两 部 分,块(Block)和模板(Template)。块是 PHP 对象,而模板是原始 PHP 文"
 ---
 
 # 背景： 关于template和block
