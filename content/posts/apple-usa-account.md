@@ -1,13 +1,13 @@
 ---
-title: "美区apple账号的申请和使用"
+title: "美区 apple 账号的申请和使用"
 date: 2017-07-21T22:16:32+08:00
 slug: "apple-usa-account"
-categories: ["Software"]
-tags: ["Apple"]
+categories: ["工具"]
+tags: ["macOS"]
 ShowToc: true
 comments: true
-summary: "iphone上部分app只有美区账号才可以下载，因此申请一个美区账号很有必要。"
-draft: true
+summary: "申请美区 Apple ID 的完整步骤，以及用 Workflow 快速在中区与美区账号之间切换。"
+draft: false
 ---
 
 iphone上部分app只有美区账号才可以下载，因此申请一个美区账号很有必要。

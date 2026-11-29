@@ -1,8 +1,9 @@
 ---
-title: "phpstorm插件"
+title: "PhpStorm 常用插件与配置"
 date: 2016-07-12T19:34:16+08:00
-categories: ["Editor"]
-tags: ["PHP", "PhpStorm"]
+categories: ["工具"]
+tags: ["PhpStorm"]
+summary: "装上 Vim 插件、Xdebug 调试、WakaTime 统计、Scroll From Source 定位等 PhpStorm 常用插件与配置，记录代码习惯并提升文件定位效率。"
 ---
 
 <!--more-->

@@ -1,11 +1,12 @@
 ---
-title: "php开发者mac必装软件 - 终极版本"
+title: "php 开发者 mac 必装软件 - 终极版本"
 date: 2017-06-28T11:22:46+08:00
 slug: "mac-must-install-software"
-categories: ["Software"]
+categories: ["工具"]
+tags: ["macOS"]
 comments: true
-summary: "最新的一版mac软件列表"
-draft: true
+summary: "php 开发者 Mac 必备软件清单：终端 iTerm2 + oh-my-zsh、Postman 调接口、SequelPro 与 Medis 看数据、SourceTree 管 Git，以及一批提效小工具。"
+draft: false
 ---
 
 最新的一版mac软件列表
