@@ -2,8 +2,8 @@
 title: "sublime3144版本搭建php开发环境"
 date: 2016-07-11T17:36:35+08:00
 slug: "sublime3144-build-php-develop-environment"
-categories: ["software"]
-tags: ["php", "sublime"]
+categories: ["Software"]
+tags: ["PHP", "Sublime"]
 ShowToc: true
 summary: "sublime是兼备美观、轻便、扩展性强为一身的最强大的编辑器之一（没有之一的话会被打的吧） 最新版的sublime自带的GOTO功能解决了php需要安装ctags插件才能进行跳转的不方便之处，无需手动生成tags文件即"
 ---

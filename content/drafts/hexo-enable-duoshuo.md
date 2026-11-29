@@ -2,8 +2,8 @@
 title: "hexo支持多说评论"
 date: 2016-07-05T20:12:33+08:00
 slug: "hexo-enable-duoshuo"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 summary: "2018-10-16：多说已经倒闭很多年了 --- 只需要三步即可让你的hexo主题支持评论 1. 去多说登录，设置short name 2. 将上面的short name 加入配置themes/landscape/_c"
 draft: true
 ---

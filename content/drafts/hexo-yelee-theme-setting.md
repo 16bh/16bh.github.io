@@ -2,8 +2,8 @@
 title: "hexo的yelee主题设置"
 date: 2016-07-27T12:13:56+08:00
 slug: "hexo-yelee-theme-setting"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 ShowToc: true
 summary: "yeele主题是个比较成熟的主题，基本上不需要修改源代码，安装各种插件。只修改配置文件就可以得到很好的展示效果"
 draft: true

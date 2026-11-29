@@ -2,8 +2,8 @@
 title: "如何在Mac上安装Windows"
 date: 2018-05-28T18:34:20+08:00
 slug: "how-to-install-windows-on-mac"
-categories: ["software"]
-tags: ["mac", "windows"]
+categories: ["Software"]
+tags: ["Mac", "Windows"]
 ShowToc: true
 comments: true
 summary: "如何在 Mac 上通过“启动转换”安装 Windows"

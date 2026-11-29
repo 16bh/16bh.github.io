@@ -3,7 +3,7 @@ title: "博客迁移到 Hugo：从这里继续写"
 date: 2026-11-29T16:58:00+08:00
 aliases:
   - "/hello-world/"
-categories: ["blog"]
+categories: ["Blog"]
 tags: ["hugo"]
 ShowToc: false
 comments: false

@@ -1,7 +1,7 @@
 ---
 title: "游泳笔记"
 date: 2017-07-17T10:09:40+08:00
-tags: ["swim", "life"]
+tags: ["游泳", "生活"]
 ShowToc: true
 comments: true
 ---

@@ -2,8 +2,8 @@
 title: "phpstorm生成函数调用关系"
 date: 2017-10-16T16:25:39+08:00
 slug: "phpstorm-generate-Call-Hierarchy"
-categories: ["software"]
-tags: ["phpstorm"]
+categories: ["Software"]
+tags: ["PhpStorm"]
 ShowToc: true
 comments: true
 summary: "知乎上有人提问如何生成函数调用路程图 原问题见： https://www.zhihu.com/question/34495043/answer/244410441"

@@ -3,7 +3,7 @@ title: "mac下php开发环境搭建:nginx+mysql+php+php-fpm"
 date: 2016-06-30T18:21:57+08:00
 slug: "buid-php-develope-environment-on-mac-include-nginx-mysql-php-php-fpm"
 categories: ["It"]
-tags: ["php", "环境"]
+tags: ["PHP", "环境"]
 ShowToc: true
 summary: "如果要使用apache服务器的话，可以考虑windows环境下可以安装集成环境，phpstudy、xampp mac下也有集成环境：MAMP,基础功能不能切换php版本，高级功能收费 另外，mac自带了apache和ph"
 ---

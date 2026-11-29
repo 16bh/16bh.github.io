@@ -2,8 +2,8 @@
 title: "hexo如何安装主题"
 date: 2016-07-05T11:43:41+08:00
 slug: "how-to-install-hexo-theme"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 ShowToc: true
 summary: "以landscape-plus主题为例,该主题是在默认主题landscape结合国人的使用习惯改进的 终端执行命令"
 draft: true

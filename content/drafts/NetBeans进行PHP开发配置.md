@@ -1,8 +1,8 @@
 ---
 title: "NetBeans进行PHP开发配置"
 date: 2016-07-26T16:45:23+08:00
-categories: ["编辑器", "netbeans"]
-tags: ["netbeans", "php"]
+categories: ["Editor"]
+tags: ["NetBeans", "PHP"]
 ---
 
 <!--more-->

@@ -2,8 +2,8 @@
 title: "第一次使用Hexo"
 date: 2016-07-05T17:14:59+08:00
 slug: "how-to-use-hexo"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 ShowToc: true
 summary: "通过github和hexo搭建博客 参考这篇博文:https://github.com/xirong/my-git/blob/master/use-gitlab-github-together.md 方法是一个仓库使用g"
 draft: true

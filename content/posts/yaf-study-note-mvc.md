@@ -3,7 +3,7 @@ title: "yaf学习笔记 - MVC模式"
 date: 2017-06-12T18:59:00+08:00
 slug: "yaf-study-note-mvc"
 categories: ["It"]
-tags: ["yaf"]
+tags: ["Yaf"]
 comments: true
 summary: "当我们访问demo项目的时候，在页面上展示了Hello World! I am Stranger，其实是通过MVC模式实现的 运行流程如下图所示（摘自鸟哥文档）： Yaf运行流程(摘自鸟哥文档)"
 ---

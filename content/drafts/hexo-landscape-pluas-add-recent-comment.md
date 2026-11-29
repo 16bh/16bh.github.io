@@ -2,8 +2,8 @@
 title: "hexo侧边栏安装最近评论小物件"
 date: 2016-07-06T14:10:06+08:00
 slug: "hexo-landscape-pluas-add-recent-comment"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 summary: "前提：你的hexo已经配置了多说 多说已经倒闭很多年了 --- 先themes/landscape-plus/layout/_widget目录下新建小物件duoshuo_recent_comments.ejs，编辑如下："
 draft: true
 ---

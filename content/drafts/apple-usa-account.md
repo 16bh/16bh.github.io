@@ -2,8 +2,8 @@
 title: "美区apple账号的申请和使用"
 date: 2017-07-21T22:16:32+08:00
 slug: "apple-usa-account"
-categories: ["software"]
-tags: ["apple"]
+categories: ["Software"]
+tags: ["Apple"]
 ShowToc: true
 comments: true
 summary: "iphone上部分app只有美区账号才可以下载，因此申请一个美区账号很有必要。"

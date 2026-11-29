@@ -3,7 +3,7 @@ title: "使用composer"
 date: 2017-08-04T15:27:25+08:00
 slug: "using-composer"
 categories: ["It"]
-tags: ["composer"]
+tags: ["Composer"]
 ShowToc: true
 comments: true
 summary: "方法一： 修改 composer 的全局配置文件（推荐方式） 打开命令行窗口（windows用户）或控制台（Linux、Mac 用户）并执行如下命令： 方法二： 修改当前项目的 composer.json 配置文件： 打"

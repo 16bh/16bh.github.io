@@ -3,7 +3,7 @@ title: "[译]给用户grid表增加新的column"
 date: 2016-08-29T16:19:31+08:00
 slug: "magento-add-column-of-grid-table"
 categories: ["It"]
-tags: ["magento"]
+tags: ["Magento"]
 ShowToc: true
 summary: "来源：http://magento.stackexchange.com/questions/5973/adding-columns-to-customer-grid-using-observer-or-overridin"
 ---

@@ -3,7 +3,7 @@ title: "一款比man更好用的工具：tldr"
 date: 2018-10-16T23:05:10+08:00
 slug: "a-command-more-powerful-than-man"
 categories: ["It"]
-tags: ["shell"]
+tags: ["Shell"]
 ShowToc: true
 comments: true
 summary: "感谢duang duang给我介绍的一款实用的小工具:tldr tldr的官网介绍 tldr = too long don't read 通常我们碰到一个陌生或很长时间没用过的command命令的时候不会用，会用man来"

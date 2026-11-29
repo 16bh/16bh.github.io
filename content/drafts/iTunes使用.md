@@ -1,8 +1,8 @@
 ---
 title: "iTunes使用"
 date: 2017-04-11T11:15:45+08:00
-categories: ["software"]
-tags: ["software"]
+categories: ["Software"]
+tags: ["软件"]
 comments: true
 ---
 

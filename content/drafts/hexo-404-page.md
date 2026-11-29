@@ -2,8 +2,8 @@
 title: "设置hexo404页面"
 date: 2016-07-13T11:36:35+08:00
 slug: "hexo-404-page"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 summary: "不爽默认的404页面，那么就换一个吧 在主题的source目录下新建404.html，编辑如下，注意修改第10行homePageUrl的值。"
 draft: true
 ---

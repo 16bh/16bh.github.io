@@ -1,8 +1,8 @@
 ---
 title: "app中h5页面传递用户登陆信息 - session与token"
 date: 2016-07-21T11:10:55+08:00
-categories: ["服务端"]
-tags: ["php", "服务端"]
+categories: ["后端"]
+tags: ["PHP", "服务端"]
 ---
 
 >`app`中用`token`存储用户登录信息

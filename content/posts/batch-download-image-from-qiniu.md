@@ -2,8 +2,8 @@
 title: "七牛测试域名过期后批量下载图片到本地"
 date: 2018-10-15T15:24:04+08:00
 slug: "batch-download-image-from-qiniu"
-categories: ["software"]
-tags: ["hexo", "qiniu"]
+categories: ["Software"]
+tags: ["Hexo", "七牛"]
 ShowToc: true
 comments: true
 summary: "收到邮件，七牛云的测试域名过期了，之前都是免费试用的，看来七牛是发现太多人在白嫖了 博客的图片都是上传到七牛云的域名的 需要迁移出来"

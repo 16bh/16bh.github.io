@@ -2,8 +2,8 @@
 title: "phpstorm修改php文件头模板"
 date: 2017-06-21T16:32:39+08:00
 slug: "phpstorm-php-file-header"
-categories: ["software"]
-tags: ["phpstorm"]
+categories: ["Software"]
+tags: ["PhpStorm"]
 comments: true
 summary: "phpstorm设置新建php文件时的头文件，一个帅气的头文件是不是让你码字的心情都更好了呢 Editor/ File and Code Templates / includes / PHP File Header 可以"
 ---

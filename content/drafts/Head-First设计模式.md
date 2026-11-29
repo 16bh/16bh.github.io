@@ -1,8 +1,8 @@
 ---
 title: "Head First 设计模式の启示"
 date: 2017-04-04T19:10:06+08:00
-categories: ["architect"]
-tags: ["architect", "reading"]
+categories: ["Architect"]
+tags: ["架构", "读书"]
 comments: true
 ---
 

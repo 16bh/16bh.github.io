@@ -1,7 +1,7 @@
 ---
 title: "学日语"
 date: 2017-07-21T10:42:24+08:00
-tags: ["study"]
+tags: ["学习"]
 ShowToc: true
 comments: true
 ---

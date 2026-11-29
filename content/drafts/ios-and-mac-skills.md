@@ -2,8 +2,8 @@
 title: "ios\\macOs技巧"
 date: 2016-10-27T18:14:23+08:00
 slug: "ios-and-mac-skills"
-categories: ["software"]
-tags: ["mac"]
+categories: ["Software"]
+tags: ["Mac"]
 summary: "随便提几个苹果电脑和手机的一些快捷键和小技巧"
 draft: true
 ---

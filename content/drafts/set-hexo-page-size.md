@@ -2,8 +2,8 @@
 title: "分别设置hexo首页、标签页、归档页文章个数"
 date: 2016-07-06T19:12:59+08:00
 slug: "set-hexo-page-size"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 summary: "修改配置文件hexo/_config.yml，找到如下内容： 其中，per_page即为你想要设置的分页个数，如果不想分页的话，设置per_page: 0即可。 一般希望首页展示文章的个数少一些，归档页等页面的文章数目多"
 ShowToc: true
 draft: true

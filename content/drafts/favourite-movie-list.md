@@ -1,7 +1,7 @@
 ---
 title: "Movie List"
 date: 2017-05-31T14:52:42+08:00
-tags: ["list"]
+tags: ["清单"]
 comments: true
 ---
 

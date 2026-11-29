@@ -2,8 +2,8 @@
 title: "hexo绑定DNSPOD代理的狗爹域名"
 date: 2016-07-08T22:42:40+08:00
 slug: "hexo-bind-godaddy-host-name"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 ShowToc: true
 summary: "在godday上购买域名的一次体验"
 draft: true

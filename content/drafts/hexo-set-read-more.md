@@ -2,8 +2,8 @@
 title: "hexo如何让首页的文章只显示一部分并出现查看更多选项"
 date: 2016-07-07T11:37:06+08:00
 slug: "hexo-set-read-more"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 summary: "在文章里想要截取的位置插入 more 注释标记，首页就只显示标记之前的部分，并出现 Read More 按钮"
 draft: true
 ---

@@ -2,8 +2,8 @@
 title: "在oh my zsh的基础上添加终端的欢迎界面"
 date: 2016-06-24T18:16:03+08:00
 slug: "oh-my-zsh-cow-welcome"
-categories: ["software"]
-tags: ["zsh"]
+categories: ["Software"]
+tags: ["Zsh"]
 summary: "2018-10-16：虽然现在不用这个了，但是还是觉得很有趣 --- 先上效果图，就是这只萌萌哒的小牛以及牛说的每日格言啦，怎么做出这种效果呢，往下看。 假设你已经完成了下面的准备工作 *安装了items2+zsh+oh"
 draft: true
 ---

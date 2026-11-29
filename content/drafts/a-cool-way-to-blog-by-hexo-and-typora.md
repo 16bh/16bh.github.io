@@ -2,8 +2,8 @@
 title: "一种酷炫的博客实践方式：hexo+typora"
 date: 2018-10-15T21:14:13+08:00
 slug: "a-cool-way-to-blog-by-hexo-and-typora"
-categories: ["blog"]
-tags: ["hexo", "typora"]
+categories: ["Blog"]
+tags: ["Hexo", "Typora"]
 ShowToc: true
 comments: true
 summary: "博客的图片不能上传到七牛云了，也懒得去折腾那些在线的图床了，还是放在本地最安心 最近发现了mac上超好用又免费的一款markdown工具Typora，Typora自带的图片工具可以将本地图片直接复制到md文件中，并放在自"

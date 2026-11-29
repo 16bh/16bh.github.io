@@ -2,7 +2,7 @@
 title: "多台mac之间的数据同步问题"
 date: 2018-02-28T15:28:11+08:00
 slug: "how-to-sync-data-on-your-macs"
-categories: ["software"]
+categories: ["Software"]
 tags: ["备份"]
 ShowToc: true
 comments: true

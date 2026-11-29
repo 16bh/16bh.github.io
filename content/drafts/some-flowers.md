@@ -1,7 +1,7 @@
 ---
 title: "花"
 date: 2017-10-18T10:57:06+08:00
-tags: ["life"]
+tags: ["生活"]
 ShowToc: true
 comments: true
 ---

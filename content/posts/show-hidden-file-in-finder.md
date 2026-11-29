@@ -2,8 +2,8 @@
 title: "在Finder中查看隐藏文件"
 date: 2016-07-05T22:48:16+08:00
 slug: "show-hidden-file-in-finder"
-categories: ["software"]
-tags: ["finder"]
+categories: ["Software"]
+tags: ["Finder"]
 summary: "在终端中执行： 再按住Option键，单击Finder的图标不放，选择重新开启,即可看到隐藏文件 要取消的话，执行： 再重启Finder即可 (推荐)使用快捷键： command+shif+."
 ShowToc: true
 ---

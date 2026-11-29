@@ -3,7 +3,7 @@ title: "magento报错:Customer website ID must be specified when using the websi
 date: 2016-07-21T10:58:20+08:00
 slug: "Customer-website-ID-must-be-specified-when-using-the-website-scope"
 categories: ["It"]
-tags: ["magento"]
+tags: ["Magento"]
 summary: "根据邮件用户名获取顾客对象时，可以用Customer模块自带的loadByEmail方法。 但是直接使用下面的方法 会报错，错误信息如下： > Customer website ID must be specified "
 ---
 

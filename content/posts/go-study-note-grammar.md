@@ -3,7 +3,7 @@ title: "go学习笔记 - 语法"
 date: 2017-07-31T18:16:25+08:00
 slug: "go-study-note-grammar"
 categories: ["It"]
-tags: ["go"]
+tags: ["Go"]
 ShowToc: true
 comments: true
 summary: "记录学习go语言过程中的一些语法知识。 - 语法简易 - 自动格式化代码，保证所有人代码风格一致 - 并发处理 - 垃圾回收 - 函数多返回值，返回错误 - 要有main包和main函数 - 变量必须要使用，引入的包必须"

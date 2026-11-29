@@ -2,8 +2,8 @@
 title: "hexo blog中怎么插入歌曲"
 date: 2018-11-12T11:15:26+08:00
 slug: "add-music-to-blog"
-categories: ["life"]
-tags: ["music", "hexo"]
+categories: ["Life"]
+tags: ["音乐", "Hexo"]
 ShowToc: true
 comments: true
 summary: ""

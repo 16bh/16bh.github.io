@@ -3,7 +3,7 @@ title: "Magento数据库非EAV模型使用"
 date: 2016-07-14T14:43:35+08:00
 slug: "mysql-in-magento"
 categories: ["It"]
-tags: ["magento", "mysql"]
+tags: ["Magento", "MySQL"]
 ShowToc: true
 summary: "《深入理解Magento第四章 - 模型和ERM模型》指出，模型的使用分为四步： 1. 启用模型 2. 启用资源模型 3. 在资源模型中添加实体(Entity)。对于简单的模型来说,实体就是数据表的名字 4. 为资源模型"
 ---

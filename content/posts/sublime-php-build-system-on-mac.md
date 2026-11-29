@@ -2,8 +2,8 @@
 title: "mac环境sublime配置php编译环境"
 date: 2016-06-28T14:35:34+08:00
 slug: "sublime-php-build-system-on-mac"
-categories: ["software"]
-tags: ["sublime", "php"]
+categories: ["Software"]
+tags: ["Sublime", "PHP"]
 summary: "有时候在写php代码的时候，需要写一些短小的脚本测试，比如empty(),is_null()函数碰到null、false、0等变量时的结果 这些脚本可能就两三句话，想要运行的话，比较麻烦,幸好sublime自带的编译环境"
 ---
 

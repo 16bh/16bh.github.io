@@ -2,7 +2,7 @@
 title: "2017阅读总结"
 date: 2018-03-05T19:08:35+08:00
 slug: "2017-reading-list"
-categories: ["reading"]
+categories: ["Reading"]
 ShowToc: true
 comments: true
 summary: "1. 2017阅读记录 2. 2017阅读关键字 3. 推荐阅读top10 ❏ 风雨平生 ❏ 哈利波特8 ❏ 浪潮之巅（下） ❏ 人类简史（下） ❏ 未来简史 ❏ 我的职业是小说家 ✔ 程序员修炼之道 - 亨特 > 作者"

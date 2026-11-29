@@ -2,8 +2,8 @@
 title: "尝试jekyll"
 date: 2017-07-11T17:16:50+08:00
 slug: "how-to-use-jekyll"
-categories: ["blog"]
-tags: ["jekyll"]
+categories: ["Blog"]
+tags: ["Jekyll"]
 comments: true
 summary: "jekyll是和hexo一样的静态博客框架 一篇关于jekyll的不完全攻略，因为后面还是用的hexo，只是简单尝试一下"
 draft: true

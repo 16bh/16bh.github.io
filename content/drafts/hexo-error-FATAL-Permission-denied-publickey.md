@@ -2,8 +2,8 @@
 title: "运行hexo报错解决方案"
 date: 2016-07-06T12:30:02+08:00
 slug: "hexo-error-FATAL-Permission-denied-publickey"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 ShowToc: true
 summary: "记录几个常见的hexo报错 其实这是git的错误，与hexo木有关系 原因：未配置git 解决方式： 先运行 再修改_config.yml: 原因：ssh连接方式失效 解决方式：换成https连接方式 将_config."
 draft: true

@@ -3,7 +3,7 @@ title: "echo字符串时字符串头部出现空格bug"
 date: 2018-02-06T18:51:50+08:00
 slug: "auto-add-whitespace-at-the-start-of-string-when-echo"
 categories: ["It"]
-tags: ["php"]
+tags: ["PHP"]
 ShowToc: true
 comments: true
 summary: "echo字符串时字符串头部出现了未知的空格 如果是单纯的展示问题不大 但是如果作为接口的返回值，调用方判断字符串时多出的空格就会报错"

@@ -1,7 +1,7 @@
 ---
 title: "hhkb初体验"
 date: 2017-08-17T12:21:10+08:00
-tags: ["life"]
+tags: ["生活"]
 ShowToc: true
 comments: true
 ---

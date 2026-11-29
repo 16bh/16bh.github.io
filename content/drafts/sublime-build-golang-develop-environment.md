@@ -2,8 +2,8 @@
 title: "sublime搭建go-lang开发环境"
 date: 2017-04-11T14:39:36+08:00
 slug: "sublime-build-golang-develop-environment"
-categories: ["software"]
-tags: ["sublime", "go"]
+categories: ["Software"]
+tags: ["Sublime", "Go"]
 comments: true
 ShowToc: true
 draft: true

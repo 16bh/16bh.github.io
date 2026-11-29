@@ -2,8 +2,8 @@
 title: "记录你的编程习惯 - 编辑器通用插件：WakaTime"
 date: 2016-07-11T19:16:05+08:00
 slug: "wakatime-record-coding"
-categories: ["software"]
-tags: ["wakatime"]
+categories: ["Software"]
+tags: ["WakaTime"]
 ShowToc: true
 summary: "和RescueTime等软件不同，WakaTime只专注于记录编程相关的活动，即所有你在编辑器中的操作 先上效果图： WakaTime的使用非常简单，先在[wakaTime的网站](https://wakatime.co"
 ---

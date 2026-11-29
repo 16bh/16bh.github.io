@@ -3,7 +3,7 @@ title: "ssh连接服务器更简单一点"
 date: 2017-07-07T15:50:02+08:00
 slug: "ssh-connect-server-without-password"
 categories: ["It"]
-tags: ["git", "ssh"]
+tags: ["Git", "SSH"]
 comments: true
 summary: "用ssh连接服务器，通常是下面这样的 然后按提示输入密码就连上了 其实，可以更简单一点，我们不需要输入用户名，不需要输入服务器ip地址，甚至不需要输入密码！"
 ShowToc: true

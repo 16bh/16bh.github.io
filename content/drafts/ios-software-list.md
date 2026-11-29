@@ -2,7 +2,7 @@
 title: "Software List - IOS"
 date: 2017-03-13T14:46:55+08:00
 slug: "ios-software-list"
-categories: ["software"]
+categories: ["Software"]
 summary: "列举个人使用的ios软件。"
 ShowToc: true
 draft: true

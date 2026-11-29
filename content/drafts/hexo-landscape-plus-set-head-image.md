@@ -2,8 +2,8 @@
 title: "hexo菜单栏背景图片设置"
 date: 2016-07-08T23:15:35+08:00
 slug: "hexo-landscape-plus-set-head-image"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 summary: "landscape-plus主题默认关闭了顶部的大图，如需开启，取消header.styl第33行的注释即可。 如需修改高度： 随机切换背景图片效果设置："
 draft: true
 ---

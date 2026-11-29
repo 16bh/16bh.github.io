@@ -3,7 +3,7 @@ title: "2017年4月php面试"
 date: 2017-05-26T17:39:25+08:00
 slug: "php-review-note-on-2017-06"
 categories: ["It"]
-tags: ["php", "review"]
+tags: ["PHP", "复习"]
 comments: true
 summary: "已面试5家公司，记录一些有代表性的面试题 - 美吉生物 - cookie对称加密 - (跨域)单点登录 - 扫一扫登录的原理 - 如何判断添加索引是否生效 explain sql - sql如何优化 - 趣头条 - ph"
 ---

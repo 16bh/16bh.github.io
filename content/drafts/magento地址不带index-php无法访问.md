@@ -1,8 +1,8 @@
 ---
 title: "magento地址不带index.php无法访问？"
 date: 2016-07-12T18:37:06+08:00
-categories: ["magento开发"]
-tags: ["magento"]
+categories: ["Magento"]
+tags: ["Magento"]
 ---
 
 有时候，如果`url`不带`index.php`会报403nginx错误

@@ -3,7 +3,7 @@ title: "Magento后台配置攻略"
 date: 2017-04-10T18:57:15+08:00
 slug: "magento-system-config-summary"
 categories: ["It"]
-tags: ["magento"]
+tags: ["Magento"]
 comments: true
 summary: "- 设置magento后台配置 - magento后台配置保存后触发的事件 以Core模块etc目录下的system.xml为例 有config - sections - groups - fields四个层级 如上面的"
 ShowToc: true

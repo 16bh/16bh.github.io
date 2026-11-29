@@ -3,7 +3,7 @@ title: "解决重启后私钥失效的问题"
 date: 2017-07-07T16:26:09+08:00
 slug: "fix-invalid-private-key-after-reboot"
 categories: ["It"]
-tags: ["git"]
+tags: ["Git"]
 ShowToc: true
 comments: true
 summary: "通过ssh-add的方式添加私钥后，重启后会导致私钥无效，需要重新添加 原因是ssh-add的方法是将private key加入到ssh-agent中，而ssh-agent是用来临时存储私钥的session服务 整理了一"

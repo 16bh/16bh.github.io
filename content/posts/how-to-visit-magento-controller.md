@@ -3,7 +3,7 @@ title: "访问模块中的controller"
 date: 2016-06-30T18:27:55+08:00
 slug: "how-to-visit-magento-controller"
 categories: ["It"]
-tags: ["magento"]
+tags: ["Magento"]
 ShowToc: true
 summary: "magento与别的框架的不同之处之一：路由规则通过xml文件进行配置 参考：《深入理解magento 第二章》 简单介绍magento的控制器。"
 ---

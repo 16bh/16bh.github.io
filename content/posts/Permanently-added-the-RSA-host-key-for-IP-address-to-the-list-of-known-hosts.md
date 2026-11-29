@@ -3,7 +3,7 @@ title: "Permanently added the RSA host key for IP address to the list of known h
 date: 2017-07-26T18:27:02+08:00
 slug: "Permanently-added-the-RSA-host-key-for-IP-address-to-the-list-of-known-hosts"
 categories: ["It"]
-tags: ["hexo", "git", "ssh"]
+tags: ["Hexo", "Git", "SSH"]
 ShowToc: true
 comments: true
 summary: "将Hexo项目托管到Coding.net后，使用hexo g -d提交代码后报下面的Warning Permanently added the RSA host key for IP address '123.59.85"

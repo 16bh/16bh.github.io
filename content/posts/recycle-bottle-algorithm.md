@@ -3,7 +3,7 @@ title: "回收饮料瓶问题"
 date: 2017-06-08T14:43:54+08:00
 slug: "recycle-bottle-algorithm"
 categories: ["It"]
-tags: ["php", "算法"]
+tags: ["PHP", "算法"]
 comments: true
 summary: "x瓶饮料，喝完了每y个空瓶可以兑换一瓶新的饮料（y<x）,求总共可以喝多少瓶饮料？ 如x=10,y=2时， - 第一次喝10瓶，得到10个空瓶，换5瓶 - 第二次喝5瓶，得到5个空瓶，换2瓶，剩1个空瓶 - 第三次喝2瓶"
 ---

@@ -2,7 +2,7 @@
 title: "读书笔记：如何快速阅读"
 date: 2018-10-17T22:42:57+08:00
 slug: "fast-read-skill"
-categories: ["reading"]
+categories: ["Reading"]
 ShowToc: true
 comments: true
 summary: "最近看了一些关于阅读技巧的书，作者本人都是爱读书并且看书贼快的，一天可以看好几本那种。 以下是书单，点击可跳转到对应的豆瓣链接： [《高效阅读》，[日]渡边康弘](https://book.douban.com/subj"

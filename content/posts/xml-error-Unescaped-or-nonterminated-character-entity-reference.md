@@ -3,7 +3,7 @@ title: "[xml error]Unescaped & or nonterminated character/entity reference"
 date: 2017-04-01T15:48:36+08:00
 slug: "xml-error-Unescaped-or-nonterminated-character-entity-reference"
 categories: ["It"]
-tags: ["xml"]
+tags: ["XML"]
 comments: true
 summary: "xml的某个标签中的值包含了&，会报下面的错误 Unescaped & or nonterminated character/entity reference"
 ---

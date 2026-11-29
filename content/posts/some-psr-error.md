@@ -3,7 +3,7 @@ title: "一些psr2规范示例"
 date: 2017-04-01T16:19:26+08:00
 slug: "some-psr-error"
 categories: ["It"]
-tags: ["psr"]
+tags: ["PSR"]
 comments: true
 summary: "给phpStorm安装phpcs之后，碰到的psr问题都记录下来 - A file SHOULD declare new symbols (classes, functions, constants, etc.) and"
 ---

@@ -2,8 +2,8 @@
 title: "通过Fiddler工具进行接口代理-改变线上网页的显示结果"
 date: 2016-01-18T22:16:53+08:00
 slug: "use-fiddler-to-change-website-cotent"
-categories: ["software"]
-tags: ["fiddler"]
+categories: ["Software"]
+tags: ["Fiddler"]
 summary: "Fiddler是抓取请求的工具的一种，类似的还有Charles等，使用Fidder之前应先关闭其他的代理工具 需求如下： 网站前端和服务端配合开发了一个页面，会调取接口A的数据并在页面上呈现，现在由于业务要求需要开发新的"
 ---
 

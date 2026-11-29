@@ -2,8 +2,8 @@
 title: "landscape-plus主题代码高亮测试"
 date: 2016-07-07T10:50:25+08:00
 slug: "hexo-landscapse-plus-code-highlight-test"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 ShowToc: true
 summary: "IT博客怎么能没有代码高亮的功能呢 hexo支持代码块的高亮，使用方式是在第一个\\\\\\后面接空格+语言名称,还可以在语言名称后面加上代码块的标题 2018-10-16：回头看看，这tm不就是markdown自带的功能吗。"
 draft: true

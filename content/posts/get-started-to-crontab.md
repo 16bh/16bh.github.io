@@ -3,7 +3,7 @@ title: "crontab入门"
 date: 2017-07-12T17:43:43+08:00
 slug: "get-started-to-crontab"
 categories: ["It"]
-tags: ["crontab"]
+tags: ["Crontab"]
 ShowToc: true
 comments: true
 summary: "crontab用来定时执行脚本 为什么要定时执行脚本： - 异步处理，如下单赠品，计算用户会员等 - 自动化，如整点时间让用户可以签到，凌晨五点恢复游戏内体力等。"

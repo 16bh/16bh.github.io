@@ -2,7 +2,7 @@
 title: "使用mtr工具检测网络"
 date: 2017-07-12T17:21:07+08:00
 slug: "use-mtr-detect-network-status"
-categories: ["software"]
+categories: ["Software"]
 tags: ["mtr"]
 ShowToc: true
 comments: true

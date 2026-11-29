@@ -3,7 +3,7 @@ title: "yaf学习笔记 - mac环境下的安装运行"
 date: 2017-06-08T11:16:47+08:00
 slug: "yaf-study-note-install"
 categories: ["It"]
-tags: ["yaf"]
+tags: ["Yaf"]
 comments: true
 summary: "基于macos系统，PHP版本7.0.19 Yaf = yet another framework 鸟哥用C语言编写的一个PHP扩展，致力于解决框架影响性能这一经典问题 Yaf框架 = 最不像框架的框架 = 对高性能有要"
 ShowToc: true

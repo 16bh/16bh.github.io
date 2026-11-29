@@ -2,8 +2,8 @@
 title: "phpStorm快捷键个人设置"
 date: 2017-04-12T15:12:11+08:00
 slug: "phpstorm-key-maps"
-categories: ["software"]
-tags: ["phpstorm"]
+categories: ["Software"]
+tags: ["PhpStorm"]
 comments: true
 summary: "自定义phpstorm快捷键，类sublime风格 从以下编辑器切换到phpstorm的可以直接使用原先的快捷键： 直接搜索快捷键的关键字修改 - 打开项目Project >command+\\ - 在项目中定位当前文件S"
 ShowToc: true

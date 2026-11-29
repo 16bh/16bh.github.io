@@ -2,8 +2,8 @@
 title: "hexo中添加github组件"
 date: 2017-07-27T16:29:00+08:00
 slug: "hexo-yelee-add-github-widget"
-categories: ["blog"]
-tags: ["hexo", "github"]
+categories: ["Blog"]
+tags: ["Hexo", "GitHub"]
 ShowToc: true
 comments: true
 summary: "Hexo的yelee支持添加github组件。"

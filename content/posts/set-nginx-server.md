@@ -3,7 +3,7 @@ title: "mac下nginx服务器设置虚拟主机"
 date: 2016-07-07T12:48:38+08:00
 slug: "set-nginx-server"
 categories: ["It"]
-tags: ["php", "nginx"]
+tags: ["PHP", "Nginx"]
 ShowToc: true
 summary: "搭建好了php的开发环境之后,用localhost就可以访问nginx或apache的文件根目录了,如果想用域名来访问的话，就需要设置虚拟主机了 已经搭建了nginx+mysql+php+php-fpm的开发环境 mac"
 ---

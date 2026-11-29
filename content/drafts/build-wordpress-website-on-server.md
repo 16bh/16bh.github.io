@@ -2,7 +2,7 @@
 title: "从头折腾wordpress插件"
 date: 2017-07-14T14:46:37+08:00
 categories: ["It"]
-tags: ["server"]
+tags: ["服务器"]
 ShowToc: true
 comments: true
 ---

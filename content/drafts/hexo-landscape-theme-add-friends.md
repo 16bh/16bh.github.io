@@ -2,8 +2,8 @@
 title: "hexo侧边栏增加链接小物件"
 date: 2016-07-06T10:27:09+08:00
 slug: "hexo-landscape-theme-add-friends"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 summary: "*1. 新建widget* themes/landscape/layout/_widget目录下新建文件links.ejs,并写入一下内容 *2. 修改配置文件* themes/landscape/_config.yml"
 draft: true
 ---

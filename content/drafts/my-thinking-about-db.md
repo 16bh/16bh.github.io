@@ -1,7 +1,7 @@
 ---
 title: "my thinking about db"
 date: 2017-07-28T15:10:08+08:00
-tags: ["mysql"]
+tags: ["MySQL"]
 ShowToc: true
 comments: true
 ---

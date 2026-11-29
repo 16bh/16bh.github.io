@@ -2,7 +2,7 @@
 title: "php开发者mac必装软件 - 终极版本"
 date: 2017-06-28T11:22:46+08:00
 slug: "mac-must-install-software"
-categories: ["software"]
+categories: ["Software"]
 comments: true
 summary: "最新的一版mac软件列表"
 draft: true

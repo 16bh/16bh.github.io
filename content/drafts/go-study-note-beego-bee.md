@@ -1,7 +1,7 @@
 ---
 title: "go学习笔记：Beego"
 date: 2017-07-27T15:33:17+08:00
-tags: ["go"]
+tags: ["Go"]
 ShowToc: true
 comments: true
 ---

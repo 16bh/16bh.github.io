@@ -2,8 +2,8 @@
 title: "hexo文章的分类和标签"
 date: 2016-07-19T16:48:04+08:00
 slug: "hexo-show-categories-and-tags"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 ShowToc: true
 summary: "给博客文章增加分类和标签。"
 draft: true

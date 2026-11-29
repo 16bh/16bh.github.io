@@ -2,8 +2,8 @@
 title: "将Hexo网站托管到Coding.net"
 date: 2017-07-12T16:37:04+08:00
 slug: "using-Coding-host-website-code"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 ShowToc: true
 comments: true
 summary: "使用Coding提供的pages服务，将网站的代码备份一份在Coding.net 修改域名解析，访问网站时国内用户访问github pages，国内用户访问coding pages"

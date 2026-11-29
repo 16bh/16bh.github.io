@@ -3,7 +3,7 @@ title: "使用pecl终端命令安装php扩展"
 date: 2018-04-27T14:28:17+08:00
 slug: "brew-php-7-0-and-pecl-install-php-extension"
 categories: ["It"]
-tags: ["pecl", "php"]
+tags: ["PECL", "PHP"]
 ShowToc: true
 comments: true
 summary: "brew不支持php70扩展的安装了，改用pecl 安装完要配置环境变量,加入.zshrc文件 启动关闭的命令也变了 参考一下的教程，安装pear，安装完之后就可以使用pecl命令安装管理php扩展了 [在Mac上安装p"

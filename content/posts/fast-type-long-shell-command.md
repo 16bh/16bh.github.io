@@ -2,8 +2,8 @@
 title: "mac下快速输入长命令行的两种方法"
 date: 2016-06-24T18:18:52+08:00
 slug: "fast-type-long-shell-command"
-categories: ["software"]
-tags: ["shell"]
+categories: ["Software"]
+tags: ["Shell"]
 ShowToc: true
 summary: "本文介绍两种在mac下快捷输入长命令行的方法 以启动redis服务的命令/usr/local/bin/redis-server /etc/redis.conf为例 这样，别名就设置好了 直接在终端使用redis.star"
 ---

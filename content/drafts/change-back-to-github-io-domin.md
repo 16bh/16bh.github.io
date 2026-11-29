@@ -2,8 +2,8 @@
 title: "博客域名切回github"
 date: 2018-10-10T11:39:27+08:00
 slug: "change-back-to-github-io-domin"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 ShowToc: true
 comments: true
 summary: "域名过期，换回原来的github的域名 但是访问16bh.github.io仍然跳转到原来配置的域名。"

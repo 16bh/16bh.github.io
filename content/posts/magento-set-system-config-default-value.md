@@ -3,7 +3,7 @@ title: "magento设置后台配置的默认值"
 date: 2016-07-20T14:19:02+08:00
 slug: "magento-set-system-config-default-value"
 categories: ["It"]
-tags: ["magento"]
+tags: ["Magento"]
 summary: "在《magento新建模块的后台配置》 中设置了系统的后台配置选项后，可以在config.xml中设置后台配置的默认值 其中，app_options、app_setting、user_name、pass_word均为你在"
 ---
 

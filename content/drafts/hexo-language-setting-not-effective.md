@@ -2,8 +2,8 @@
 title: "hexo语言设置未生效解决办法"
 date: 2017-03-30T19:11:45+08:00
 slug: "hexo-language-setting-not-effective"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 comments: true
 summary: "修改了hexo的language没有生效，可能是你没有执行hexo clean！"
 draft: true

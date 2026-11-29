@@ -2,8 +2,8 @@
 title: "hexo nexT主题新增分类页和标签页"
 date: 2017-03-30T19:35:59+08:00
 slug: "hexo-nexT-theme-add-categories-and-tags"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 comments: true
 summary: "切换到nexT主题后，默认是没有分类页和标签页的，要自己新建。"
 ShowToc: true

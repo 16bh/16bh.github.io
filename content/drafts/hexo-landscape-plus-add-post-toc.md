@@ -2,8 +2,8 @@
 title: "landscape-plus主题增加hexo文章目录功能"
 date: 2016-07-06T14:59:23+08:00
 slug: "hexo-landscape-plus-add-post-toc"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 summary: "第一步，编辑themes\\landscape-plus\\layout\\_partial\\article.ejs文件，在<%- post.content %>这一行之前加入如下代码:"
 draft: true
 ---

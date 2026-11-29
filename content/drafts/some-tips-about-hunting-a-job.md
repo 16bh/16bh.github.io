@@ -1,7 +1,7 @@
 ---
 title: "个人找工作的一些经验"
 date: 2017-07-21T10:27:13+08:00
-tags: ["job"]
+tags: ["求职"]
 ShowToc: true
 comments: true
 ---

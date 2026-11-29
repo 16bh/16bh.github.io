@@ -2,8 +2,8 @@
 title: "go学习笔记：用vscode搭建go开发环境"
 date: 2017-04-11T16:26:03+08:00
 slug: "go-study-note-vscode"
-categories: ["software"]
-tags: ["vscode", "go"]
+categories: ["Software"]
+tags: ["VSCode", "Go"]
 comments: true
 summary: "用vsc开发go。 command+,打开偏好设置 >否则使用vscode的调试功能的时候会报错： Failed to continue: \"Cannot find Delve debugger. Install fro"
 ---

@@ -3,7 +3,7 @@ title: "在magento中配置使用redis缓存"
 date: 2016-06-21T18:30:09+08:00
 slug: "redis-in-magento"
 categories: ["It"]
-tags: ["magento", "redis"]
+tags: ["Magento", "Redis"]
 ShowToc: true
 summary: "php常用的缓存工具：memcached和redis,本文讲的是在magento框架中借助magento的模块来使用redis"
 ---

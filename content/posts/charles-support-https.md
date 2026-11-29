@@ -2,8 +2,8 @@
 title: "charles支持https"
 date: 2018-03-02T18:19:52+08:00
 slug: "charles-support-https"
-categories: ["software"]
-tags: ["charles"]
+categories: ["Software"]
+tags: ["Charles"]
 ShowToc: true
 comments: true
 summary: "安装好charles之后，设置以支持https抓包。 Proxy/SSL Proxying Settings 将Host和Port都设置为*，就可以抓取所有的https请求 Help/SSL Proxying/Insta"

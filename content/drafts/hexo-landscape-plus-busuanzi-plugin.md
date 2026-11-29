@@ -2,8 +2,8 @@
 title: "hexo的landscape-plus主题安装不蒜子访问量统计插件"
 date: 2016-07-06T12:04:15+08:00
 slug: "hexo-landscape-plus-busuanzi-plugin"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 summary: "修改themes/landscape-plus/layout/_partial/footer.ejs如下："
 draft: true
 ---

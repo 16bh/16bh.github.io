@@ -2,8 +2,8 @@
 title: "hexo菜单栏创建留言板"
 date: 2016-07-06T13:34:33+08:00
 slug: "hexo-new-page"
-categories: ["blog"]
-tags: ["hexo"]
+categories: ["Blog"]
+tags: ["Hexo"]
 summary: "在命令行里面输入： 然后你会发现source里面多了个目录message，里面有个index.md 再编辑themes/landscape-plus/_config.yml，加入留言板: /message,如下所示： 最"
 draft: true
 ---

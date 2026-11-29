@@ -3,7 +3,7 @@ title: "如何清除magento缓存"
 date: 2016-06-24T18:28:34+08:00
 slug: "flush-magento-cache"
 categories: ["It"]
-tags: ["magento"]
+tags: ["Magento"]
 ShowToc: true
 summary: "直接删除文件夹：项目根目录/var/cache(需要先暂停nginx服务) 在终端删除的命令行： 可以建立别名，后面快捷删除 注意：如果没有安装过oh my zsh，那么需要将上面命令中的 .zshrc 换成 .bash"
 ---

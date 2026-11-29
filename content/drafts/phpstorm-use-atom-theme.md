@@ -2,8 +2,8 @@
 title: "phpstorm安装Atom主题"
 date: 2017-04-27T18:47:52+08:00
 slug: "phpstorm-use-atom-theme"
-categories: ["software"]
-tags: ["phpstorm", "atom"]
+categories: ["Software"]
+tags: ["PhpStorm", "Atom"]
 comments: true
 draft: true
 ---

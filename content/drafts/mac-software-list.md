@@ -2,7 +2,7 @@
 title: "SoftWare List - Mac"
 date: 2016-08-16T14:12:44+08:00
 slug: "mac-software-list"
-categories: ["software"]
+categories: ["Software"]
 summary: "列举一些个人使用的mac软件 --- 更新时间：2017年3月13日14:41 更新内容：增加部分软件，并给软件打分"
 ShowToc: true
 draft: true

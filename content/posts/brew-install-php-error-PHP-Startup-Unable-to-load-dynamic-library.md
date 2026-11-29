@@ -3,7 +3,7 @@ title: "mac环境下通过homebrew安装的php报错解决：PHP Startup: Unable
 date: 2016-06-23T18:22:39+08:00
 slug: "brew-install-php-error-PHP-Startup-Unable-to-load-dynamic-library"
 categories: ["It"]
-tags: ["php", "brew"]
+tags: ["PHP", "Homebrew"]
 ShowToc: true
 summary: "*注：可以直接查看最下面的解决方案* 事情的起因是这样的： 通过下面的命令安装imagic扩展（不要问我为什么装这玩意儿，抽风了可能） brew install php55-imagick 运行 php --versio"
 ---

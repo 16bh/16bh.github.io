@@ -2,8 +2,8 @@
 title: "jupyter support php"
 date: 2017-11-20T16:28:48+08:00
 slug: "jupyter-support-php"
-categories: ["software"]
-tags: ["jupyter", "php"]
+categories: ["Software"]
+tags: ["Jupyter", "PHP"]
 ShowToc: true
 comments: true
 summary: "ignore: not used now As we know, jupyter support python originally. It can also support other language like ph"

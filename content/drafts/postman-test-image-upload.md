@@ -2,8 +2,8 @@
 title: "postman模拟图片上传"
 date: 2017-08-10T15:30:32+08:00
 slug: "postman-test-image-upload"
-categories: ["software"]
-tags: ["postman"]
+categories: ["Software"]
+tags: ["Postman"]
 ShowToc: true
 comments: true
 draft: true

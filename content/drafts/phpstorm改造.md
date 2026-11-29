@@ -1,8 +1,8 @@
 ---
 title: "phpstorm插件"
 date: 2016-07-12T19:34:16+08:00
-categories: ["编辑器", "Phpstorm"]
-tags: ["php", "phpstorm"]
+categories: ["Editor"]
+tags: ["PHP", "PhpStorm"]
 ---
 
 <!--more-->

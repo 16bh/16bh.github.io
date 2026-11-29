@@ -3,7 +3,7 @@ title: "安装redis后清除magento缓存失效解决方案"
 date: 2016-06-30T18:30:57+08:00
 slug: "flush-magento-cache-after-use-redis"
 categories: ["It"]
-tags: ["magento", "redis"]
+tags: ["Magento", "Redis"]
 summary: "在《如何清除magento缓存》一文中介绍了清除magento缓存的三种方法 2016.6.27 --- 前几天给mac安装了redis服务器之后，今天在开发的过程中，先修改了一些配置文件，然后像往常一样用删除var下的"
 ---
 

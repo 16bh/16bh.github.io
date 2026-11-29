@@ -1,7 +1,7 @@
 ---
 title: "互联网思考"
 date: 2017-10-18T14:36:42+08:00
-tags: ["reading"]
+tags: ["读书"]
 ShowToc: true
 comments: true
 ---
