@@ -53,7 +53,8 @@ env = "production"
 title = "凡·间"
 description = "小凡的个人博客：工作所得、软件收录、读书与随笔"
 keywords = ["Blog", "Hexo", "Hugo", "IT"]
-author = "小凡"
+# 单作者博客，列表与文章页不再展示作者名
+hideAuthor = true
 defaultTheme = "auto"
 ShowReadingTime = false
 # 阅读时长改为按固定速度在模板里估算（不用 Hugo 默认的 213 词/分钟）
