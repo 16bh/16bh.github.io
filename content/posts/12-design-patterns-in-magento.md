@@ -189,3 +189,38 @@ Magento使用`config.xml`存储并定义观察者。使用`Mage::dispatchEvent�
 >
 Magento its event-driven architecture is a result of an implementation of the observer pattern. By defining observers (or listeners), extra code can be hooked which will be called upon as the observed event fires. Magento uses its XML-data storage to define observers. If an event is fired with Mage::dispatchEvent($eventName, $data), the data storage will be consulted and the appropriate observers for $event will be fired.
 In addition to using modules, events can be used to customize existing logic without touching the existing code.
+
+## 补充：这篇翻译里的两个实际判断
+
+这是一篇关于 Magento 1 架构的设计模式综述，内容本身准确度不错（原文出处是 Ryan Street 的系列）。补两点读的时候需要知道的事。
+
+### “Magento 是过度设计”这个判断的语境
+
+原文开篇说“Magento 的架构有时被认为是过度设计了”。这句话在 2017 年很流行，但要说清它的**语境**：Magento 1 是为“多店铺、多语言、可被第三方模块深度定制”设计的电商平台，它的 XML 配置驱动、完全可覆盖的模型层、事件系统，都是为这个目标服务的。
+
+对一个只卖 10 个 SKU 的简单商城来说，这些确实过重；但对需要接 ERP、接支付、接第三方物流的复杂业务，它换来的好处是**不用改核心代码就能扩展**。所以“过度设计”的评价取决于需求规模，不是框架本身的问题。
+
+这个判断后来被市场验证了一部分：Magento 2 在保持同样架构理念的同时大幅简化了目录结构，但依然被认为学习曲线陡峭——说明复杂性有一部分来自电商业务本身。
+
+### 这 12 种模式在今天还值得看
+
+虽然讲的是 Magento 1，但这 12 个模式中的多数是**框架通用**的，换个语言照样适用：
+
+| 模式 | Magento 里的载体 | 今天的对应 |
+|---|---|---|
+| 观察者 | `config.xml` 里的事件监听 | 任何事件总线、Spring 的 `@EventListener` |
+| 单例 | `Mage::getSingleton` | DI 容器里的单例作用域 |
+| 工厂 | `Mage::getModel` | 工厂方法、容器 `make()` |
+| 对象池/原型 | `Mage::getModel` 每次返回新实例 | 原型作用域 |
+
+真正值得留意的是**“Magento 把设计模式做成了框架能力，而不是要求开发者手写”**这条：你写业务代码时几乎不会主动 new 一个工厂，因为 `Mage::getModel` 本身就是工厂。这种“模式内建在框架里”的做法，今天的 Laravel、Spring 也一样。
+
+### 翻译里的一处笔误
+
+文中写“使用 pthml（混合了 HTML 和 PHP）文件作为它的视图”，正确拼写是 **phtml**（PHP + HTML）。这是 Magento/Laminas 体系里对 `.phtml` 视图模板的叫法，不影响阅读，记一下免得写错。
+
+### 关于“模式越多越好”的回答
+
+原文有一段讲“不能为了用模式而用模式”，这是全文最有价值的部分。补一个具体的判断标准：**当你无法用一句话说出“这个模式解决了什么具体问题”时，就不该引入它**。设计模式的收益是“未来修改的便利”，成本是“当下阅读的负担”；没有预见到具体变化点的抽象，都是在还看不见的债。
+
+*本文整理于 2017-03，是英文文章的翻译稿。上述补充不改变译文内容，只补充语境说明。*

@@ -38,3 +38,59 @@ summary: "几个sql操作 1. 统计查询结果的数量 2. 查询时间时加8�
 	``` sql
 	select status,count(*) from order group by status
 	```
+
+## 补充：这几条在今天的写法与坑
+
+这篇是操作备忘，语句本身都还能用，但有几条在现代 MySQL（8.0+）下会踩新坑，补上说明。
+
+### `left join` 加 `where` 条件会变回内连接
+
+原文第 4 条 `left join ... where A.ctime > ... and B.status = 0` 是 2016 年最常见的写法，但它有一个隐蔽语义问题：**`where` 里对右表字段加条件，会让外连接退化成内连接**。
+
+```sql
+-- B.status = 0 写在 where：B 表没匹配到（B.* 全是 NULL）时这个条件为 NULL，整行被过滤掉
+select * from A left join B on A.id = B.id where B.status = 0;
+
+-- 正确：把右表条件放进 on，左边没匹配的行仍然保留
+select * from A left join B on A.id = B.id and B.status = 0;
+```
+
+如果本意就是“只要匹配上的”，写成 `inner join` 更直白。这类语句在生产里表现为“明明有 A 行没出来”，排查时极易忽略。
+
+### `group by` 的严格模式
+
+原文第 5 条 `select status, count(*) from order group by status` 是标准写法，没问题。但要注意 `ONLY_FULL_GROUP_BY` 从 **MySQL 5.7 起默认开启**，如果哪天想多查一列：
+
+```sql
+-- 5.6 能跑，5.7+ 报错：Expression #2 of SELECT list is not in GROUP BY clause
+select status, id, count(*) from order group by status;
+```
+
+这时要么把 `id` 加进 `group by`（会改变分组粒度），要么改用聚合函数（`MAX(id)`），不能靠关掉 `ONLY_FULL_GROUP_BY` 蒙混——它是防止结果不确定的保护。
+
+### `alter table ... modify` 会丢属性
+
+原文第 3 条改字段属性：
+
+```sql
+alter table `xxx` modify `device_id` varchar(256);
+```
+
+**`MODIFY` 是整体替换列定义，没写的属性会回到默认值**：原来的 `NOT NULL`、`DEFAULT`、`COMMENT`、字符集全部丢失。正确做法是先 `show create table` 看完整定义，再一并在 `modify` 里写全：
+
+```sql
+alter table `xxx`
+    modify `device_id` varchar(256) NOT NULL DEFAULT '' COMMENT '设备ID';
+```
+
+只想改一部分属性时，`CHANGE` 和 `MODIFY` 的语义一样，都是整列重定义。**这个坑在 Magento 项目里尤其危险**，因为字段上常有注释和默认值，丢了之后模型层行为会变。
+
+### `order` 是保留字
+
+原文表名写成 `order`，没加反引号。MySQL 8.0 对保留字更严格，某些语境下会直接报语法错误。表名一律加反引号，或者干脆避免用 `order`、`group`、`key` 这类词做表名。
+
+### `count(*)` 与 `count(字段)` 不是一回事
+
+原文第 1 条 `select count(*) from table` 正确。提醒一下：`count(字段)` 会**跳过该字段为 NULL 的行**，两者结果不同。统计总数永远用 `count(*)`，InnoDB 会选最优索引，不是真的逐行数。
+
+*本文整理于 2016-10，语句基于当时的 MySQL 5.6/5.7。上述补充按 MySQL 8.0 书写。*
