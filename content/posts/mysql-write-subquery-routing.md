@@ -7,9 +7,8 @@ tags: ["MySQL", "Database", "Read Replica", "Consistency"]
 summary: "为什么写语句内部的 SELECT 不会自动路由到从库，以及拆分查询后的性能和一致性代价。"
 ShowToc: true
 comments: false
+mermaid: true
 ---
-
-> 本文原始记录日期：2026-08-28（原始代码与数据库路由分析日期）；公开版整理于 2026-11-29。
 
 下面这条 SQL 同时包含 `UPDATE` 和 `SELECT`。里面的查询会不会走从库？
 
@@ -26,14 +25,14 @@ WHERE content_id IN (
 
 答案取决于整条 SQL 使用的连接。应用把它作为写语句发送到主库后，内部子查询也会在同一个数据库实例上执行。主从路由库不会把一条 SQL 拆成“主库更新、从库查询”。
 
-```mermaid
+{{< mermaid >}}
 flowchart LR
     A[应用调用 Exec] --> R[客户端路由层]
     R --> P[主库连接]
     P --> S[主库执行子查询]
     S --> U[主库完成更新]
     X[从库] -. 不参与这条 SQL .-> S
-```
+{{< /mermaid >}}
 
 ## 路由发生在连接选择阶段
 

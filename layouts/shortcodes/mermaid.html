@@ -1,0 +1,2 @@
+{{- /* 渲染 Mermaid 图表：正文用 mermaid 短代码包裹图表源码，脚本与主题配色由 extend_footer 注入。 */ -}}
+<pre class="mermaid" aria-label="流程图">{{ .Inner | safeHTML }}</pre>

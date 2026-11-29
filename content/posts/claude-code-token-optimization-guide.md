@@ -7,15 +7,14 @@ tags: ["Claude Code", "Token", "Context Engineering", "Prompt Caching"]
 summary: "从固定注入、任务上下文、缓存、工具定义和输出长度入手，系统控制 Claude Code 的 Token 开销。"
 ShowToc: true
 comments: false
+mermaid: true
 ---
-
-> 本文原始记录日期：2026-07-20（原 Marp 文件日期）；公开版整理于 2026-11-29。
 
 一次 Claude Code 会话还没开始读代码，系统提示、规则文件、Skill 描述和工具定义已经占掉一部分上下文。任务继续进行后，日志、diff 和对话历史不断追加。Token 开销由整套运行环境共同决定，压缩一句 Prompt 只能解决很小的一部分。
 
 这篇文章把优化对象分成三层：固定上下文、当前任务材料和模型输出。先测量，再从每轮都会重复支付的部分开始处理。
 
-```mermaid
+{{< mermaid >}}
 flowchart TD
     A[一次模型请求] --> B[固定上下文]
     A --> C[任务上下文]
@@ -25,7 +24,7 @@ flowchart TD
     B --> B3[记忆索引]
     C --> C1[代码、日志与对话历史]
     D --> D1[回答、代码与解释]
-```
+{{< /mermaid >}}
 
 ## Token 优化带来的三种收益
 

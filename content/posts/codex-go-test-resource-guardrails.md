@@ -7,9 +7,8 @@ tags: ["Codex", "Go", "Testing", "Resource Management"]
 summary: "当多个 go test 并行启动导致换页、磁盘紧张和重复冷编译时，怎样约束 Agent 的测试执行方式。"
 ShowToc: true
 comments: false
+mermaid: true
 ---
-
-> 本文原始记录日期：2026-09-04（资源故障发生与验证日期）；公开版整理于 2026-11-29。
 
 一次大型 Go 仓库任务中，机器几乎失去响应。CPU 仍有大量空闲，load average 却很高，swap 和磁盘空间快速增长。现场同时存在十多个顶层 `go test`，它们又各自启动了大量编译子进程。
 
@@ -19,7 +18,7 @@ comments: false
 
 `go test ./...` 会按包并行编译和测试。外层再用多个任务并发启动它，相当于叠加两层并行。内存有限的机器很快会进入换页，编译进程等待磁盘和内存，表现为 load 很高但 CPU 不满。
 
-```mermaid
+{{< mermaid >}}
 flowchart TD
     A[Agent 同时启动多个 go test] --> B[每个命令再按包并行]
     B --> C[大量编译进程]
@@ -29,7 +28,7 @@ flowchart TD
     E --> G[磁盘可用空间下降]
     F --> H[Agent 误判超时并重复执行]
     H --> A
-```
+{{< /mermaid >}}
 
 ## 后台会话必须等到明确结束
 

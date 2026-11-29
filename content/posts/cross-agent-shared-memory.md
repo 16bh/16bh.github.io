@@ -7,9 +7,8 @@ tags: ["AI Agent", "Memory", "Architecture", "Git"]
 summary: "一套跨多个 AI Agent 和多台设备共享工程记忆的设计，以及为什么最终删掉了自动捕获 Hook。"
 ShowToc: true
 comments: false
+mermaid: true
 ---
-
-> 本文原始记录日期：2026-11-28（原始方案成文日期）；公开版整理于 2026-11-29。
 
 我同时使用多个编码 Agent，也会在两台电脑之间切换。同一个问题经常重复出现：我刚纠正过一个 Agent，换到另一个 Agent 后又要从头解释；一台机器上验证过的结论，另一台机器完全不知道。
 
@@ -19,7 +18,7 @@ comments: false
 
 我最后保留了两个单一事实源：一个 Git 仓库保存记忆，一份全局规则说明每个 Agent 应该怎样读取和写入。各个 Agent 不维护自己的私有副本。
 
-```mermaid
+{{< mermaid >}}
 flowchart TD
     U[用户与多个 Agent 协作] --> R[共享记忆 Git 仓库]
     G[全局协作规则] --> A1[Agent A]
@@ -30,7 +29,7 @@ flowchart TD
     A3 <--> R
     R <--> D1[设备一]
     R <--> D2[设备二]
-```
+{{< /mermaid >}}
 
 记忆按用途拆成四类：
 

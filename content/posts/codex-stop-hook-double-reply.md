@@ -7,9 +7,8 @@ tags: ["Codex", "Hook", "Agent", "Lifecycle"]
 summary: "一次 Codex Desktop Hook 生命周期问题，以及为什么收尾检查应该在模型开始工作前注入。"
 ShowToc: true
 comments: false
+mermaid: true
 ---
-
-> 本文原始记录日期：2026-09-01（原始故障验证日期）；公开版整理于 2026-11-29。
 
 我曾经给 Codex 配置过一个收尾检查：模型完成任务后，Stop Hook 检查是否需要沉淀知识。如果需要，Hook 向标准错误输出提示并以非零状态退出。
 
@@ -19,7 +18,7 @@ comments: false
 
 当时观察到的生命周期如下：
 
-```mermaid
+{{< mermaid >}}
 sequenceDiagram
     participant U as User
     participant M as Model
@@ -33,7 +32,7 @@ sequenceDiagram
     C->>M: 注入 hook prompt
     M->>C: final answer 2
     C->>U: 展示第二条为最终交付
-```
+{{< /mermaid >}}
 
 Stop Hook 的阻断语义意味着“当前结束条件不成立，请模型继续处理”。因此它不适合追加一个仅用于提醒的收尾任务。
 

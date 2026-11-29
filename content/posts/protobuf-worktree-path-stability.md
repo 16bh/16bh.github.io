@@ -7,15 +7,14 @@ tags: ["Protobuf", "Git Worktree", "Code Generation", "Go"]
 summary: "Git worktree 中 proto_path 顺序改变 source identity，进而制造描述符和变量名噪声的原因与修复方法。"
 ShowToc: true
 comments: false
+mermaid: true
 ---
-
-> 本文原始记录日期：2026-09-21（Worktree 代码生成问题验证日期）；公开版整理于 2026-11-29。
 
 在一个 Git worktree 中新增了一个 Proto 字段，重新生成 Go 文件后，diff 却显示描述符、变量名和大量引用同时变化。业务协议只改了一行，生成文件看起来像被整体重写。
 
 问题来自 Proto 文件的逻辑 source path。生成器看到的是 `app/service/api.proto`，还是 `repo/app/service/api.proto`，取决于 `proto_path` 的顺序和命令行传入的目标路径。文件内容相同，source identity 不同，生成结果中的描述符与符号名称就可能变化。
 
-```mermaid
+{{< mermaid >}}
 flowchart TD
     A[相同 Proto 文件] --> B{首个匹配的 proto_path}
     B -->|仓库根优先| C[repo/app/service/api.proto]
@@ -23,7 +22,7 @@ flowchart TD
     C --> E[稳定的 source identity]
     D --> F[描述符和变量名变化]
     F --> G[大段无意义 Diff]
-```
+{{< /mermaid >}}
 
 ## `proto_path` 决定逻辑路径
 

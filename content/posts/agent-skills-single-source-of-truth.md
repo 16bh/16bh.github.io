@@ -7,15 +7,14 @@ tags: ["AI Agent", "Skill", "AGENTS.md", "Single Source of Truth"]
 summary: "用一个 Git 仓库和软链接，让 Claude Code、Codex 与其他 Agent 宿主共享同一套 Skills 和全局规则。"
 ShowToc: true
 comments: false
+mermaid: true
 ---
-
-> 本文原始记录日期：2026-11-27（统一维护方案首次成文日期）；公开版整理于 2026-11-29。
 
 当 Claude Code、Codex 和其他 Agent 宿主都积累了自定义 Skill 后，复制目录很快会失控。同名 Skill 在三个位置出现不同版本；新建或删除 Skill 后，有的宿主能看到，有的宿主仍然指向旧文件；全局规则也会因为文件名不同而漂移。
 
 我最后采用的方案很朴素：所有 Skill 实体只保留一份，放进一个 Git 仓库；各宿主目录只保存软链接。全局协作规则也只有一份实体，再链接到各宿主实际读取的文件名。
 
-```mermaid
+{{< mermaid >}}
 flowchart TD
     S[Skills Git 仓库<br/>唯一实体] --> C[Codex skills 目录]
     S --> L[Claude Code skills 目录]
@@ -23,7 +22,7 @@ flowchart TD
     R[全局规则唯一实体] --> CA[Codex AGENTS.md]
     R --> CL[Claude Code CLAUDE.md]
     R --> OA[其他宿主规则文件]
-```
+{{< /mermaid >}}
 
 ## 为什么要把实体放进独立仓库
 

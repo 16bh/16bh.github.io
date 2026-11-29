@@ -1,0 +1,25 @@
+{{- /* 页脚扩展：站点内任意页面含 Mermaid 图表时加载渲染脚本，每页只加载一次。 */ -}}
+{{- if gt (len (where site.RegularPages "Params.mermaid" true)) 0 }}
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+  const themeOf = () => document.body.classList.contains("dark") ? "dark" : "default";
+  const renderAll = async () => {
+    const blocks = document.querySelectorAll("pre.mermaid:not([data-processed])");
+    if (!blocks.length) return;
+    mermaid.initialize({ startOnLoad: false, theme: themeOf(), securityLevel: "strict" });
+    await mermaid.run({ nodes: blocks });
+  };
+  document.querySelectorAll("pre.mermaid").forEach((el) => { el.dataset.src = el.textContent; });
+  renderAll();
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest("#theme-toggle")) return;
+    setTimeout(() => {
+      document.querySelectorAll("pre.mermaid[data-processed]").forEach((el) => {
+        el.removeAttribute("data-processed");
+        el.textContent = el.dataset.src;
+      });
+      renderAll();
+    }, 150);
+  });
+</script>
+{{- end }}

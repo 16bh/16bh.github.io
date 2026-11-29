@@ -7,9 +7,8 @@ tags: ["Open Source", "SwiftPM", "Reproducible Build", "Supply Chain"]
 summary: "从干净环境、依赖图和产物验证三个层面，证明公开仓库能够在没有私有权限时完成构建。"
 ShowToc: true
 comments: false
+mermaid: true
 ---
-
-> 本文原始记录日期：2026-09-04（首次公开构建边界验证日期）；公开版整理于 2026-11-29。
 
 一个仓库公开在 GitHub 上，不代表陌生开发者能够构建它。`Package.swift` 可能引用私有仓库，本机缓存可能掩盖鉴权，CI 也可能通过 deploy key 注入未公开依赖。
 
@@ -27,7 +26,7 @@ comments: false
 4. 清理或隔离依赖缓存。
 5. 解析依赖图，再执行正式构建脚本。
 
-```mermaid
+{{< mermaid >}}
 flowchart LR
     A[公开仓库] --> B[无凭据的干净环境]
     B --> C[解析依赖图]
@@ -35,7 +34,7 @@ flowchart LR
     D -->|是| E[公开构建失败]
     D -->|否| F[构建 App]
     F --> G[校验产物与签名]
-```
+{{< /mermaid >}}
 
 ## 私有能力应成为显式可选项
 

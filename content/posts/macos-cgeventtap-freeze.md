@@ -7,15 +7,14 @@ tags: ["macOS", "CGEventTap", "WindowServer", "Debugging"]
 summary: "鼠标键盘全部失灵时，如何证明内核仍然健康，并定位到一个反复超时的全局事件 Tap。"
 ShowToc: true
 comments: false
+mermaid: true
 ---
-
-> 本文原始记录日期：2026-11-26（故障发生与排查日期）；公开版整理于 2026-11-29。
 
 那天中午，Mac 的鼠标和键盘突然全部失灵。界面看起来像死机，但远程 Shell、网络和磁盘都正常，机器也没有重启。故障只发生在图形登录会话的输入分发链路。
 
 最终定位到一个自己开发的输入工具。它安装了 session 级 `CGEventTap`，回调线程与另一个工作线程争抢同一把锁。回调超过系统允许的时间后，macOS 禁用了 Tap；程序收到禁用事件后立即重建 Tap，于是进入“超时、禁用、重建、再次超时”的循环。
 
-```mermaid
+{{< mermaid >}}
 flowchart TD
     H[键盘或鼠标事件] --> T[session 级 CGEventTap]
     T --> L[等待共享锁]
@@ -25,7 +24,7 @@ flowchart TD
     R --> T
     D --> W[WindowServer 事件积压或丢弃]
     W --> U[用户看到鼠标键盘无响应]
-```
+{{< /mermaid >}}
 
 ## 先证明机器没有死
 
