@@ -100,3 +100,36 @@ brew安装的php70时，php.ini文件是不生效的
 ; Determines if Zend OPCache is enabled
 opcache.enable=0
 ```
+
+## 补充：这套流程在今天的 Mac 上怎么走
+
+原文的坑主要来自当时 Homebrew 的两套机制并存（`php70` 与 `php@7.0`、brew 自带扩展与 pecl 扩展）。现在统一了，整个流程可以缩短成四步：
+
+```shell
+# 1. 装 PHP（版本 formula 形式，php@7.0 早已停更，换 8.x）
+brew install php@8.3
+
+# 2. 让 shell 用对 PHP（不要手写 /usr/local，Apple Silicon 是 /opt/homebrew）
+echo 'export PATH="$(brew --prefix php@8.3)/bin:$PATH"' >> ~/.zshrc
+source ~/.zshrc
+php -v
+
+# 3. 装扩展，优先用 brew，编译依赖少、升级省事
+brew install imagemagick
+pecl install imagick
+
+# 4. 单独一个 ini，别改主 php.ini
+echo 'extension=imagick.so' > "$(brew --prefix)/etc/php/8.3/conf.d/ext-imagick.ini"
+php -m | grep imagick
+```
+
+几个和原文不同的点：
+
+- **`pecl install` 不会再自动往 `php.ini` 里写 `extension=`**。老版本 pecl 会改主 ini，新版只提示 `You should add "extension=xxx.so" to php.ini`。原文“把它注释掉再建 conf.d”的绕法现在不需要了。
+- **路径前缀变了**：Intel Mac 是 `/usr/local`，Apple Silicon 是 `/opt/homebrew`。写死 `/usr/local/Cellar/...` 的配置换机器就失效，用 `brew --prefix` 代替。
+- **php-fpm 不要用 `sudo` 起**。用 `brew services start php@8.3` 管理，日志和 pid 都由 brew 负责；`sudo php-fpm` 起出来的进程属主是 root，写入日志和 session 目录时会出现权限错乱。
+- **opcache 在 CLI 下默认就是关的**，只有 fpm 会按 ini 里的 `opcache.enable` 生效。本地要彻底关掉，改 `opcache.enable=0` 之外还要确认 `opcache.enable_cli=0`。
+
+---
+
+*本文整理于 2018 年，PHP 7.0 已停止维护，文中路径与命令需按上方补充调整。*

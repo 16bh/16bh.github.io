@@ -64,3 +64,52 @@ SELECT @@SESSION.sql_mode;
 SET GLOBAL sql_mode = 'modes...';
 SET SESSION sql_mode = 'modes...';
 ```
+
+## 补充：完整错误长什么样，怎么改才对
+
+这个错误在后端日志里通常是这样一串：
+
+```text
+ERROR 1067 (42000): Invalid default value for 'created_at'
+```
+
+或者在建表时：
+
+```sql
+CREATE TABLE t (
+  id INT PRIMARY KEY AUTO_INCREMENT,
+  created_at DATETIME NOT NULL DEFAULT '0000-00-00 00:00:00'
+);
+```
+
+MySQL 5.7 起默认开启了 `NO_ZERO_DATE` 与 `STRICT_TRANS_TABLES`，零日期不再被接受。三种改法，推荐程度从高到低：
+
+**① 用 `NULL` 表达“未设置”（推荐）**
+
+```sql
+ALTER TABLE t MODIFY created_at DATETIME NULL DEFAULT NULL;
+```
+
+语义最清楚，也和大多数 ORM 的行为一致。统计时要 `IS NULL`，不要拿 `= 0` 去比。
+
+**② 用 `CURRENT_TIMESTAMP` 做默认值**
+
+```sql
+ALTER TABLE t
+  MODIFY created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  MODIFY updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP;
+```
+
+**③ 仅当兼容老代码时才临时放宽 sql_mode**
+
+```sql
+SET SESSION sql_mode = REPLACE(@@SESSION.sql_mode, 'NO_ZERO_DATE', '');
+```
+
+注意 `SET SESSION` 只对当前连接有效、`SET GLOBAL` 只对新连接有效且重启后失效。永久生效要改 `my.cnf` 的 `[mysqld] sql_mode=`，**而且会影响这个实例上的所有库**——如果线上不止一个业务，这一步要评估。
+
+原文列的那张 sql_mode 取值表值得留着当字典，但要提醒一点：`NO_AUTO_CREATE_USER` 在 MySQL 8.0 已被移除，写进 `sql_mode` 会让 8.0 起不来。
+
+---
+
+*本文整理于 2017 年，MySQL 5.7 时代；`NO_AUTO_CREATE_USER` 在 8.0 已移除。*
