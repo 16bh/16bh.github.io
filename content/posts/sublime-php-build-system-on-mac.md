@@ -59,3 +59,52 @@ Sublime 的 Build System 是一个 JSON（后缀 `.sublime-build`），核心是
 `file_regex` 一定要写对，否则报错信息里的行号点了不会跳转——这是 Build System 最容易被忽略、却最影响体验的一行。
 
 *本文整理于 2017 年，2026 年 11 月补写。*
+
+## 补充：这个 build system 今天依然可用
+
+### 1. 原文配置是正确的
+
+```json
+{
+    "cmd": ["php", "$file"],
+    "file_regex": "php$",
+    "selector": "source.php"
+}
+```
+
+这里**用 `php` 而不是绝对路径**是聪明的做法——它会走你 shell 的 PATH。但要注意：
+
+- **Sublime 的 PATH 不一定等于终端里 `~/.zshrc` 的 PATH**。用 Homebrew 装的 PHP 不在 `/usr/bin`，如果 Sublime 在 GUI 里启动，可能根本找不到 `php`。
+- 解决办法：首选项里加 `"env": {"PATH": "/opt/homebrew/bin:/usr/bin:/bin"}` 到**这个 build system** 里，比改全局设置精准。
+
+### 2. `file_regex` 这行其实写错了
+
+原文的 `"file_regex": "php$"` 是无效的正则。正确的 `file_regex` 需要**捕获组**来提取文件名和行号，让错误可以点击跳转：
+
+```json
+"file_regex": "^(.*?):(\\d+):(\\d+):\\s*(.*)$"
+```
+
+对应 PHP 的错误格式 `file.php:12:5: message`。
+
+### 3. 今天更省事的替代
+
+如果只是想**跑几行 PHP 验证一下**，根本不需要编辑器：
+
+```shell
+php -r 'var_dump(empty(null), empty(0), is_null(false));'
+```
+
+或者用 **Tinker**（Laravel）、**`php artisan tinker`** 做交互式验证，比「写临时文件 → Cmd+B → 看输出」快得多。
+
+### 4. 一条习惯建议
+
+原文的场景是「测试 `empty()` 碰到 `null/false/0` 的结果」——这类**语言语义问题**其实用单元测试记下来更值得：
+
+```php
+$this->assertFalse(empty(0));
+```
+
+写进测试，下次忘了直接跑一遍，不用再开编辑器临时试。
+
+*本文整理于 2016 年，2026 年 11 月补充。*

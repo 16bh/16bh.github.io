@@ -165,3 +165,44 @@ cd /usr/loal/bin
 ```
 chmod 777 dump.rdb
 ```
+
+## 补充：十年后再装 Redis，原文这几步都要改
+
+本文写于 2016 年，装的是 Redis 2.8.7。今天再按原文操作，第一条下载命令就会失败。
+
+### 哪些变了
+
+| 原文 | 今天 |
+|---|---|
+| `curl http://redis.googlecode.com/files/redis-2.8.7.tar.gz` | **googlecode 已于 2016 年关闭**，域名解析失败。源码改为 `https://download.redis.io/releases/redis-x.y.z.tar.gz` |
+| `sudo make install` 装到 `/usr/local/bin` | 用 Homebrew 即可，Apple Silicon 上路径是 `/opt/homebrew`，不是 `/usr/local` |
+| `brew install php55-redis --build-from-source` | **php55 已于 2018 年从 Homebrew 移除**，`--build-from-source` 这条命令对任何新版本都不可用。改用 `pecl install redis`，或在 `php.ini` 里启用随 PHP 分发的 `redis.so` |
+| `mv redis.conf /etc/reds.conf`（原文第 26 行） | 这是笔误，应为 `/etc/redis.conf`。后文启动命令里的 `/etc/redis.conf` 才是对的 |
+| `/usr/local/bin/redis-server /etc/redis.conf` | Homebrew 装完用 `brew services start redis` 即可，配置文件在 `$(brew --prefix)/etc/redis.conf` |
+| `kill redis` + Tab 补全 pid | 这是 oh-my-zsh 的 `kill` 插件按进程名找 pid，和「杀 redis 服务」不是一回事，容易误杀别的进程。用 `brew services stop redis` 更稳 |
+
+### 原文仍然成立的部分
+
+- `daemonize yes` 让服务后台运行，这条至今有效，Homebrew 安装的默认配置已经开启了。
+- `flushall` 会清空所有库，线上慎用，这条提醒今天更需要强调：**很多线上事故就是有人把测试环境的 `flushall` 敲到了线上终端**。
+- `dump.rdb` 权限问题，本质是启动用户和文件属主不一致，今天的表现依然一样。
+
+### 今天的建议装法
+
+```shell
+brew install redis
+brew services start redis   # 开机自启，等价于原文的 launchctl 那套
+redis-cli ping              # 返回 PONG 即可用
+```
+
+如果只是本机调试，**不要设置密码，也不要把 6379 端口暴露到局域网**——Redis 默认无鉴权，公网暴露是被挖矿的重灾区。
+
+### 踩过的一个坑
+
+原文里 `chmod 777 dump.rdb` 能解决问题，但副作用是文件权限被放宽到所有人可写。更稳妥的做法是把 Redis 的工作目录和启动用户对齐：
+
+```shell
+sudo chown -R $(whoami) $(brew --prefix)/var/db/redis
+```
+
+*本文整理于 2016 年，2026 年 11 月补充。*

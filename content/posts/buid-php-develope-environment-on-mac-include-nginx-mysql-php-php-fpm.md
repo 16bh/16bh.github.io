@@ -142,3 +142,53 @@ alias redis.start="redis-server /usr/local/etc/redis.conf"
 alias nginx.stop="sudo nginx -s quit"
 alias fpm.stop='sudo pkill php-fpm'
 ```
+
+## 补充：这套 PHP 5.5 + nginx 的装法今天怎么改
+
+原文的核心判断——**「本地环境要和线上一致」**——至今仍然是最重要的原则。但命令层面几乎全变了。
+
+### 1. 逐条对照
+
+| 原文 | 今天 |
+|---|---|
+| `brew install php55 --with-fpm ...` | **php 各版本 formula 已移除，且 `--with-xxx` 选项被 Homebrew 全面弃用**（2020 年起只支持默认选项，需要定制要自己写 Formula）。今天用 `brew install php`，扩展用 `pecl` |
+| `brew install php55-xdebug --build-from-source` | 同上，改用 `pecl install xdebug` |
+| `brew install nginx --with-http_geoip_module` | `--with-*` 也不再支持。需要 geoip 就用 `brew install nginx-full` 或自己编译 |
+| `ln -sfv /usr/local/opt/xxx/*.plist ~/Library/LaunchAgents` + `launchctl load` | **推荐统一用 `brew services`**：`brew services start nginx` |
+| `sudo nginx` | 不要用 sudo 启动 brew 装的 nginx，否则日志/配置文件的属主会变成 root，后面各种权限问题。用 `brew services start nginx` |
+| `/usr/local/opt/...` 路径 | Apple Silicon 是 `/opt/homebrew/opt/...` |
+
+### 2. `--with-*` 的消失值得单独说
+
+很多人照抄老教程时装 PHP 失败，报的是：
+
+```
+Error: invalid option: --with-fpm
+```
+
+根因不是网络，而是 **Homebrew 从 2020 年起移除了 Formula 的选项机制**。今天要「打开某个扩展」，思路变成：
+
+- 默认公式已经带上常用扩展（`php` 公式默认就有 fpm、opcache 等）
+- 额外的用 `pecl install xxx`
+- 需要完全定制才写自己的 formula 或用 `shivammathur/php` tap
+
+### 3. 今天的完整流程
+
+```shell
+brew install nginx php mysql redis
+brew services start nginx php mysql redis
+
+# 验证 fpm 是否在跑
+brew services list | grep php
+lsof -i :9000
+
+# 扩展
+pecl install xdebug redis
+```
+
+### 4. 仍然值得保留的两点
+
+- **「装 php-fpm 后要确认 9000 端口在监听」**——原文没明说，但这是 nginx 502 的第一排查项。
+- **「PATH 要覆盖系统自带的 php」**——macOS 不再自带 PHP（从 macOS 12 起移除了内置 PHP），所以今天不会有这个冲突，但如果你用 nvm 之类的版本管理工具，仍然要注意 PATH 顺序。
+
+*本文整理于 2016 年，2026 年 11 月补充。*

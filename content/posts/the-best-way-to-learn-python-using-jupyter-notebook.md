@@ -106,5 +106,59 @@ jupyter notebook
 
 jupyter的配置文件是`~/.jupyter/jupyter_notebook_config.py`
 
+## 补充：Jupyter 生态的变化
 
+### 1. 安装路径
 
+原文用 **Miniconda + conda**。这条依然可用，但今天更推荐：
+
+```shell
+# 方案一：uv（快，适合只想跑 notebook）
+uv venv && source .venv/bin/activate
+uv pip install jupyterlab
+
+# 方案二：直接 brew
+brew install jupyterlab
+
+# 方案三：conda 仍可用，尤其需要科学计算栈时
+brew install --cask miniconda
+```
+
+**Miniconda 的下载页已经从 `conda.io/miniconda.html` 换到了 `docs.conda.io` 或 Anaconda 官网**，原文链接已失效。
+
+### 2. `jupyter notebook` 还是 `jupyter lab`
+
+原文用的是经典的 Notebook 界面。今天更推荐 **`jupyter lab`**：
+
+- 支持多标签页、拖拽窗口
+- 内置终端、调试器
+- **Notebook 界面仍保留**，只是不再作为主推
+
+两者都用 `.ipynb` 格式，可以混用。
+
+### 3. 原文那段启动日志里的安全提醒
+
+原文贴的启动日志中有这一行：
+
+```
+WARNING: The notebook server is listening on all IP addresses and not using encryption.
+```
+
+这句话的意思是**服务监听在 `0.0.0.0`，同局域网内任何人都能访问你的 notebook**（而 notebook 可以执行任意代码）。安全的默认配置：
+
+```shell
+jupyter lab --ip 127.0.0.1 --no-browser
+```
+
+生成配置后可写入 `~/.jupyter/jupyter_server_config.py` 永久生效。
+
+### 4. `.ipynb` 还是 `.py`
+
+`.ipynb` 是 **JSON 格式**，进 Git 会产生巨大且难以 review 的 diff。两个改善办法：
+
+- **`nbstripout`**：git filter，提交前自动清掉输出（否则每跑一次 cell diff 就全变）。
+- **`jupytext`**：把 `.ipynb` 与 `.py`/`.md` 双向同步，可以把 `.py` 作为主文件进版本库。
+
+**注意**：.ipynb 里**会保留输出内容**，如果输出里打印了密码、token、内网地址，提交到公开仓库就会泄露。这也是本站做全站脱敏时发现过的问题类型。
+
+*本文整理于 2018 年，2026 年 11 月补充。*

@@ -105,3 +105,57 @@ brew bundle --file=~/Brewfile       # 换机器时一条命令复原
 最后提一句 Cakebrew：这款 GUI 已经很久没更新了，在 Apple Silicon 上偶尔会崩。想用图形界面的话，`brew bundle` + 终端已经够用。
 
 *本文整理于 2016-06，2026-11 补写。原文保留，命令以补充部分为准。*
+
+## 补充：Homebrew 这十年最大的三项变化
+
+### 1. 安装脚本换了
+
+```shell
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+原文的 `ruby -e "$(curl ...)"` 方式**已官方停止支持**。另外 Apple Silicon 上装完之后，安装脚本会提示你把下面两行加进 `~/.zprofile`：
+
+```shell
+eval "$(/opt/homebrew/bin/brew shellenv)"
+```
+
+这是 **Apple Silicon 与 Intel 最大的差异**：Intel 装机路径是 `/usr/local`，M 系列是 `/opt/homebrew`。很多教程里写死的 `/usr/local/bin/php` 在 M 系列机器上根本不存在。
+
+### 2. cask 不再是独立概念
+
+```shell
+brew tap phinze/homebrew-cask     # 早已废弃
+brew install brew-cask            # 早已废弃
+brew-cask install qq              # 早已废弃
+```
+
+今天的写法统一为：
+
+```shell
+brew install --cask qq            # 安装 GUI 应用
+brew install nginx                # 安装命令行工具
+brew list --cask                  # 列出已装的 GUI 应用
+```
+
+`brew cask` 子命令在 2020 年被移除，但**老的 `brew cask install` 写法仍然会给出兼容提示**，这也是很多人以为它还活着的原因。
+
+### 3. Cakebrew 基本停更
+
+Cakebrew 最后的活跃版本停留在多年前，在 Apple Silicon 上偶有兼容问题。想要图形界面，今天的替代品有：
+
+- **`brew bundle`**：这不是 GUI，但是**最实用的「批量管理」方式**——把几十个包写进 `Brewfile`，新机器一条命令还原。
+- **Applite**（较新的开源 GUI 客户端）：界面现代，支持 M 系列。
+
+### 4. 几条今天必须知道的命令
+
+| 命令 | 用途 |
+|---|---|
+| `brew doctor` | 出问题先跑这个，提示比原文时候准确得多 |
+| `brew outdated` | 看哪些包可以升级，**不要习惯性 `brew upgrade`**，可能连带升级依赖导致项目跑不起来 |
+| `brew services list` | 管理 mysql/redis/nginx 等的后台服务，原文里那套 `launchctl load` 已不推荐手写 |
+| `brew cleanup` | 清理旧版本缓存，长年不清理会占好几 GB |
+
+原文里那批「查询、安装、卸载」的常用命令依然一字不差地有效——**基础命令是这十年变化最小的部分**。
+
+*本文整理于 2016 年，2026 年 11 月补充。*

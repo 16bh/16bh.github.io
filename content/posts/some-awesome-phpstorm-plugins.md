@@ -72,3 +72,29 @@ better than none
 一个原则：**插件能少则少**。IDE 启动慢、索引卡住，最常见的元凶就是插件装太多。
 
 *本文整理于 2018 年，2026 年 11 月补写。*
+
+## 补充：这份清单今天还剩几个
+
+### 1. 逐个体检
+
+| 插件 | 现状 |
+|---|---|
+| **CodeGlance** | 仍然可用。但**新版 IDEA/PhpStorm 已内置 minimap**（`Settings → Editor → General → Appearance → Show minimap`），不需要再装 |
+| **IdeaVim** | 依然是最优质的 Vim 模拟插件之一，今天仍是 JetBrains 官方 Marketplace 的高星插件 |
+| **Power Mode II** | 仍在，但**确实吃性能**，原文的提醒是对的。重度使用时建议关掉或用较轻的替代 |
+| **Scroll From Source** | **功能已内置**（约 2021 版起），不再需要插件。今天的入口在 Project 面板右上角的「目标」图标 |
+| **Dash** | Dash 本身需要付费升级多次，且 macOS 上出现了 **Zeal、DevDocs** 等免费替代 |
+| **WakaTime** | 仍活跃，但安装方式变了（见本站另一篇的补充说明） |
+
+### 2. 今天值得补进清单的
+
+- **`String Manipulation`**：驼峰/下划线/大写互转，写 PHP 和数据库字段时高频。
+- **`Key Promoter X`**：告诉你每个鼠标操作对应的快捷键，是学快捷键最快的办法。
+- **`SonarLint`**（或 `PHP Inspections (EA Extended)`）：静态检查，比只看语法错误有用得多。
+- **`.env files support`**：在 IDE 里直接语法高亮 `.env`，Laravel 项目常用。
+
+### 3. 一条经验
+
+**装插件前先查「这个功能是不是已经内置了」**。原文里 Scroll From Source 和 CodeGlance 这两个，就是典型的「当时需要插件，现在 IDE 自己有了」。插件装多了会拖慢启动和索引，PhpStorm 索引一个 Magento 项目本来就不快。
+
+*本文整理于 2017 年，2026 年 11 月补充。*

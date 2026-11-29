@@ -100,3 +100,58 @@ server {
 
 以后如果要使用别的域名，只需要在`servers`文件夹下面继续新增就可以了
 
+## 补充：现代版本的虚拟主机配置
+
+原文的 `servers/*.conf` 拆分思路非常好，至今依然是 nginx 配置的最佳实践。但有**三处会导致今天直接起不来**。
+
+### 1. 配置文件里不能写 `//` 注释
+
+原文的 nginx 配置块里用了 `//` 当注释：
+
+```nginx
+listen 8080;    //此处修改端口号
+root ~/blog;    //此处设置项目根目录
+```
+
+**nginx 只支持 `#` 注释**，`//` 会被当成语法错误，`nginx -t` 直接报 `unexpected "/" in ...`。这是原文最严重的问题。
+
+### 2. `root ~/blog;` 不会展开 `~`
+
+nginx **不展开波浪号**，它会到字面量 `~/blog` 这个路径下找文件，结果是 404。必须写绝对路径：
+
+```nginx
+root /Users/your-name/blog;
+```
+
+### 3. 全局的 `include` 写法
+
+原文说在 `nginx.conf` 最后加 `include servers/*;`。Homebrew 装的 nginx 早已内置：
+
+```nginx
+include servers/*;   # 不同版本可能是 servers/*.conf
+```
+
+**改完务必先检查再 reload**：
+
+```shell
+nginx -t              # 语法检查，一定能发现问题
+brew services restart nginx
+```
+
+原文直接 `nginx -s reload` 而不先 `-t`，是很容易把自己弄到「服务停了、网站全挂」的原因——reload 失败时旧配置还在，但重启失败就真的没了。
+
+### 4. 修改 hosts 的注意事项
+
+- `/etc/hosts` 需要 sudo 编辑，且**改完立即生效，无需重启**。
+- macOS 上 DNS 缓存偶尔会导致改了 hosts 不生效，可执行 `sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder`。
+- 原文说「可以把域名设成线上已有的，如 baidu.com」——这确实是学习手段，但**别在需要访问真实站点的机器上这么干**，很容易忘记改回来。
+
+### 5. 今天的替代方案
+
+如果只是需要「用域名访问本地项目」，比改 hosts 更省事的做法：
+
+- **`dnsmasq` + 泛域名**：配 `.test` 结尾的域名统一解析到 127.0.0.1，一次配置永远生效。
+- **`valet`（Laravel Valet）**：一个命令起站点，自动处理域名和 TLS，PHP 环境下非常省事。
+- **`Caddy`**：配置文件比 nginx 短得多，自动 HTTPS，适合个人项目。
+
+*本文整理于 2016 年，2026 年 11 月补充。*

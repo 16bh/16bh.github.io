@@ -194,5 +194,39 @@ log: /usr/local/var/log
 
 [迁移hexo](https://www.zhihu.com/question/21193762)
 
+## 补充：这篇流程今天还值得照着走吗
 
+这是一篇「换新 Mac 时的清单」，流程本身的价值还在——**先配环境再用机器，比边用边补要快得多**。但其中过半命令已经失效。
 
+### 已经失效的步骤
+
+| 原文 | 现状 |
+|---|---|
+| `ruby -e "$(curl -fsSL .../Homebrew/install/master/install)"` | **Ruby 一次性安装脚本已下线**（Homebrew 官方宣布 Ruby 版安装方式停止支持）。现在用 `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` |
+| `brew tap caskroom/cask`、`brew cask install xxx` | **cask 早已并入 Homebrew 主仓库**，不再需要 tap；`brew cask` 子命令改成了 `brew install --cask xxx` |
+| `brew install php70` | php 各版本 formula 陆续移除，今天装 PHP 走 `brew install php`（当前主版本）或 `shivammathur/php` tap |
+| `npm install -g cnpm --registry=https://registry.npm.taobao.org` | **taobao 域名已停用**，改为 `https://registry.npmmirror.com`。而且今天大多数场景不需要 cnpm，配个镜像源即可 |
+| `git clone git://github.com/...` | **`git://` 协议在 2022 年被 GitHub 关闭**，必须换成 `https://` |
+| `brew tap homebrew/php`、`brew tap homebrew/dupes` | 这些 tap 均已在 2018 年前后废弃 |
+
+### 需要换位置的系统设置
+
+- 「三指拖拽」在 **系统设置 → 辅助功能 → 指针控制 → 触控板选项** 里，和原文的「辅助功能」路径一致，但面板名字从「系统偏好设置」改成了「系统设置」（macOS 13 起）。
+- 「登录项」在 **系统设置 → 通用 → 登录项**，不再是「用户与群组」下的标签页。
+- 「触发角」在 **系统设置 → 桌面与程序坞 → 触发角**。
+
+### 今天我会怎么排这个清单
+
+1. **先装 Homebrew，再装其它一切**。brew 是后续所有安装的基础。
+2. **跳过「编译安装 vim」**。用 Neovim 或 `brew install vim` 即可，源码编译在 Apple Silicon 上还要额外处理架构。
+3. **PHP 扩展不要一个个 `brew install phpXX-xxx`**，用 `pecl install` 或 `brew install php` 自带的扩展，避免版本对不上。
+4. **软件用 `Brewfile` 统一管理**，比手敲几十条命令靠谱：
+
+```shell
+brew bundle dump --file=~/Brewfile    # 旧机器导出
+brew bundle install --file=~/Brewfile  # 新机器还原
+```
+
+这一条是原文明明可以做到、但当时还没普及的做法：**机器配置也应该进版本库**。
+
+*本文整理于 2017 年，2026 年 11 月补充。*

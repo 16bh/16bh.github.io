@@ -98,3 +98,40 @@ disable_submodules = false
 
 </div>
 
+## 补充：WakaTime 今天怎么装
+
+### 1. 安装方式全变了
+
+| 原文 | 今天 |
+|---|---|
+| PhpStorm：`Preferences → Plugins → Browse Repositories` | 菜单路径变成 `Settings → Plugins → Marketplace`，JetBrains 全系列统一用 Marketplace |
+| Sublime：Package Control 内搜索 `wakatime` | 包名已改为 **`WakaTime`（官方维护）**，老的第三方包不再更新。仍然走 Package Control |
+| Vim：`Plugin 'wakatime/vim-wakatime'` + Vundle | Vundle 已停止维护，多数人换成了 `vim-plug` 或 `lazy.nvim`。用 vim-plug 时写法为 `Plug 'wakatime/vim-wakatime'` 然后 `:PlugInstall` |
+
+**通用方式**：WakaTime 官方现在提供一个 CLI，装好之后编辑器插件会自动发现它，比逐个配置插件靠谱：
+
+```shell
+brew install wakatime-cli
+```
+
+### 2. API key 不用手抄
+
+装了 CLI 之后，在编辑器里首次启动会给出授权链接，**浏览器点确认即可**，不必像原文那样手抄 key。手工配置仍是 `~/.wakatime.cfg` 的 `api_key`。
+
+### 3. 隐私配置的两个盲区
+
+原文的 `hide_file_names` / `hide_project_names` 是对的，但只解决了「文件名叫什么」，没解决「内容是什么」。
+
+- **真实代码内容是否会上传**？不会，WakaTime 只上报语言、文件名、行数增量、时长。但文件名本身经常包含项目代号，所以 `hide_project_names = true` 建议默认开。
+- **企业项目名泄露**：`[projectmap]` 段可以做重命名映射，把公司项目名映射成 `internal`，这是原文没提但很实用的一个功能：
+
+```ini
+[projectmap]
+^/Users/your-name/work/.* = internal
+```
+
+### 4. 国内网络
+
+WakaTime 的 API 在海外，**在国内可能连不上**，表现为编辑器插件不报错但数据一直是空的。诊断方法：看 `~/.wakatime.log`（或插件自己的日志）里有没有超时。可以配 `proxy`，也可以容忍它离线缓存、下次联网再补传（`offline = true`）。
+
+*本文整理于 2016 年，2026 年 11 月补充。*

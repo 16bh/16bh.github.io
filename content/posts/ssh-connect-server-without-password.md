@@ -100,5 +100,58 @@ ssh -i id_rsa.different test
 
 enjoy it
 
+## 补充：免密登录的现代写法
 
+原文的原理完全正确：**用公钥换掉密码**。但它用的是 `rsa` 算法，且缺少几个关键细节。
 
+### 1. 算法建议换掉
+
+```shell
+ssh-keygen -t ed25519 -C "your-comment"
+```
+
+ed25519 比 RSA 更短更安全，OpenSSH 8.8 之后**默认已禁用 sha-1 的 RSA 签名**，老 RSA 密钥在部分新服务器上会被拒。如果是老机器的兼容考虑，用 `-t rsa -b 4096`。
+
+### 2. 不用 scp + cat 拼对接
+
+原文的做法是 `scp` 公钥过去，再 `cat >> authorized_keys`，多了一步。用官方的一行命令即可：
+
+```shell
+ssh-copy-id -i ~/.ssh/id_ed25519.pub test
+```
+
+它做的事和原文一样：把公钥追加到服务器 `~/.ssh/authorized_keys`。注意是**追加（`>>`）不是覆盖（`>`）**——原文这里写对了，覆盖会把已有的其它公钥全冲掉。
+
+### 3. 权限不对等于没配
+
+这是免密登录最常见的失败原因，而且报错信息很误导（一直提示输密码）：
+
+```shell
+# 服务器端必须满足
+chmod 700 ~/.ssh
+chmod 600 ~/.ssh/authorized_keys
+```
+
+`~` 目录本身也不能对组和其他人有写权限，否则 sshd 会拒绝使用 `authorized_keys`。
+
+### 4. `~/.ssh/config` 可以写得更省事
+
+```sshconfig
+Host *
+    ServerAliveInterval 60   # 防止长时间无操作被断
+    AddKeysToAgent yes
+    UseKeychain yes          # macOS 专用：密钥存 Keychain，重启不用再 ssh-add
+
+Host test
+    HostName 172.0.0.1
+    User user
+    IdentityFile ~/.ssh/id_ed25519
+```
+
+配了 `IdentityFile` 之后，即使密钥不叫 `id_rsa`，也不用每次都加 `-i`。
+
+### 5. 一个安全提醒
+
+原文建议「密语可以为空」，这在**个人开发机**上问题不大，但如果私钥可能被拷走（备份、同步盘、代码仓库误提交），空密语等于把服务器直接交出去。折中方案是**设置密语 + `UseKeychain yes`**，登录时由系统钥匙串自动解锁，日常几乎无感。
+
+*本文整理于 2017 年，2026 年 11 月补充。*

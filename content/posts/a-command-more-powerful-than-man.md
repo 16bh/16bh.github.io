@@ -104,3 +104,52 @@ Often combined with a compression method, such as gzip or bzip.
 alias man="tldr"
 ```
 
+## 补充：tldr 今天更好用了
+
+### 1. 安装方式
+
+```shell
+brew install tldr
+```
+
+注意 Homebrew 里的 `tldr` 是一个**客户端**，具体实现有多个（`tealdeer` 是 Rust 写的、更快；`tldr` 官方客户端是 Node/Go 实现）。`brew install tealdeer` 也是一个常见选择，命令名仍是 `tldr`。
+
+### 2. 第一次用要先更新缓存
+
+原文的输出里有一句很关键但容易被忽略：
+
+```
+Local data is older than two weeks, use --update to update it.
+```
+
+现代的 tldr 客户端**默认不带任何页面数据**，需要：
+
+```shell
+tldr --update
+```
+
+否则会提示「找不到页面」。这也是新手最常见的困惑。
+
+### 3. 关于 `alias man="tldr"`
+
+**不建议这么做。** 理由：
+
+- `man` 偶尔会出现在脚本里，改别名只在交互 shell 生效，容易造成「我这能跑你那不能跑」。
+- tldr 只给例子，**不给完整的参数说明**，遇到边缘参数时还是要 `man`。
+- 更稳妥的是给 tldr 一个短别名：`alias t='tldr'`，两者并存。
+
+### 4. 中文页面
+
+tldr 支持中文：
+
+```shell
+tldr --language zh tar
+```
+
+设置默认语言后（`tldr --configure` 或在配置里写 `language: zh`），日常使用体验更好。
+
+### 5. 一条经验
+
+tldr 适合**「我知道有这个命令，但忘了怎么用」**；不适合**「我要知道这个命令的某个冷门选项」**。前者用 tldr，后者用 `man` 或 `tldr --update` 之后的 `command --help`，别指望一个替代另一个。
+
+*本文整理于 2018 年，2026 年 11 月补充。*

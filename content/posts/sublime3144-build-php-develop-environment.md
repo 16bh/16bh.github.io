@@ -246,3 +246,47 @@ import urllib.request,os; pf = 'Package Control.sublime-package'; ipp = sublime.
 ## 设置用sublime打开项目
 
 //todo 贴文章链接
+
+## 补充：Sublime Text 4 时代怎么配
+
+Sublime Text 3（原文标题里的 3144 是当时的 build 号）已经进入维护期，Sublime Text 4 是当前主线。插件生态变化不大，但**几个关键做法不同了**。
+
+### 1. Package Control 已内置
+
+原文那一段一大坨 `urllib.request` 安装代码**已经不需要**。Sublime Text 4 自带 Package Control，`Cmd+Shift+P` 输入 `Install Package` 就能用。
+
+### 2. 插件清单的现状
+
+| 插件 | 状态 |
+|---|---|
+| SideBarEnhancement | **必装仍成立**，是这套清单里最有价值的一个 |
+| Colorsublime | 仍在维护，但主题生态已被 `.sublime-color-scheme` 取代 |
+| SideBarFolders | 可用，但 Sublime Text 4 已内置多文件夹工作区，多数人不再需要 |
+| AllAutocomplete | 可用 |
+| BracketHighlighter | 可用（原文拼成 `BracketHignlighter`，搜索时要注意拼写） |
+| SyncedSideBarBg | 可用，但装了 Seti_UI 之后就不需要 |
+| Seti_UI | 仍在，但今天更多人用 **Ayu、Material Theme** |
+| SideBarGit | 可用，不过更多人用 `GitGutter` + `Sublime Merge` |
+| SublimeLinter + SublimeLinter-php | 可用，但需要额外装 `phpcs`/`php` 可执行文件，容易卡在「装了插件却没反应」 |
+| Color Highlighter / ColorPicker | 见本站另一篇的补充说明 |
+| WakaTime | 详见本站补充 |
+
+### 3. Vintage（Vim 模式）的建议
+
+原文教你把 `ignored_packages` 里的 `Vintage` 去掉来启用 Vim 模式。**今天更推荐 `NeoVintageous` 插件**：
+
+- 它覆盖了 `Vintage` 的全部功能，且**支持绝大部分 Vim 常用命令**（Vintage 只实现了很小一部分）。
+- 安装后要**同时禁用 Vintage**（两个都开会有快捷键冲突）。
+
+### 4. 备份用户配置这条，今天更值得做
+
+原文最后说「把 `Packages/User` 备份到云盘」——这条在今天应该升级为**放进 Git 仓库**：
+
+```shell
+cd ~/Library/Application\ Support/Sublime\ Text/Packages/User
+git init && git add . && git commit -m "backup sublime user settings"
+```
+
+配置进版本库的好处是可以回溯「上周改了哪个设置之后变卡了」，这比同步盘强。
+
+*本文整理于 2016 年，2026 年 11 月补充。*

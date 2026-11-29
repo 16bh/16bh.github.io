@@ -53,3 +53,53 @@ sudo launchctl list | grep -i mysql
 **4. 数据目录在 `/usr/local/mysql/data`**，卸载不等于删除数据，重装前确认要不要备份。
 
 *本文整理于 2017 年，2026 年 11 月补写。*
+
+## 补充：这篇文章的结论今天还成立吗
+
+### 1. 核心现象依然存在，但原因不同
+
+原文说「brew 装 mysql 经常报 `The server quit without updating PID file`，所以改用官方安装包」。这个**现象今天依然存在**，但根因比「brew 不好」更具体：
+
+- 机器上曾经装过另一个 MySQL（旧 brew 版本、MAMP、官方包）→ **数据目录冲突**，新实例找不到自己的 `mysql` 库。
+- 老版本的 `my.cnf` 残留（`/etc/my.cnf`、`/usr/local/etc/my.cnf`）指向了不存在的路径。
+- 权限问题：数据目录属主不对，mysqld 无法写入。
+
+**也就是说，换用官方安装包并没有解决根因，只是绕开了冲突。** 如果继续用 brew，正确做法是先彻底清干净：
+
+```shell
+brew services stop mysql
+rm -rf /opt/homebrew/var/mysql      # 确认这里没有你要的数据！
+brew install mysql
+brew services start mysql
+```
+
+### 2. `PASSWORD()` 函数已被移除
+
+原文的改密码语句：
+
+```sql
+set PASSWORD = PASSWORD('new_password');
+```
+
+`PASSWORD()` 函数在 **MySQL 5.7.6 被废弃，8.0 彻底移除**。今天的写法：
+
+```sql
+ALTER USER 'root'@'localhost' IDENTIFIED BY 'new_password';
+```
+
+### 3. 官方安装包的现状
+
+- MySQL 官网仍提供 macOS 的 `.dmg`（内含 `.pkg`），安装后会出现在「系统设置」底部。
+- **Apple Silicon 需要选 arm64 包**，选错会出现「无法打开，因为无法验证开发者」或以 Rosetta 运行。
+- 官方包不会自动加 PATH，需要在 `~/.zshrc` 里加 `/usr/local/mysql/bin`。
+
+### 4. 更推荐的第三条路
+
+无论 brew 还是官方包，都会污染系统环境。今天更干净的选择是：
+
+- **Docker**：`docker run -d -p 3306:3306 -e MYSQL_ROOT_PASSWORD=xxx mysql:8`，用完即删，不碰宿主机。
+- **`dbngin` / `OrbStack`**：macOS 上图形化管理多个数据库版本。
+
+如果这篇文章让你「每次重装都要折腾一遍」，那容器才是真正的解法。
+
+*本文整理于 2017 年，2026 年 11 月补充。*
