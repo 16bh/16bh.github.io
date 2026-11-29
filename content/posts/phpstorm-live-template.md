@@ -9,7 +9,7 @@ comments: true
 summary: "用过magento的人起码手动输入过上百次以下的代码了 其实这些常用的代码可以设置成代码片段 路径：Editor/Live Templates 如图，点击右上角的+号可以新增代码片段 Abbreviation表示设置的片"
 ---
 
-<img src="phpstorm-live-template/20170726150106594122661.png" width="492" height="297"/>
+<img src="20170726150106594122661.png" width="492" height="297"/>
 
 
 <!--more-->

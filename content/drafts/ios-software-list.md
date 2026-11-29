@@ -8,7 +8,7 @@ ShowToc: true
 draft: true
 ---
 
-<img src="ios-software-list/20170330149087102975209.png" width="492" height="297"/>
+<img src="20170330149087102975209.png" width="492" height="297"/>
 
 列举个人使用的ios软件。
 
@@ -24,10 +24,10 @@ draft: true
 # 生活
 
 - `财禅`  记账软件，非常好用，支持为每笔支出建立tag，按tag或者日期统计
-  <img src="ios-software-list/1489390648.png" width="264" height="459" />
+  <img src="1489390648.png" width="264" height="459" />
 - `随手记` 在线记账软件
 - 即刻`  消息推送，选择感兴趣的话题即可获得推送
-  <img src="ios-software-list/1489390691.png" width="268" height="475" />
+  <img src="1489390691.png" width="268" height="475" />
 - `微博国际版`  无广告版微博
 - `花生地铁WiFi` 
 - `哔哩哔哩` 这还用说

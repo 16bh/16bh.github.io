@@ -19,6 +19,32 @@ posts = "/:year/:month/:day/:filename/"
 [outputs]
 home = ["HTML", "RSS", "JSON"]
 
+# 顶部导航：首页 / 归档 / 分类 / 标签 / 搜索
+[[menu.main]]
+name = "首页"
+url = "/"
+weight = 10
+
+[[menu.main]]
+name = "归档"
+url = "/archives/"
+weight = 20
+
+[[menu.main]]
+name = "分类"
+url = "/categories/"
+weight = 30
+
+[[menu.main]]
+name = "标签"
+url = "/tags/"
+weight = 40
+
+[[menu.main]]
+name = "搜索"
+url = "/search/"
+weight = 50
+
 [params]
 ShowLastMod = false
 env = "production"

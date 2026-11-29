@@ -23,7 +23,7 @@ summary: "模块是magento的基本功能单位 因为业务的需求而新增�
 模块的结构
 
 按如下路径建立文件夹和文件：
-<img src="how-to-add-module-in-magento/1467908621346.png"/>
+<img src="1467908621346.png"/>
 
 
 
@@ -68,11 +68,11 @@ summary: "模块是magento的基本功能单位 因为业务的需求而新增�
 然后访问`magento`后台`localhost/magento/admin`，如果已经登录后台了，那么可能需要退出登录重新登录后台
 选择`System/Configuration`
 然后在左边的菜单栏选择`Advanced`
-<img src="how-to-add-module-in-magento/1467908925897.png"/>
+<img src="1467908925897.png"/>
 
 在右侧展示的是所有模块
 
-<img src="how-to-add-module-in-magento/1467908876033.png"/>
+<img src="1467908876033.png"/>
 
 如果能在列表中找到刚建立的模块 `Tecent_App`,那么就说明模块新建成功了
 

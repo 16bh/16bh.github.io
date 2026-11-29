@@ -13,5 +13,5 @@ draft: true
 
 Headers留空，Body添加一个key，key的属性选file
 
-<img src="postman-test-image-upload/20170810150235019860302.png" />
+<img src="20170810150235019860302.png" />
 

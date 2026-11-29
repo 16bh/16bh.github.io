@@ -8,7 +8,7 @@ comments: true
 draft: true
 ---
 
-<img src="phpstorm-use-atom-theme/20170721150061409066654.png" width="492" height="297"/>
+<img src="20170721150061409066654.png" width="492" height="297"/>
 
 
 

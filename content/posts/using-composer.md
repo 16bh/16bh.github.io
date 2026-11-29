@@ -9,7 +9,7 @@ comments: true
 summary: "方法一： 修改 composer 的全局配置文件（推荐方式） 打开命令行窗口（windows用户）或控制台（Linux、Mac 用户）并执行如下命令： 方法二： 修改当前项目的 composer.json 配置文件： 打"
 ---
 
-<img src="using-composer/20170804150183174467257.png" width="492" height="297"/>
+<img src="20170804150183174467257.png" width="492" height="297"/>
 
 
 <!--more-->

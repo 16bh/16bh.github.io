@@ -29,7 +29,7 @@ draft: true
 - `Mail`  自带的邮件客户端
 - `ShadowsocksX`  必装,科学上网工具
 - `f.lux`  自动调节屏幕亮度
-<img src="mac-software-list/1489378577.png" width="517" height="593" />
+<img src="1489378577.png" width="517" height="593" />
 - `XCode`  基础工具
 
 
@@ -48,7 +48,7 @@ draft: true
 - `Chrome`   开发最佳浏览器（之一）
   必装插件
 
-    <img src="mac-software-list/1489378622.png" width="836" height="520" />
+    <img src="1489378622.png" width="836" height="520" />
 
 
 - `Charles` 必备，抓包工具
@@ -86,13 +86,13 @@ draft: true
 
   重点推荐以下workflow，可以自己google到扩展包
   一是`,b`,可以直接在`Alfred`搜索chrome浏览器的书签
-  <img src="mac-software-list/1489386505.png" width="559" height="483" />
+  <img src="1489386505.png" width="559" height="483" />
   二是`markdown image`可以将剪贴板中的截图文件上传到七牛云，并转换为markdown可用的图片链接
 > 此插件可以用U图床代替
 
-<img src="mac-software-list/1489386654.png" width="842" height="283" />
+<img src="1489386654.png" width="842" height="283" />
 三是Dash插件 直接dash+你要搜索的关键字
-<img src="mac-software-list/1490668947.png" width="565" height="164" />
+<img src="1490668947.png" width="565" height="164" />
 
 - `Yoink` 	收费，临时存放文件
 - `Paste` 	收费，记录剪切历史，随时调用之前剪切的内容，甚至可以搜索你之前剪切的内容
@@ -116,13 +116,13 @@ draft: true
 homebrew install todolist
 ```
 
-<img src="mac-software-list/1490259924.png">
+<img src="1490259924.png">
 
 - `RescueTime`  【拯救你的时间】，顾名思义，可以记录你的软件使用习惯，看你一天工作和娱乐的时间占比是多少，程序员的话更推荐下面的插件
 - `wakatime`  免费，收费服务更强大，超强插件，程序员编程习惯统计，可以统计你在不同的编辑器或者语言上分配的时间，支持几乎所有主流的编辑器
-<img src="mac-software-list/1489378066.png" width="573" height="511" />
+<img src="1489378066.png" width="573" height="511" />
 - `PixelScheduler`  在屏幕右侧以线条的形式显示一天的日程，限免
-<img src="mac-software-list/1489379054.png" width="166" height="163" />
+<img src="1489379054.png" width="166" height="163" />
 
 - `Go2Shell`  在Finder中打开终端并进入当前项目路径,支持默认终端，不支持iterm2,按住Command的键将app拖到finder菜单栏
 - `TermHere`  在Finder中打开终端并进入当前项目路径，支持iterm2
@@ -151,7 +151,7 @@ homebrew install todolist
 - `Cal Cat`  在桌面显示日历，并每日更新一张猫咪的图片
 - `Tickeys`  免费，模拟机械键盘音效
 - `Reeder`  收费，RSS阅读，阅读体验极佳
-  <img src="mac-software-list/1490669228.png" />
+  <img src="1490669228.png" />
 - `Leaf`  RSS阅读，限免
 - `scrollreveal`  修改mac触摸板滚动方向，享受触控板自然滚动的方便又不改变鼠标的使用习惯
 - `Memo`  在桌面显示彩色便签
@@ -191,7 +191,7 @@ homebrew install todolist
 - `Typora`   免费，不同于之前的双栏md编辑器，Typora在编辑的同时进行渲染
 
 - ~~~`Haroopad`  markdown编辑器，在左侧提示常用操作，页面更美观，升级到最新版本的mac系统之后经常不会弹出界面,暂时雪藏~~~
-  <img src="mac-software-list/1489378450.png" />
+  <img src="1489378450.png" />
 
 - `qlmarkdown`    以系统自带的预览方式查看md文件
 

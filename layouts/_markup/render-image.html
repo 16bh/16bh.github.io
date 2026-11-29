@@ -1,0 +1,33 @@
+{{- $u := urls.Parse .Destination -}}
+{{- $src := $u.String -}}
+{{- if not $u.IsAbs -}}
+  {{- $path := $u.Path -}}
+  {{- if hasPrefix $path "/" -}}
+    {{- $src = $path | relURL -}}
+  {{- else -}}
+    {{- /* Hexo 后处理残留：图片写成 "<文章目录>/xxx.png"，在 Page Bundle 里会被再拼一次目录名导致 404，这里先去掉目录前缀 */ -}}
+    {{- $page := .PageInner -}}
+    {{- $dir := "" -}}
+    {{- with $page.File -}}{{- $dir = path.Base (path.Dir .Path) -}}{{- end -}}
+    {{- if in (slice "posts" "drafts") $dir -}}
+      {{- $dir = $page.Section -}}
+      {{- with $page.File -}}{{- $dir = strings.TrimSuffix ".md" (path.Base .Path) -}}{{- end -}}
+    {{- end -}}
+    {{- if and $dir (hasPrefix $path (printf "%s/" $dir)) -}}
+      {{- $path = strings.TrimPrefix (printf "%s/" $dir) $path -}}
+    {{- end -}}
+    {{- with or ($page.Resources.Get $path) (resources.Get $path) -}}
+      {{- $src = .RelPermalink -}}
+    {{- else -}}
+      {{- warnf "图片找不到: %s (页面 %s)" $path $page.Path -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $attributes := merge .Attributes (dict "alt" .Text "src" $src "title" (.Title | transform.HTMLEscape) "loading" "lazy") -}}
+<img
+  {{- range $k, $v := $attributes -}}
+    {{- if $v -}}
+      {{- printf " %s=%q" $k $v | safeHTMLAttr -}}
+    {{- end -}}
+  {{- end -}}>
+{{- /**/ -}}

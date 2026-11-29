@@ -14,7 +14,7 @@ ShowToc: true
 
 > 注：tree命令不是自带的，有需要可以通过`brew install tree`安装
 
-<img src="yaf-study-note-structure/20170609149700575912100.png" width="492" height="297"/>
+<img src="20170609149700575912100.png" width="492" height="297"/>
 
 <!--more-->
 

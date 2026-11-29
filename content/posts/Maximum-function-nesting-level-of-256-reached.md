@@ -16,7 +16,7 @@ php本身并没有限制函数递归深度，其实是xdebug扩展报的错
 
 检查php的xdebug配置
 
-<img src="Maximum-function-nesting-level-of-256-reached/20170726150106262652534.png"/>
+<img src="20170726150106262652534.png"/>
 
 修改xdebug配置`
 /usr/local/etc/php/7.0/conf.d/ext-xdebug.ini`

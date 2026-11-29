@@ -11,4 +11,4 @@ draft: true
 
 <!--more-->
 
-<img src="disable-auto-ucfirst-word-on-mac/20170725150096665552592.png"/>
+<img src="20170725150096665552592.png"/>

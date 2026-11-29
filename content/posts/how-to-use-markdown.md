@@ -72,7 +72,7 @@ echo 'Hello World';
 
 ```
 [一个普通的网址](http://www.baidu.com)
-![一张平凡的图片](![20170408149163204466917.png](how-to-use-markdown/20170408149163204466917.png)
+![一张平凡的图片](how-to-use-markdown/20170408149163204466917.png)
 ```
 
 
@@ -80,7 +80,7 @@ echo 'Hello World';
 
 [一个普通的网址](http://www.baidu.com)
 
-![一张平凡的图片](![20170408149163204466917.png](how-to-use-markdown/20170408149163204466917.png)
+![一张平凡的图片](how-to-use-markdown/20170408149163204466917.png)
 
 ## 列表
 ### 有序列表

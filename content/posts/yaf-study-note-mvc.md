@@ -13,7 +13,7 @@ summary: "当我们访问demo项目的时候，在页面上展示了Hello World!
 
 运行流程如下图所示（摘自鸟哥文档）：
 
-<img src="yaf-study-note-mvc/20170613149732111245337.png" width="492" height="297"/>
+<img src="20170613149732111245337.png" width="492" height="297"/>
 Yaf运行流程(摘自鸟哥文档)
 
 <!--more-->

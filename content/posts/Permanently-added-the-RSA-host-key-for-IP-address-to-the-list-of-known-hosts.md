@@ -9,7 +9,7 @@ summary: "将Hexo项目托管到Coding.net后，使用hexo g -d提交代码后�
 slug: "permanently-added-the-rsa-host-key-for-ip-address-to-the-list-of-known-hosts"
 ---
 
-<img src="Permanently-added-the-RSA-host-key-for-IP-address-to-the-list-of-known-hosts/20170726150106524593664.png" width="492" height="297"/>
+<img src="20170726150106524593664.png" width="492" height="297"/>
 
 将Hexo项目托管到Coding.net后，使用`hexo g -d`提交代码后报下面的Warning
 
