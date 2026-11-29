@@ -2,7 +2,7 @@
 title: "用phpStorm进行magento开发的几个Tips"
 date: 2017-04-01T16:41:58+08:00
 slug: "phpstorm-develop-magento-skills"
-categories: ["Software"]
+categories: ["Magento"]
 tags: ["Magento", "PhpStorm"]
 comments: true
 summary: "- 安装phpcs - 安装phpmd - 安装magicento插件 - 只索引有用的文件夹 - 常用magento代码片段"

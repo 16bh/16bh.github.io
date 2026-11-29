@@ -2,7 +2,7 @@
 title: "phpStorm有哪些值得安装的插件"
 date: 2017-03-31T15:07:01+08:00
 slug: "some-awesome-phpstorm-plugins"
-categories: ["Software"]
+categories: ["工具"]
 tags: ["PhpStorm"]
 comments: true
 summary: "phpStorm已经是集成度很高的php开发的IDE了，但是个别插件可以起到如虎添翼的作用 让phpstorm支持sublime的minimap功能 值得一提的是，你在页面内搜索内容时，在minimap上的对应位置也会高"

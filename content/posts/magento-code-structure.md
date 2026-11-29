@@ -2,7 +2,7 @@
 title: "初识magento框架代码结构"
 date: 2016-06-30T18:24:32+08:00
 slug: "magento-code-structure"
-categories: ["It"]
+categories: ["Magento"]
 tags: ["Magento"]
 summary: "安装好magento之后，用IDE打开所在文件夹，会看到如下所在的代码结构： 说明： 1. app/code目录下分为三部分：core、community、local - core里的是核心模块，修改了这部分的话mage"
 ---

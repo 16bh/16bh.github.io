@@ -2,8 +2,8 @@
 title: "homebrew、homebrew-cask及cakebrew"
 date: 2016-06-16T12:00:00+08:00
 slug: "homebrew-homebrew-cask-cakebrew"
-categories: ["It"]
-tags: ["Homebrew"]
+categories: ["工具"]
+tags: ["macOS", "Homebrew"]
 ShowToc: true
 summary: "在终端运行brew命令可得到常用命令 Example usage: 查询包是否存在：brew search [TEXT|/REGEX/] 查询包信息及可用安装命令：brew (info|home|options) [FO"
 ---

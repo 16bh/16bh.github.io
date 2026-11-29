@@ -2,8 +2,8 @@
 title: "为什么阻断式 Stop Hook 会让 Agent 回复两次"
 date: 2026-09-01T10:00:00+08:00
 slug: "codex-stop-hook-double-reply"
-categories: ["写作"]
-tags: ["Codex", "Hook", "Agent", "Lifecycle"]
+categories: ["工程与架构"]
+tags: ["AI Agent", "Codex"]
 summary: "一次 Codex Desktop Hook 生命周期问题，以及为什么收尾检查应该在模型开始工作前注入。"
 ShowToc: true
 comments: false

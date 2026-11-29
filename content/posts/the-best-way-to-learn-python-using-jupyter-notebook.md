@@ -2,8 +2,8 @@
 title: "使用jupyter来学习python"
 date: 2018-10-16T14:51:07+08:00
 slug: "the-best-way-to-learn-python-using-jupyter-notebook"
-categories: ["Software"]
-tags: ["Python", "Jupyter"]
+categories: ["工具"]
+tags: ["Python"]
 ShowToc: true
 comments: true
 summary: "之前一直是通过brew安装python的，后面发现有一种更简便的方法，如下: 通过miniconda安装python和jupyter 然后通过jupyter notebook学习python知识"

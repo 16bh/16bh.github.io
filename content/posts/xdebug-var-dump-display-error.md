@@ -2,8 +2,8 @@
 title: "安装xdebug后var_dump显示问题"
 date: 2017-07-24T17:08:19+08:00
 slug: "xdebug-var-dump-display-error"
-categories: ["Software"]
-tags: ["Xdebug", "PhpStorm"]
+categories: ["PHP"]
+tags: ["PHP", "PhpStorm", "Debugging"]
 ShowToc: true
 comments: true
 summary: "安装了xdebug之后，使用var_dump打印输出时显示错误 错误如下： 在网上查询了一下，有人说先检查一下php的配置中html_errors这项是否是开启的，如果是Off的就把它设置为On php手册中关于html"

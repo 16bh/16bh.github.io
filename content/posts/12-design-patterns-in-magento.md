@@ -2,8 +2,8 @@
 title: "[译]Magento中的12种设计模式"
 date: 2017-03-30T17:18:15+08:00
 slug: "12-design-patterns-in-magento"
-categories: ["It"]
-tags: ["Magento", "设计模式"]
+categories: ["Magento"]
+tags: ["Magento", "Design Pattern"]
 ShowToc: true
 comments: true
 summary: "发现一篇介绍magento的设计模式的英文文章，有空的时候翻译了一下 原文地址: http://magenticians.com/12-design-patterns-magento"

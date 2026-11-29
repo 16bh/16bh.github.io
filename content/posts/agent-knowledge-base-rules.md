@@ -2,8 +2,8 @@
 title: "让 Agent 安全写入个人知识库：规则 SSOT 与指令边界"
 date: 2026-08-28T10:00:00+08:00
 slug: "agent-knowledge-base-rules"
-categories: ["写作"]
-tags: ["Obsidian", "AI Agent", "Knowledge Base", "Security"]
+categories: ["工程与架构"]
+tags: ["AI Agent"]
 summary: "把知识分类规则集中到 Vault，并将内容语义、路径安全和 Agent 授权拆成不同责任层。"
 ShowToc: true
 comments: false

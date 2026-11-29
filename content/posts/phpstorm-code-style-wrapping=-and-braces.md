@@ -4,7 +4,7 @@ date: 2017-04-06T21:41:56+08:00
 slug: "phpstorm-code-style-wrapping-and-braces"
 aliases:
   - "/2017/04/06/phpstorm-code-style-wrapping=-and-braces/"
-categories: ["Software"]
+categories: ["工具"]
 tags: ["PhpStorm"]
 comments: true
 summary: "- 格式化代码 - 变量按等号=对齐 - 数组键值对按=>对齐 选择Reformat Code后,phpStorm会按照设置好的code style，自动格式化代码 路径：Editor/Code Style/PHP/Wr"

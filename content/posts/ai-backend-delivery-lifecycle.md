@@ -2,8 +2,8 @@
 title: "把 AI Coding 接入后端研发全生命周期"
 date: 2026-03-14T10:00:00+08:00
 slug: "ai-backend-delivery-lifecycle"
-categories: ["写作"]
-tags: ["AI Coding", "Backend", "Software Delivery", "Engineering Process"]
+categories: ["工程与架构"]
+tags: ["AI Agent"]
 summary: "AI 如何参与需求评审、技术方案、开发、测试、发布和复盘，同时保留人工门禁与可验证证据。"
 ShowToc: true
 comments: false

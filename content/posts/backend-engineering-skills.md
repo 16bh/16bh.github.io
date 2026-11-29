@@ -2,8 +2,8 @@
 title: "把后端工程师的思考方式做成 AI Skill"
 date: 2026-04-21T10:00:00+08:00
 slug: "backend-engineering-skills"
-categories: ["写作"]
-tags: ["AI Engineering", "Backend", "Skill", "Software Architecture"]
+categories: ["工程与架构"]
+tags: ["AI Agent"]
 summary: "如何把业务理解、规则抽取、代码审查和影响分析做成可组合、可验证的 AI Skill。"
 ShowToc: true
 comments: false

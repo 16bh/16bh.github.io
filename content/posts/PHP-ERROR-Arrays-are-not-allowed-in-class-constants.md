@@ -1,7 +1,7 @@
 ---
 title: "[PHP ERROR]:Arrays are not allowed in class constants "
 date: 2017-03-27T18:38:37+08:00
-categories: ["It"]
+categories: ["PHP"]
 tags: ["PHP"]
 summary: "FastCGI sent in stderr: \"PHP message: PHP Fatal error: Arrays are not allowed in class constants in xxxxx on l"
 slug: "php-error-arrays-are-not-allowed-in-class-constants"

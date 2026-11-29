@@ -2,8 +2,8 @@
 title: "mac下phpStorm配置使用phpmd"
 date: 2017-04-01T17:02:33+08:00
 slug: "phpmd-in-phpstorm-on-mac"
-categories: ["Software"]
-tags: ["PHPMD", "PhpStorm"]
+categories: ["工具"]
+tags: ["PhpStorm"]
 comments: true
 summary: "如果说phpcs规范了php代码的规范，那么phpmd就是aa检测php代码错误的利器 >phpmd,short of PHP Mess Detector,is a tool that checks if you are"
 ShowToc: true

@@ -2,8 +2,8 @@
 title: "多台mac之间的数据同步问题"
 date: 2018-02-28T15:28:11+08:00
 slug: "how-to-sync-data-on-your-macs"
-categories: ["Software"]
-tags: ["备份"]
+categories: ["工具"]
+tags: ["macOS"]
 ShowToc: true
 comments: true
 summary: "ps:这是我本人比较喜欢的一篇文章,非常实用 当你在办公室和家里有多台mac时，数据如何保持同步 可以做到无缝切换电脑的效果 同步的基本思想是：将常用的配置或文件保存在坚果云中，实现跨设备的同步"

@@ -2,8 +2,8 @@
 title: "给 Codex 运行 Go 测试加上资源护栏"
 date: 2026-09-04T10:00:00+08:00
 slug: "codex-go-test-resource-guardrails"
-categories: ["写作"]
-tags: ["Codex", "Go", "Testing", "Resource Management"]
+categories: ["工程与架构"]
+tags: ["Go", "AI Agent", "Codex"]
 summary: "当多个 go test 并行启动导致换页、磁盘紧张和重复冷编译时，怎样约束 Agent 的测试执行方式。"
 ShowToc: true
 comments: false

@@ -2,8 +2,8 @@
 title: "yaf学习笔记 - request类和respose类"
 date: 2017-07-26T16:48:53+08:00
 slug: "yaf-study-note-request-and-respose"
-categories: ["It"]
-tags: ["Yaf"]
+categories: ["PHP"]
+tags: ["PHP"]
 ShowToc: true
 comments: true
 summary: "- [Yaf-Response-Abstract](http://php.net/manual/en/class.yaf-response-abstract.php) - [Yaf-Request-Abstract](h"

@@ -2,8 +2,8 @@
 title: "后端开发技能树"
 date: 2017-04-20T23:54:54+08:00
 slug: "backend-develop-skill-tree"
-categories: ["It"]
-tags: ["PHP"]
+categories: ["工程与架构"]
+tags: []
 comments: true
 summary: "后端开发分为几个阶段： 1. 给前端提供接口，负责接口的设计、开发、优化等 2. 数据库、缓存、性能 3. 高并发、大数据 4. 架构"
 ---

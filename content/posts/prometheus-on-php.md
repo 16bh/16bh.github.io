@@ -2,8 +2,8 @@
 title: "使用php对接prometheus监控系统"
 date: 2017-07-25T15:55:13+08:00
 slug: "prometheus-on-php"
-categories: ["It"]
-tags: ["PHP", "prometheus"]
+categories: ["工程与架构"]
+tags: ["PHP"]
 ShowToc: true
 comments: true
 summary: "- 监控系统 - 报警机制 - 时间序列数据 - 支持Java,Go，PHP等 A prometheus client library written in PHP 第一步 将监控数据写入适配器，如redis、apc 第"

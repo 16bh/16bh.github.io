@@ -2,8 +2,8 @@
 title: "为什么相同的 Proto 会生成大段无意义 Diff"
 date: 2026-09-21T10:00:00+08:00
 slug: "protobuf-worktree-path-stability"
-categories: ["写作"]
-tags: ["Protobuf", "Git Worktree", "Code Generation", "Go"]
+categories: ["工程与架构"]
+tags: ["Git", "Go"]
 summary: "Git worktree 中 proto_path 顺序改变 source identity，进而制造描述符和变量名噪声的原因与修复方法。"
 ShowToc: true
 comments: false

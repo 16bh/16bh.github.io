@@ -2,8 +2,8 @@
 title: "在终端跳快速跳转到指定目录的oh-my-zsh插件：z与wd"
 date: 2016-07-12T12:05:02+08:00
 slug: "oh-my-zsh-plugin-wd"
-categories: ["Software"]
-tags: ["Zsh"]
+categories: ["工具"]
+tags: ["Shell", "Terminal"]
 ShowToc: true
 summary: "zsh的z插件可以随意跳转最近经常打开的文件夹 zsh的wd插件可以任意跳转你标记过的文件夹 > 前提，你必须要先安装iTerm2和oh my zsh 试想一下这种场景：你想要修改nginx的配置，只知道大概在/usr/"
 ---

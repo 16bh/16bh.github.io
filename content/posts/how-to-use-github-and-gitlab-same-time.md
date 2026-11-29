@@ -2,7 +2,7 @@
 title: "mac电脑上同时使用多个git平台"
 date: 2017-07-07T16:05:48+08:00
 slug: "how-to-use-github-and-gitlab-same-time"
-categories: ["Software"]
+categories: ["工具"]
 tags: ["Git"]
 ShowToc: true
 comments: true

@@ -2,8 +2,8 @@
 title: "magento计划任务"
 date: 2016-07-19T17:56:24+08:00
 slug: "magento-cron"
-categories: ["It"]
-tags: ["Magento", "Crontab"]
+categories: ["Magento"]
+tags: ["Magento"]
 summary: "设置计划任务，定时运行脚本。 修改模块的配置文件config.xml： 所有的计划任务存在cron_schedule表中"
 ---
 

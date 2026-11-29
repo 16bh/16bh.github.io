@@ -2,8 +2,8 @@
 title: "[译]改善编程的七个习惯"
 date: 2017-07-19T11:27:35+08:00
 slug: "translate-seven-userfun-programming-habits"
-categories: ["It"]
-tags: ["翻译"]
+categories: ["读书与随笔"]
+tags: []
 ShowToc: true
 comments: true
 summary: "作者：BinarForge 原文链接：https://dev.to/binarforge/seven-useful-programming-habits"

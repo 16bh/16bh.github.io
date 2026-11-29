@@ -1,8 +1,8 @@
 ---
 title: "Maximum function nesting level of 256 reached"
 date: 2017-07-26T17:50:04+08:00
-categories: ["It"]
-tags: ["PHP", "Xdebug"]
+categories: ["PHP"]
+tags: ["PHP", "Debugging"]
 ShowToc: true
 comments: true
 summary: "Maximum function nesting level of '256' reached, aborting!函数递归深度超过256"

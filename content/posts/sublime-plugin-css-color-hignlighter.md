@@ -2,7 +2,7 @@
 title: "sublime插件 - css颜色高亮与取色器"
 date: 2016-07-06T21:12:17+08:00
 slug: "sublime-plugin-css-color-hignlighter"
-categories: ["Software"]
+categories: ["工具"]
 tags: ["Sublime"]
 summary: "安装过程略，在package control里直接搜索插件名称就可以了 如图所示，将鼠标放在css颜色的值上时，会自动显示对应的颜色,如下图所示"
 ---

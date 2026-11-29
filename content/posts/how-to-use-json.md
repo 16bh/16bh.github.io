@@ -2,8 +2,8 @@
 title: "在php中使用json"
 date: 2016-06-23T18:14:55+08:00
 slug: "how-to-use-json"
-categories: ["It"]
-tags: ["PHP", "JSON"]
+categories: ["PHP"]
+tags: ["PHP"]
 ShowToc: true
 summary: "1. 为什么要使用json json字符串容易存储，尤其是要将一个数组存入数据库或缓存或记录日志的时候 2. json_encode 3. json_decode 在Dash中的函数格式如下 注意第二个参数，当json_"
 ---

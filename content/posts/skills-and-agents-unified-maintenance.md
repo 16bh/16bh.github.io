@@ -2,8 +2,8 @@
 title: "多 Agent、多设备下的 Skills 与 AGENTS.md 统一维护方案"
 date: 2026-11-29T17:40:00+08:00
 draft: false
-categories: ["It"]
-tags: ["AI", "codex", "claude", "skills", "agents"]
+categories: ["工程与架构"]
+tags: ["Git", "AI Agent"]
 ShowToc: true
 comments: false
 summary: "同时使用 Claude Code、Codex、DSH 三个 Agent 和两台 Mac 时，同一套规则要改三遍、Skill 散在多处、换设备无法同步；这里记录把它收敛到单一数据源的做法"

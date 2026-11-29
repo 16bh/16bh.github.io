@@ -2,8 +2,8 @@
 title: "Playwright 临时 Chrome 为什么看不到书签和扩展"
 date: 2026-09-01T10:00:00+08:00
 slug: "playwright-chrome-profile"
-categories: ["写作"]
-tags: ["Playwright", "Chrome", "macOS", "Debugging"]
+categories: ["工程与架构"]
+tags: ["macOS", "Debugging"]
 summary: "自动化 Chrome 与日常 Chrome 共用 Bundle ID 时，macOS 如何把外部链接交给临时浏览器实例。"
 ShowToc: true
 comments: false

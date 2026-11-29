@@ -2,8 +2,8 @@
 title: "如何证明一个开源 App 不依赖私有包"
 date: 2026-09-04T10:00:00+08:00
 slug: "public-build-without-private-dependencies"
-categories: ["写作"]
-tags: ["Open Source", "SwiftPM", "Reproducible Build", "Supply Chain"]
+categories: ["工程与架构"]
+tags: []
 summary: "从干净环境、依赖图和产物验证三个层面，证明公开仓库能够在没有私有权限时完成构建。"
 ShowToc: true
 comments: false

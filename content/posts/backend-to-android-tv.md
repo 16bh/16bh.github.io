@@ -2,8 +2,8 @@
 title: "后端工程师第一次开发 Android TV：难点不是 Kotlin，而是反馈闭环"
 date: 2026-08-06T10:00:00+08:00
 slug: "backend-to-android-tv"
-categories: ["写作"]
-tags: ["Android TV", "Kotlin", "Backend", "Cross-platform"]
+categories: ["工程与架构"]
+tags: []
 summary: "从环境、构建、APK 部署、遥控器焦点到跨端定责，一次后端工程师开发 Android TV 的完整复盘。"
 ShowToc: true
 comments: false

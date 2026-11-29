@@ -2,8 +2,8 @@
 title: "Docker BuildKit 缓存如何写满根盘，并让 Nginx 返回 500"
 date: 2026-07-28T10:00:00+08:00
 slug: "docker-buildkit-root-disk"
-categories: ["写作"]
-tags: ["Docker", "BuildKit", "Nginx", "SRE"]
+categories: ["工程与架构"]
+tags: ["Nginx", "Debugging", "Docker"]
 summary: "一次请求没有进入后端的 500 故障，以及 BuildKit 缓存、磁盘容量和代理临时文件之间的因果链。"
 ShowToc: true
 comments: false

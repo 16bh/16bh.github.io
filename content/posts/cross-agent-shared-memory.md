@@ -2,8 +2,8 @@
 title: "为多个 Agent 设计共享记忆：从自动 Hook 到主动沉淀"
 date: 2026-11-28T10:00:00+08:00
 slug: "cross-agent-shared-memory"
-categories: ["写作"]
-tags: ["AI Agent", "Memory", "Architecture", "Git"]
+categories: ["工程与架构"]
+tags: ["Git", "AI Agent"]
 summary: "一套跨多个 AI Agent 和多台设备共享工程记忆的设计，以及为什么最终删掉了自动捕获 Hook。"
 ShowToc: true
 comments: false

@@ -2,8 +2,8 @@
 title: "mysql datetime默认值设置为0000-00-00 00:00:00时报错"
 date: 2017-07-13T18:46:44+08:00
 slug: "mysql-error-datetime-dafault-value-0000-00-00-00-00-00"
-categories: ["It"]
-tags: ["MySQL"]
+categories: ["环境与服务"]
+tags: ["MySQL", "Debugging"]
 ShowToc: true
 comments: true
 summary: "出错原因：mysql5.7之后的版本默认设置不允许日期为空 解决方法: - 修改mysql的sql mode - 默认值设置为非空值"

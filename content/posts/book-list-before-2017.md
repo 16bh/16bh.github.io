@@ -2,10 +2,11 @@
 title: "部分书单"
 date: 2017-04-15T08:34:23+08:00
 slug: "book-list-before-2017"
-categories: ["Reading"]
+categories: ["读书与随笔"]
 comments: true
 summary: "- [x] 浪潮之巅 上篇 - [x] 大型网站技术架构 - [x] 黄金时代 - [x] 巨人的陨落 - [ ] Go语言学习笔记 - [x] PHP与Mysql开发 - [x] 黑客与画家 - [x] 人月神话 - "
 ShowToc: true
+tags: ["读书"]
 ---
 
 <!--more-->

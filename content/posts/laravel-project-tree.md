@@ -2,8 +2,8 @@
 title: "Laravel目录结构"
 date: 2017-05-17T18:15:38+08:00
 slug: "laravel-project-tree"
-categories: ["It"]
-tags: ["Laravel"]
+categories: ["PHP"]
+tags: ["PHP"]
 comments: true
 summary: "laravel目录 * routes 路由 * app 模型 * resources/views blade视图 * app/Http/Controllers 控制器 * config 配置文件 * database 数"
 ---

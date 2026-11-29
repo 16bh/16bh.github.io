@@ -2,8 +2,8 @@
 title: "带子查询的 UPDATE 到底在哪台数据库执行"
 date: 2026-08-28T10:00:00+08:00
 slug: "mysql-write-subquery-routing"
-categories: ["写作"]
-tags: ["MySQL", "Database", "Read Replica", "Consistency"]
+categories: ["工程与架构"]
+tags: ["MySQL"]
 summary: "为什么写语句内部的 SELECT 不会自动路由到从库，以及拆分查询后的性能和一致性代价。"
 ShowToc: true
 comments: false

@@ -2,7 +2,7 @@
 title: "Lua学习笔记"
 date: 2017-01-03T22:23:05+08:00
 slug: "lua-study-note"
-categories: ["It"]
+categories: ["工具"]
 tags: ["Lua"]
 summary: "开始学习Lua啦。 学会了就可以去搭建openApi平台 n(*≧▽≦*)n - Lua快，LuaJIT更快 - 用源码的方式安装LuaJIT 2.1版本，虽然是beta版本，但是比正式版本的2.0的效率高 - 安装好L"
 ---

@@ -2,8 +2,8 @@
 title: "sublime搭建js编译环境及自动根据文件后缀选择对应的编译环境"
 date: 2016-07-21T18:50:05+08:00
 slug: "sublime-build-js-develop-environment"
-categories: ["Software"]
-tags: ["Sublime", "JS"]
+categories: ["工具"]
+tags: ["Sublime", "JavaScript"]
 ShowToc: true
 summary: "开始学习js,先在sublime上搭建js的编译环境 > 确保你的电脑已经安装了node.js 编译环境的搭建同之前搭建php的编译环境 菜单栏Tools > Build System > New Build Syste"
 ---

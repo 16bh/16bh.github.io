@@ -2,7 +2,7 @@
 title: "magento新建模块的后台配置"
 date: 2016-07-10T21:38:19+08:00
 slug: "magento-new-module-add-system-config"
-categories: ["It"]
+categories: ["Magento"]
 tags: ["Magento"]
 ShowToc: true
 summary: "在后台配置一些常量，比硬编码的方式更加灵活，不需要重新改写代码并上线才能生效，直接修改后台的配置就可以了 在模块的etc文件夹下新建system.xml和adminhtml.xml"

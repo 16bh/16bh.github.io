@@ -2,8 +2,8 @@
 title: "一次 CGEventTap 如何拖垮 macOS 登录会话"
 date: 2026-11-26T10:00:00+08:00
 slug: "macos-cgeventtap-freeze"
-categories: ["写作"]
-tags: ["macOS", "CGEventTap", "WindowServer", "Debugging"]
+categories: ["工程与架构"]
+tags: ["macOS", "Debugging"]
 summary: "鼠标键盘全部失灵时，如何证明内核仍然健康，并定位到一个反复超时的全局事件 Tap。"
 ShowToc: true
 comments: false

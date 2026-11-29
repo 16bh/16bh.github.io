@@ -2,8 +2,8 @@
 title: "Claude Code Token 节约指南：把上下文预算当成工程问题"
 date: 2026-07-20T10:00:00+08:00
 slug: "claude-code-token-optimization-guide"
-categories: ["写作"]
-tags: ["Claude Code", "Token", "Context Engineering", "Prompt Caching"]
+categories: ["工程与架构"]
+tags: ["AI Agent", "Claude Code"]
 summary: "从固定注入、任务上下文、缓存、工具定义和输出长度入手，系统控制 Claude Code 的 Token 开销。"
 ShowToc: true
 comments: false

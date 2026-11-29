@@ -2,8 +2,8 @@
 title: "yaf学习笔记 - 模块"
 date: 2017-06-13T10:12:59+08:00
 slug: "yaf-study-note-module"
-categories: ["It"]
-tags: ["Yaf"]
+categories: ["PHP"]
+tags: ["PHP"]
 comments: true
 summary: "设计模式的一条准则是“高内聚，低耦合”。 模块是高内聚的一种实现手段 当我们访问application/controllers/IndexController的时候，相当于访问了默认的Index模块，这是由配置决定的 我"
 ShowToc: true

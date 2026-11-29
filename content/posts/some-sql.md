@@ -2,7 +2,7 @@
 title: "常用sql操作"
 date: 2016-10-28T12:08:42+08:00
 slug: "some-sql"
-categories: ["It"]
+categories: ["环境与服务"]
 tags: ["MySQL"]
 summary: "几个sql操作 1. 统计查询结果的数量 2. 查询时间时加8小时 3. 修改字段属性 4. 联合查询join 5. 分组group by"
 ---

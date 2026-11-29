@@ -2,7 +2,7 @@
 title: "phpstorm忽略拼写错误"
 date: 2017-08-21T11:23:39+08:00
 slug: "phpstorm-ignore-spell-error"
-categories: ["Software"]
+categories: ["工具"]
 tags: ["PhpStorm"]
 ShowToc: true
 comments: true

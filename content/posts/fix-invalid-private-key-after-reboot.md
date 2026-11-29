@@ -2,7 +2,7 @@
 title: "解决重启后私钥失效的问题"
 date: 2017-07-07T16:26:09+08:00
 slug: "fix-invalid-private-key-after-reboot"
-categories: ["It"]
+categories: ["工具"]
 tags: ["Git"]
 ShowToc: true
 comments: true

@@ -2,7 +2,7 @@
 title: "go学习笔记 - 语法"
 date: 2017-07-31T18:16:25+08:00
 slug: "go-study-note-grammar"
-categories: ["It"]
+categories: ["工具"]
 tags: ["Go"]
 ShowToc: true
 comments: true

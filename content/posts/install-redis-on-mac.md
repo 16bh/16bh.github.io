@@ -2,8 +2,8 @@
 title: "mac下安装redis"
 date: 2016-06-20T18:12:38+08:00
 slug: "install-redis-on-mac"
-categories: ["It"]
-tags: ["Redis"]
+categories: ["环境与服务"]
+tags: ["Redis", "macOS", "Homebrew"]
 ShowToc: true
 summary: "在mac上安装redis服务。 安装了homebrew 安装了php、nginx（或apache）或集成环境 1. 通过homebrew安装 2. 直接下载安装 本人是用这种方法安装的，安装完后才发现可以用homebre"
 ---

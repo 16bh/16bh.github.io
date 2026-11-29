@@ -2,7 +2,7 @@
 title: "Magento根据订单获取地址信息"
 date: 2017-04-06T14:35:24+08:00
 slug: "magento-get-address-data-by-order"
-categories: ["It"]
+categories: ["Magento"]
 tags: ["Magento"]
 comments: true
 summary: "给一个订单号，取出收货地址的街道、城市、电话、收件人等字段；文中给出 Model 加载与地址解析的具体代码"

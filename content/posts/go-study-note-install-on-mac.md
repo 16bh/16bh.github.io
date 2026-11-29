@@ -2,7 +2,7 @@
 title: "go学习笔记：安装并运行hello world"
 date: 2017-04-11T11:53:15+08:00
 slug: "go-study-note-install-on-mac"
-categories: ["It"]
+categories: ["工具"]
 tags: ["Go"]
 comments: true
 summary: "- homebrew安装go - 配置环境变量 - 在终端运行go程序。 查看安装的路径： 编辑~/.zshrc 保存后执行 新建文件hello.go，编辑如下并保存 在终端执行 也可以先用build命令编译，再执行 >"

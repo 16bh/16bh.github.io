@@ -1,7 +1,7 @@
 ---
 title: "sublime报错There are no packages available for installation"
 date: 2017-04-11T14:20:42+08:00
-categories: ["Software"]
+categories: ["工具"]
 tags: ["Sublime"]
 comments: true
 summary: "There are no packages available for installation报错可能只是你自己网络有问题"

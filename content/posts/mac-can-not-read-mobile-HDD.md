@@ -1,8 +1,8 @@
 ---
 title: "mac无法读取移动硬盘"
 date: 2018-02-28T15:19:56+08:00
-categories: ["Software"]
-tags: ["Mac", "NTFS"]
+categories: ["工具"]
+tags: ["macOS"]
 ShowToc: true
 comments: true
 summary: "提示 无法识别{你的硬盘名称}，无法找到原身 原因是无法识别ntfs格式的硬盘 解决方案： 1. [下载Paragon NTFS for Mac](https://www.paragon-software.com/hom"

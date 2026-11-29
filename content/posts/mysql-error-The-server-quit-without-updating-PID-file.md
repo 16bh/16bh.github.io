@@ -1,8 +1,8 @@
 ---
 title: "[mysql error]The server quit without updating PID file "
 date: 2017-04-12T19:06:00+08:00
-categories: ["It"]
-tags: ["MySQL"]
+categories: ["环境与服务"]
+tags: ["MySQL", "Debugging"]
 comments: true
 summary: "mysql是通过homebrew安装的,重启电脑后启动mysql报错 update: 2017年7月11日17:42 终极解决方案： 用brew安装mysql经常会碰到这些问题，直接用安装包安装后，从未复现 debug前"
 ShowToc: true

@@ -2,7 +2,7 @@
 title: "phpstorm使用代码片段"
 date: 2017-04-01T10:22:30+08:00
 slug: "phpstorm-live-template"
-categories: ["Software"]
+categories: ["工具"]
 tags: ["PhpStorm"]
 ShowToc: true
 comments: true

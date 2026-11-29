@@ -1,8 +1,8 @@
 ---
 title: "用Photos管理你的相册"
 date: 2018-03-01T19:47:39+08:00
-categories: ["Software"]
-tags: ["Photos"]
+categories: ["工具"]
+tags: ["macOS"]
 ShowToc: true
 comments: true
 summary: "1. 从iphone导入照片。 2. 从其他地方导入。 3. 照片的整理。 1. 用数据线连接你的iphone和mac 2. 解锁iphone 3. 打开Photos 4. 左侧设备一栏会出现你的手机，点击后，会出现你手"
