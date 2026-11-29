@@ -58,3 +58,37 @@ Mage::log($log_content,null,'jim.log');
 ```
 jim.log 即是自定义的log文件名称，可以自定义
 日志记录的位置在`项目根目录/var/log/jim.log`
+
+## 补充：几个容易踩的细节
+
+**1. 页面上的错误编号对应 `var/report/<编号>`**
+
+前台出现 “There has been an error processing your request” 时，页面中间那串数字（如 `1234567890`）就是文件名，直接 `cat var/report/1234567890` 看完整堆栈。
+
+**2. `Mage::log()` 默认可能**什么都不写****
+
+`Mage::log()` 受后台 `System > Configuration > Developer > Log Settings` 的 `Enabled` 开关控制，关着时日志静默丢弃，代码里看不出任何报错。想强制写入：
+
+```php
+Mage::log($content, Zend_Log::DEBUG, 'debug.log', true);  // 第 4 个参数 true = 强制写
+```
+
+**3. 日志级别**
+
+`Mage::log()` 第二个参数是级别（`null` 表示 `DEBUG`），受 `var/log` 的写入级别限制；`Zend_Log::ERR` 及以上默认总会写入 `exception.log`。
+
+**4. 日志文件会撑爆磁盘**
+
+`system.log` / `exception.log` 只增不删。长期运行的站点要配 logrotate，或者定期清理：
+
+```shell
+find var/log -name '*.log' -mtime +14 -delete
+```
+
+**5. `jim.log` 这个名字**
+
+原文里用 `jim.log` 作示例文件名，建议按模块或功能命名（如 `payment.log`、`order.log`），多个人协作时更容易分辨是谁加的日志。
+
+---
+
+*本文整理于 2016 年，代码基于 Magento 1.x。*

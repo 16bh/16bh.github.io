@@ -53,3 +53,28 @@ FLUSHALL
 
 >注：最好不要这样做，会清除产品、列表、fpc以及其它所有缓存
 
+
+## 补充：三种清法清的不是同一个东西
+
+Magento 1 的缓存是分层的，不同做法影响面差别很大：
+
+| 做法 | 清掉什么 | 代价 |
+|---|---|---|
+| 删 `var/cache` 目录 | 基于文件的缓存 | 小，最常用 |
+| 后台 `Flush Magento Cache` | 所有标签以 Magento 开头的缓存 | 小 |
+| 后台 `Flush Cache Storage` | **全部**缓存，含第三方标签 | 大，会重建，页面明显变慢 |
+| `redis-cli FLUSHALL` | **整个 Redis 实例** | 危险，会清掉同一实例上其它业务的 key |
+
+原文提到的“删 `var/cache` 后配置不生效”，根因不是目录没删干净，而是**缓存后端已经换成了 Redis**：此时 `var/cache` 是空的，内容全在 Redis 里。正确做法是只删 Magento 前缀的 key，而不是 `FLUSHALL`：
+
+```shell
+# 只删 Magento 自己的 key（前提是 local.xml 里配了 <cache_prefix>）
+redis-cli --scan --pattern 'zc:*' | head -20   # 先看一眼，确认前缀
+redis-cli --scan --pattern 'zc:*' | xargs -r redis-cli del
+```
+
+`FLUSHALL` 会连同一个 Redis 上其它项目的缓存一起清掉，只有在**确认这个 Redis 实例专供本项目**时才可以用。
+
+---
+
+*本文整理于 2016 年，代码基于 Magento 1.x。*
