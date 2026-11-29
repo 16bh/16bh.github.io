@@ -10,8 +10,6 @@ summary: "laravel目录 * routes 路由 * app 模型 * resources/views blade视�
 
 laravel目录
 
-<img src="laravel-study-note-structure/20170517149501610994155.png" width="492" height="297"/>
-
 <!--more-->
 
 * routes 路由

@@ -13,4 +13,3 @@ tags: ["Magento"]
 <!--more-->
 
 `System`>`Configuration`>`Web`>`Search Engines Optimization`>`Use Web Server Rewrites`修改为`Yes`
-![](magento地址不带index-php无法访问？/1468319924766.png)
