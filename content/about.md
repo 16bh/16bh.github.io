@@ -1,6 +1,6 @@
 ---
 title: "关于"
-date: 2016-07-06 21:02:26
+date: 2016-07-06T21:02:26+08:00
 ---
 
 About Me
@@ -13,7 +13,8 @@ About Me
 
 Contact Me
 ---
-[点击发送邮件](mailto:xujun_njupt@126.com)
+- GitHub: [@16bh](https://github.com/16bh)
+- 博客: [16bh.github.io](https://16bh.github.io/)
 
 
 IT Skill

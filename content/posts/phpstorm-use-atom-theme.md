@@ -16,7 +16,7 @@ comments: true
 https://github.com/jesusOmar/one-dark-phpstorm
 
 
-2. 拷贝到`/Users/jim/Library/Preferences/PhpStorm2016.2/colors
+2. 拷贝到`~/Library/Preferences/PhpStorm2016.2/colors
 `路径
 
 3. 设置主题

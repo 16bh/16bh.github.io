@@ -25,14 +25,14 @@ jekyll server  启动本地服务器
 启动本地服务器后，终端显示如下：
 
 ```
-Configuration file: /Users/jim/jimxu-blog/_config.yml
+Configuration file: ~/jimxu-blog/_config.yml
        Deprecation: The 'gems' configuration option has been renamed to 'plugins'. Please update your config file accordingly.
-            Source: /Users/jim/jimxu-blog
-       Destination: /Users/jim/jimxu-blog/_site
+            Source: ~/jimxu-blog
+       Destination: ~/jimxu-blog/_site
  Incremental build: disabled. Enable with --incremental
       Generating...
                     done in 0.39 seconds.
- Auto-regeneration: enabled for '/Users/jim/jimxu-blog'
+ Auto-regeneration: enabled for '~/jimxu-blog'
     Server address: http://127.0.0.1:4000/
   Server running... press ctrl-c to stop.
 ```
@@ -49,6 +49,6 @@ Configuration file: /Users/jim/jimxu-blog/_config.yml
 gem install jekyll bundler
 ```
 
-启动server时报` Operation not supported on socket @ rb_sysopen - /Users/jim/Library/Application Support/Google/Chrome/App Shim Socket`错误：
+启动server时报` Operation not supported on socket @ rb_sysopen - ~/Library/Application Support/Google/Chrome/App Shim Socket`错误：
 
 >需要先进入生成的项目目录再执行jekyll server命令

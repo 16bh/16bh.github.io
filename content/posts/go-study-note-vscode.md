@@ -51,7 +51,7 @@ go get -u -v golang.org/x/tools/cmd/guru
 
 修改`program`为文件路径
 
-``` json /Users/jim/Documents/code/go/.vscode/launch.json
+``` json ~/Documents/code/go/.vscode/launch.json
 {
     "version": "0.2.0",
     "configurations": [
@@ -60,7 +60,7 @@ go get -u -v golang.org/x/tools/cmd/guru
             "type": "go",
             "request": "launch",
             "mode": "debug",
-            "program": "/Users/jim/go"
+            "program": "~/go"
         }
     ],
     "compounds": []

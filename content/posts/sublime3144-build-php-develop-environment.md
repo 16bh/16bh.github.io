@@ -37,7 +37,7 @@ import urllib.request,os; pf = 'Package Control.sublime-package'; ipp = sublime.
 按确认后即开始安装`package control`
 
 
->安装报错：No such file or directory: '/Users/jim/Library/Application Support/Sublime Text 3/Installed Packages/Package Control.sublime-package'
+>安装报错：No such file or directory: '~/Library/Application Support/Sublime Text 3/Installed Packages/Package Control.sublime-package'
 >参考`https://packagecontrol.io/installation`手动安装即可
 
 >不能获取插件列表 Package Control：There are no packages available for installation错误解决方案：

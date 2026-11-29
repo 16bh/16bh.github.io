@@ -59,7 +59,7 @@ server {
     listen 8080;    //此处修改端口号
     server_name myblog.com; //此处添加hosts中设置的域名
 
-    root /Users/jim/blog;    //此处设置项目根目录
+    root ~/blog;    //此处设置项目根目录
 
     location ~ \.php$ { ## Execute PHP scripts
         expires        off; ## Do not cache dynamic content

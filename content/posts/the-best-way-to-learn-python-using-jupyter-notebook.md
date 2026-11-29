@@ -60,10 +60,10 @@ jupyter notebook
 ```shell
 ➜  ~ jupyter notebook
 [W 22:27:59.899 NotebookApp] WARNING: The notebook server is listening on all IP addresses and not using encryption. This is not recommended.
-[I 22:27:59.919 NotebookApp] Serving notebooks from local directory: /Users/jimxu/jupyter
+[I 22:27:59.919 NotebookApp] Serving notebooks from local directory: ~/jupyter
 [I 22:27:59.919 NotebookApp] 0 active kernels
 [I 22:27:59.919 NotebookApp] The Jupyter Notebook is running at:
-[I 22:27:59.919 NotebookApp] http://192.168.1.11:8888/
+[I 22:27:59.919 NotebookApp] http://<本机内网IP>:8888/
 [I 22:27:59.919 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
 ```
 

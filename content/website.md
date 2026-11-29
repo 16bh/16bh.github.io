@@ -1,6 +1,6 @@
 ---
 title: "站点"
-date: 2016-09-05 14:15:38
+date: 2016-09-05T14:15:38+08:00
 ---
 
 # 网址导航
@@ -15,16 +15,9 @@ date: 2016-09-05 14:15:38
 ## 开始工作了，[不是工作日的话看看有什么可玩的](#jump)
 - [邮件 - 先看看公司的邮件吧](https://outlook.office365.com/owa/)
 - [tower - 看看有人给我分配任务吗](https://tower.im/users/sign_in)
-- [蝉道 - 可能有bug,真讨厌](https://cd.cn.memebox.com/index.php?m=my&f=index)
-- [jenkins - 改完bug提交代码了要记得构建哦](https://jenkins.cn.memebox.com:8443)
-- [石墨 - 记录了内部共享文档](https://shimo.im)
-- [gitlab - 提交merge request](https://git.memebox.com)
+- [石墨文档](https://shimo.im)
 - [听云 - 记录了服务器接口和数据库的性能](https://saas.tingyun.com/web/console/console)
-- [梦网 - 客户接收短信有问题?](http://122.144.173.66:6021/emp/)
 - [betterworks - 不知道干啥用的](https://app.betterworks.com/app/splash/#/signin?next=)
-- [zabbix - 监控服务器性能](http://zabbix.memetest.com/screens.php?elementid=23)
-- [加班 - 在这里记录](https://shimo.im/spreadsheet/MHWKklGP9wETlVJN)
-- [上线规范](https://shimo.im/doc/PYgKIyA1g4srbTCG)
 
 ## 在线工具集合
 - [url解析](http://tool.chinaz.com/Tools/URLEncode.aspx)

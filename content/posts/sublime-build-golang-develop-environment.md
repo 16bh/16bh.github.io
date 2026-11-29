@@ -15,7 +15,7 @@ comments: true
 ```
 {
     "env": {
-        "GOPATH": "/Users/jim/Documents/code/go",
+        "GOPATH": "~/Documents/code/go",
         "GOROOT": "/usr/local/opt/go/libexec"
     }
 }

@@ -31,7 +31,7 @@ comments: true
 下载后解压，包含以下文件
 
 ```shell
- jim@jims-mac-mini.local  /Users/jim/Downloads/qshell-v2.1.8   ll                                                                                                                                                             18:13:40
+ user@localhost  ~/Downloads/qshell-v2.1.8   ll                                                                                                                                                             18:13:40
 total 99824
 drwxr-xr-x@   8 jim  staff      256 Oct 15 18:13 .
 drwx------+ 102 jim  staff     3264 Oct 15 17:45 ..
@@ -64,12 +64,12 @@ chmod +x qshell
 3. 可以用`buckets`和`domins`命令查看bucket和domin
 
    ```shell
-    jim@jims-mac-mini.local  /Users/jim/Downloads/qshell-v2.1.8   ./qshell buckets                                                                                                                                               17:39:51
-   2018/10/15 17:39:53 [I] Load account from /Users/jim/.qshell/account.json
+    user@localhost  ~/Downloads/qshell-v2.1.8   ./qshell buckets                                                                                                                                               17:39:51
+   2018/10/15 17:39:53 [I] Load account from ~/.qshell/account.json
    j***u
 
-    jim@jims-mac-mini.local  /Users/jim/Downloads/qshell-v2.1.8   ./qshell domains j***u                                                                                                                                        17:40:09
-   2018/10/15 17:40:13 [I] Load account from /Users/jim/.qshell/account.json
+    user@localhost  ~/Downloads/qshell-v2.1.8   ./qshell domains j***u                                                                                                                                        17:40:09
+   2018/10/15 17:40:13 [I] Load account from ~/.qshell/account.json
    ***.bkt.clouddn.com
    ```
 

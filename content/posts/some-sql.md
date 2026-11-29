@@ -22,7 +22,7 @@ tags: ["mysql"]
     ```
 3. 修改字段属性
     ```sql
-    alter table `{$installer->getTable('memebox_auth/device')}`
+    alter table `{$installer->getTable('example_module/device')}`
            modify `device_id` varchar(256);
     ```
 

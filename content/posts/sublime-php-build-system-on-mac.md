@@ -23,7 +23,7 @@ tags: ["sublime", "php"]
 
 在弹出的文件中添加如下内容：
 
-``` sublime-build /Users/jim/Library/Application Support/Sublime Text 3/Packages/User/php.sublime-build
+``` sublime-build ~/Library/Application Support/Sublime Text 3/Packages/User/php.sublime-build
 {
     "cmd": ["php", "$file"],
     "file_regex": "php$",
