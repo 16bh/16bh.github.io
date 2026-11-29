@@ -1,0 +1,75 @@
+baseURL = "https://16bh.github.io/"
+defaultContentLanguage = "zh-cn"
+title = "凡·间"
+theme = "hugo-PaperMod"
+hasCJKLanguage = true
+enableEmoji = true
+enableRobotsTXT = true
+pagination = { pagerSize = 10 }
+enableInlineShortcodes = false
+
+# 保持旧 Hexo 链接结构: /2018/10/16/slug/
+[taxonomies]
+category = "categories"
+tag = "tags"
+
+[permalinks]
+posts = "/:year/:month/:day/:filename/"
+
+[outputs]
+home = ["HTML", "RSS", "JSON"]
+
+[params]
+env = "production"
+# 站点语言（PaperMod 用 site.Language 作为 <html lang>，Hugo 默认优先 languageCode）
+# 站点语言（PaperMod 把 site.Language 写进 <html lang>；Hugo 0.158+ 只用 defaultContentLanguage，不再读取 languageCode/keywords 之类顶层键）
+title = "凡·间"
+description = "小凡的个人博客：工作所得、软件收录、读书与随笔"
+keywords = ["Blog", "Hexo", "Hugo", "IT"]
+author = "小凡"
+defaultTheme = "auto"
+ShowReadingTime = true
+ShowShareButtons = true
+ShowPostNavLinks = true
+ShowBreadCrumbs = true
+ShowCodeCopyButtons = true
+ShowWordCount = false
+ShowRssButtonInSectionTermList = true
+ShowFullTextinRSS = true
+ShowToc = false
+comments = false
+mainSections = ["posts"]
+DateFormat = "2006-01-02"
+profileMode = { enabled = false }
+
+[params.homeInfoParams]
+Title = "凡·间"
+Content = "这一切都是命运石之门的选择！"
+
+[[params.socialIcons]]
+name = "github"
+url = "https://github.com/16bh"
+
+[[params.socialIcons]]
+name = "rss"
+url = "https://16bh.github.io/index.xml"
+
+[params.assets]
+disableHLJS = false
+disableFingerprinting = true
+
+[markup]
+[markup.highlight]
+codeFences = true
+noClasses = false
+lineNos = true
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[markup.tableOfContents]
+startLevel = 2
+endLevel = 3
+
+[minify]
+minifyOutput = false
