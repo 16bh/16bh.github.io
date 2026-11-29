@@ -321,3 +321,30 @@ $installer->endSetup();
 >`core_resource`表中能找到模块的`setup`字段，但是数据库的表没有新建成功？
 
 查看数据库安装脚本的版本号与`config.xml`头部的版本号是否一致
+
+## 补充：M2 的数据库结构变化
+
+原文讲的是 Magento 中 MySQL 的用法。M2 有两处结构性变化值得知道：
+
+**1. EAV 表数量更多，但核心索引表结构变了。** M2 引入了 `*_index` 系列表（如 `catalog_product_index_price`），查询商品价格这类高频操作不再实时 join EAV 表，而是查索引表。这带来的现象是：**后台改了商品价格，前台要等 cron 跑完才变**。
+
+对应的调试手段：
+
+```bash
+bin/magento indexer:reindex catalog_product_price
+bin/magento indexer:status
+```
+
+**2. 库存表从 `cataloginventory_stock_item` 变成了 `inventory_source_item`**（MSI，2.3 起）。直接写旧表已经不会影响前台库存，必须走 MSI 的接口。
+
+另外，M2 的 SQL 日志默认不输出，要看实际执行的 SQL：
+
+```sql
+-- 打开通用日志
+set global general_log = 'ON';
+set global general_log_file = '/tmp/mysql.log';
+```
+
+或者用 `bin/magento dev:query-log:enable`（developer 模式下）。
+
+*本文整理于 2017 年，2026 年 11 月补写。*

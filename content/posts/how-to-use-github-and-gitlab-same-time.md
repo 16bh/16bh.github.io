@@ -67,3 +67,46 @@ ssh -T git@github.com
 
 然后就可以使用ssh的方式使用git平台了
 
+## 补充：`Include` 配置已经换了位置
+
+原文的做法是修改 `~/.ssh/config`，加上：
+
+```
+Host github.com
+  HostName github.com
+  User git
+  IdentityFile ~/.ssh/id_rsa_github
+```
+
+这套写法现在依然有效，是主流做法。补充三点：
+
+**1. 生成密钥时建议直接用有意义的名字并加注释。**
+
+```bash
+ssh-keygen -t ed25519 -C "github-16bh" -f ~/.ssh/id_ed25519_github
+ssh-keygen -t ed25519 -C "gitlab-work" -f ~/.ssh/id_ed25519_gitlab
+```
+
+`ed25519` 比原文用的 `rsa` 更短更快，OpenSSH 从 6.5 起支持，现在没有兼容性顾虑。
+
+**2. 两个平台加 `Host` 别名更稳。** 如果公司 GitLab 的域名和公网不同，可以直接：
+
+```
+Host github.com
+  IdentityFile ~/.ssh/id_ed25519_github
+  IdentitiesOnly yes
+
+Host gitlab.example.com
+  IdentityFile ~/.ssh/id_ed25519_gitlab
+  IdentitiesOnly yes
+```
+
+`IdentitiesOnly yes` 是关键：不加的话 SSH 会把所有密钥依次递交给服务器，`MaxAuthTries` 超限就会报 `Too many authentication failures`。
+
+**3. 验证密钥有没有被正确选中**，用 `-v` 看握手过程：
+
+```bash
+ssh -Tv git@github.com 2>&1 | grep -E "Offering|Server accepts"
+```
+
+*本文整理于 2018 年，2026 年 11 月补写。多密钥共存的核心机制没变，补充了 `IdentitiesOnly` 这个容易漏的开关。*

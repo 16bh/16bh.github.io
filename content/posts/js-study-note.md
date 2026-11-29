@@ -523,4 +523,75 @@ alert([1,2,10].sort(function(x,y){
 # 箭头函数
 # gennerator
 
+## 补充：三个空标题的正文，以及几处需要更正的结论
 
+### 闭包
+
+原文把"闭包"留成了空标题。补上最基本的用法：
+
+```js
+function counter() {
+  let n = 0;
+  return function () {
+    return ++n;
+  };
+}
+
+const c = counter();
+c(); // 1
+c(); // 2
+```
+
+关键不在"函数里返回函数"，而在于**内部函数保留了对 `n` 的引用，`n` 因此不会随外层函数返回而销毁**。
+
+在 PHP 里对应的概念更直白，用 `use` 显式捕获：
+
+```php
+$n = 0;
+$counter = function () use (&$n) {
+    return ++$n;
+};
+```
+
+差别在于：JS 自动按词法作用域捕获，PHP 必须写 `use`，而且**只有加了 `&` 才能改外部变量的值**，不加 `&` 是值拷贝。
+
+### 箭头函数
+
+```js
+const add = (a, b) => a + b;
+const obj = () => ({ name: 'x' }); // 返回对象必须套括号
+```
+
+和普通函数的区别只有两条值得记：
+
+1. **没有自己的 `this`**，取外层作用域的 `this`。这是它在回调里好用、在对象方法里不好用的原因。
+2. 没有 `arguments`、不能 `new`、没有 `prototype`。
+
+原文代码里还有一句 `if(x=y)`，这是**赋值**而不是比较，写错的话条件永远为真（除非赋了个假值）。JS 里比较一律用 `===`，不要学 PHP 用 `==` 做宽松比较。
+
+### 生成器
+
+```js
+function* idMaker() {
+  let id = 0;
+  while (true) {
+    yield id++;
+  }
+}
+
+const gen = idMaker();
+gen.next().value; // 0
+gen.next().value; // 1
+```
+
+生成器的价值是**惰性求值**：上面的函数看起来是死循环，但因为 `yield` 会挂起，不调用 `next` 就一行都不执行。
+
+PHP 从 5.5 起也有同样的语法（`yield`），写法几乎一样，这是两门语言少有的高度一致之处。
+
+### 需要更正的几处
+
+- 原文的字符串函数对照表里，"功能"这一列有几行 JS 和 PHP 写反了。以 `substr` 为例：JS 是 `str.substr(start, length)`，PHP 是 `substr($str, start, length)`，两者参数含义一致，但原文把其中一行的说明填错了位置。
+- `prinr_r` 是 `print_r` 的错字。
+- 浮点数比较那一节写的是对的：`0.1 + 0.2 !== 0.3`，正确做法是判断两者差值小于一个精度（如 `Math.abs(a - b) < Number.EPSILON`）。PHP 里同样的问题同样存在，用 `bccomp` 或 `abs($a - $b) < PHP_FLOAT_EPSILON`。
+
+*本文整理于 2016 年，2026 年 11 月补写。原文的语法对照至今仍然成立；补充的是原文留空的三个高级特性，以及几处笔误与错字。ES6 之后新增的 `let`/`const` 与模块语法本文未覆盖，那属于另一类内容。*

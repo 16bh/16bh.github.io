@@ -138,4 +138,29 @@ class Easylife_Customer_Block_Adminhtml_Customer_Grid extends Mage_Adminhtml_Blo
 }
 ```
 
+## 补充：Magento 2 里加一列的正确位置
 
+原文讲的是给后台 Grid 表格加一列。Magento 2 里这件事的做法完全不同——**不要改核心文件，用 `ui_component` 覆盖**。
+
+在模块的 `view/adminhtml/ui_component/` 下新建或修改对应的 listing xml，例如：
+
+```xml
+<columns name="sales_order_columns">
+    <column name="customer_note">
+        <argument name="data" xsi:type="array">
+            <item name="config" xsi:type="array">
+                <item name="label" xsi:type="string" translate="true">客户备注</item>
+                <item name="sortOrder" xsi:type="number">60</item>
+            </item>
+        </argument>
+    </column>
+</columns>
+```
+
+要点：
+
+- **数据来源要额外处理。** 只加列不补数据是看不到值的。如果字段来自联表，需要在对应的 `DataProvider` 里用 `addField` 补贴，或者在 collection 的 `_beforeLoad` 里 join。
+- **改完必须刷新缓存**，`ui_component` 的 xml 会被合并缓存，不刷缓存看不到变化。
+- 搜索、筛选需要单独声明 `filter` 与 `sortable`，列本身不会自动带上。
+
+*本文整理于 2018 年，2026 年 11 月补写。Magento 2 的 Grid 机制与 1 完全不同，原文的 M1 做法仅作历史参考。*

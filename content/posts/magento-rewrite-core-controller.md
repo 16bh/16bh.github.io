@@ -49,3 +49,48 @@ class Nano_App_AccountController extends Mage_Customer_AccountController
 </global>
 ```
 
+## 补充：M2 里改名了，叫 Plugin
+
+原文讲的是 M1 的控制器重写（`<rewrite>` 或复制控制器到本地代码池）。M2 里对应的是 **Plugin**，写法和思路都不同：
+
+```xml
+<!-- etc/di.xml -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Checkout\Controller\Cart\Add">
+        <plugin name="custom_add_plugin"
+                type="Vendor\Module\Plugin\Cart\AddPlugin"
+                sortOrder="10"/>
+    </type>
+</config>
+```
+
+```php
+class AddPlugin
+{
+    public function beforeExecute(\Magento\Checkout\Controller\Cart\Add $subject)
+    {
+        // 可以改参数，但不能阻止执行
+    }
+
+    public function aroundExecute($subject, callable $proceed)
+    {
+        // 可以决定是否调用 $proceed()
+        return $proceed();
+    }
+
+    public function afterExecute($subject, $result)
+    {
+        // 可以改返回值
+        return $result;
+    }
+}
+```
+
+要点：
+
+- **`before` 只能改参数，`after` 只能改返回值，`around` 才能决定是否执行原方法**。优先用前两者，`around` 会包住整个方法，性能和可读性都更差。
+- 一个类可以有多个 Plugin，靠 `sortOrder` 控制顺序。
+- **Plugin 不能拦截 `final` 方法、静态方法和 `__construct`**。
+
+*本文整理于 2017 年，2026 年 11 月补写。M1 的 rewrite 在 M2 中视为反模式。*

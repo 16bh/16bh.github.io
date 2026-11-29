@@ -197,4 +197,23 @@ ps:此处还库存有个坑，当并发量高的时候，会出现多次还库�
 
 最后，珍爱生命，远离magento
 
+## 补充：M2 里取消订单要经过 Service Contract
 
+原文分析的是 M1 里 `Order::cancel()` 的行为。M2 里不能再直接对 Model 调 `cancel()`，要走 `OrderManagementInterface`：
+
+```php
+$orderManagement = $objectManager->get(\Magento\Sales\Api\OrderManagementInterface::class);
+try {
+    $orderManagement->cancel($orderId);
+} catch (\Magento\Framework\Exception\LocalizedException $e) {
+    // 订单不能取消时会抛异常，不会静默失败
+}
+```
+
+**行为差异（这是原文最值得保留的部分）**：
+
+- 原来 `cancel()` 内部会做库存回滚与状态流转，直接调用 Model 容易绕过这些逻辑。
+- M2 的 `OrderManagement::cancel()` 会依次处理：校验状态 → 取消发票/发货 → 回滚库存 → 更新状态。**任何一步失败就中断**。
+- **并发问题仍然存在**：两个请求同时取消同一订单，理论上仍可能重复回滚。生产中应当依赖数据库锁或者业务层的幂等控制，而不是指望框架。
+
+*本文整理于 2018 年，2026 年 11 月补写。*

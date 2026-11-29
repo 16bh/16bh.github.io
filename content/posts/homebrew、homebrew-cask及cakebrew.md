@@ -81,3 +81,27 @@ brew cask install cakebrew
 ```
 效果图：
 ![](homebrew、homebrew-cask及cakebrew/app-bg.png)
+
+## 补充：这几条命令今天还成立吗
+
+这篇是 2016 年的 Homebrew 入门，基本概念没变（Formula、Tap、Cask 三层），但命令和路径有不少出入。逐条对照：
+
+| 原文写法 | 现在的情况 |
+|---|---|
+| `brew cask install xxx` | **`brew cask` 子命令 2020 年被合并**，改为 `brew install --cask xxx`（老写法仍能跑，但会提示弃用） |
+| `brew install --with-xxx` | `--with-*` 选项 2020 年从所有 Formula 里移除，现在要装带选项的版本只能自己写 Formula 或用 `brew services` 配合 |
+| `brew linkapps` | 已删除，Cask 装的 App 直接进 `/Applications`，不再需要软链 |
+| `/usr/local/bin` | **Apple Silicon 上 Homebrew 装在 `/opt/homebrew`**，`/usr/local` 只留给 Intel 或 Rosetta |
+
+另外两条现在必备、当年没有的：
+
+```bash
+brew bundle dump --file=~/Brewfile   # 把当前装机清单导出成 Brewfile
+brew bundle --file=~/Brewfile       # 换机器时一条命令复原
+```
+
+`brew bundle` 是 Homebrew 最重要的功能之一——**它把"我这台机器装了什么"变成了可版本控制的文本**，比照着一篇博客手动 `brew install` 靠谱得多。换 Mac 时先备份 Brewfile，两分钟就能把环境搬过去。
+
+最后提一句 Cakebrew：这款 GUI 已经很久没更新了，在 Apple Silicon 上偶尔会崩。想用图形界面的话，`brew bundle` + 终端已经够用。
+
+*本文整理于 2016-06，2026-11 补写。原文保留，命令以补充部分为准。*

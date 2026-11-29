@@ -51,3 +51,37 @@ laowang
 此时查看表`core_config_data`中配置项的值，跟设置的默认值一样了
 
 ![](magento-set-system-config-default-value/1468996558123.png)
+
+## 补充：M2 里默认值写在 config.xml
+
+原文讲的是给系统配置项设置默认值。M2 的做法是模块下的 `etc/config.xml`：
+
+```xml
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <vendor>
+            <general>
+                <api_key>default-value</api_key>
+            </general>
+        </vendor>
+    </default>
+</config>
+```
+
+**优先级顺序（从高到低）**：
+
+1. `app/etc/env.php` 里的覆盖值（最高，适合本地覆盖）
+2. 数据库存的值（后台保存过的）
+3. `etc/config.xml` 的默认值
+
+这个顺序解释了一个常见现象：**改了 `config.xml` 里的默认值但后台没变化**——因为后台存过一次，数据库的值优先级更高。
+
+另外，不同 scope 的默认值可以分开写：
+
+```xml
+<websites><base>...</base></websites>
+<stores><default><base>...</base></stores>
+```
+
+*本文整理于 2018 年，2026 年 11 月补写。*

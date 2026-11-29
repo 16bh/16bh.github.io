@@ -94,3 +94,28 @@ $className-> funcName(
                         $param3mayhaveaveryverylongnamelongerthen120words
                     );
 ```
+
+## 补充：PSR-2 已经不是当前标准
+
+原文整理的是 PSR-2 的典型报错。这套规则本身没错，但 2019 年 PHP-FIG 发布了 **PSR-12**，取代了 PSR-2，主要变化有：
+
+| 项目 | PSR-2 | PSR-12 |
+|---|---|---|
+| 类的左花括号 | 下一行 | 下一行（不变） |
+| 方法的左花括号 | 下一行 | 下一行（不变） |
+| `elseif` / `else` | 新行 | `} elseif (` 同一行开头，**不允许拆成两行** |
+| 多行方法签名 | 未规定 | 左括号后必须换行，每参数一行，右括号与 `)` 独占一行 |
+| `null` / `true` / `false` | 未规定 | 必须小写 |
+| `use` 语句 | 未规定 | 按字母序，每组之间空行 |
+
+实际操作上，与其背规则，不如直接跑工具：
+
+```bash
+composer require --dev squizlabs/php_codesniffer
+./vendor/bin/phpcs --standard=PSR12 app/
+./vendor/bin/phpcbf --standard=PSR12 app/   # 自动修可修的部分
+```
+
+Magento 2 项目用的是自己的标准（`Magento2`），比 PSR-12 更严格，不要直接套 PSR-12 去跑。
+
+*本文整理于 2017 年，2026 年 11 月补写。原文的 PSR-2 条目依然有效，但新项目应直接对齐 PSR-12。*

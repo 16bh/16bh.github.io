@@ -49,3 +49,26 @@ better than none
 最好用的码农记录插件
 
 需要配置防止记录文件名和项目名
+
+## 补充：这份插件清单的现状
+
+原文推荐的插件列表里，有几个今天已经不需要了：
+
+| 插件 | 现状 |
+|---|---|
+| 主题类（Material Theme 等） | 仍可用，但 PhpStorm 2023 之后内置了新的 UI 主题，装不装看个人 |
+| .env 支持 | 已内置 |
+| PHP Annotations | 已内置（2018 起） |
+| CodeGlance（右侧代码缩略图） | 已内置为 "Minimap" |
+| String Manipulation | 仍常用 |
+| Ideolog（日志高亮） | 维护缓慢，用的人少了 |
+| Key Promoter X | 仍好用，用来发现"这个操作有没有快捷键" |
+
+**2026 年更值得装的反而是一类不显眼的插件**：
+
+- **PHP Inspections (EA Extended)**：静态检查，能揪出很多 PSR 之外的逻辑问题（多余判断、可以简化的表达式）。
+- **Magento PhpStorm** 或项目自带的 Magento 插件模板：对 Magento 2 项目，官方提供的 `magento2-phpstorm-plugin` 能补上大量的魔术方法解析。
+
+一个原则：**插件能少则少**。IDE 启动慢、索引卡住，最常见的元凶就是插件装太多。
+
+*本文整理于 2018 年，2026 年 11 月补写。*

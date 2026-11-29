@@ -153,3 +153,47 @@ class Nano_App_Helper_Data extends Mage_Core_Helper_Abstract
 $userName = Mage::getStoreConfig("app_options/app_setting/user_name");
 $passWord = Mage::getStoreConfig("app_options/app_setting/pass_word");
 ```
+
+## 补充：M2 的系统配置用 `system.xml`
+
+原文讲的是给模块加系统配置项。M2 的做法：
+
+```xml
+<!-- etc/adminhtml/system.xml -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <tab id="vendor" translate="label" sortOrder="100">
+            <label>Vendor</label>
+        </tab>
+        <section id="vendor" translate="label" type="text" sortOrder="10"
+                 showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Vendor Config</label>
+            <tab>vendor</tab>
+            <group id="general" translate="label" type="text" sortOrder="10">
+                <label>General</label>
+                <field id="api_key" translate="label" type="text"
+                       sortOrder="10" showInDefault="1">
+                    <label>API Key</label>
+                    <backend_model>Magento\Config\Model\Config\Backend\Encrypted</backend_model>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
+```
+
+读配置的方式：
+
+```php
+// 不要用 getStoreConfig（已废弃）
+$this->scopeConfig->getValue('vendor/general/api_key', \Magento\Store\Model\ScopeInterface::SCOPE_STORE);
+```
+
+**三个关键点**：
+
+1. `showInDefault`/`showInWebsite`/`showInStore` 三个都为 0 时，这个字段在任何层级都看不到——这是"配置项加了却看不见"的头号原因。
+2. 敏感值（密钥、密码）务必加 `backend_model` 做加密存储。
+3. 改完需要 `bin/magento cache:flush`。
+
+*本文整理于 2018 年，2026 年 11 月补写。*

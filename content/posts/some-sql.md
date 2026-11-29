@@ -94,3 +94,24 @@ alter table `xxx`
 原文第 1 条 `select count(*) from table` 正确。提醒一下：`count(字段)` 会**跳过该字段为 NULL 的行**，两者结果不同。统计总数永远用 `count(*)`，InnoDB 会选最优索引，不是真的逐行数。
 
 *本文整理于 2016-10，语句基于当时的 MySQL 5.6/5.7。上述补充按 MySQL 8.0 书写。*
+
+原文里的 `left join` 那一条前面已经专门补过（`where` 里过滤右表会退化成内连接），这里再补两条同样常见但更隐蔽的：
+
+### `count(*)` 和 `count(字段)` 不是一回事
+
+```sql
+select count(*) from orders;          -- 行数
+select count(status) from orders;     -- status 非 null 的行数
+```
+
+差在 null 上。统计"有状态字段的记录数"时，`count(status)` 会漏掉所有 null 行，这类错误通常表现为"统计口径经常和报表对不上"。
+
+### `order by` 里用列序号是危险的
+
+```sql
+select id, name, created_at from users order by 3 desc;  -- 按 created_at 排
+```
+
+序号指的是 select 列表里的位置。**只要中间插一列、或者 `select *` 的字段顺序变了，排序就静默错掉**——不报错，只是结果不对。永远写列名。
+
+*本文整理于 2017 年，2026 年 11 月补写。*

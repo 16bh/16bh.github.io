@@ -35,3 +35,30 @@ summary: "Magento 的执行控制器不直接将数据传给试图,相反的视�
 http://blog.csdn.net/shuishui8310/article/details/5223383
 
 安装要用的key:   **magento-community/HM_DeveloperToolbar**
+
+## 补充：除了模板路径提示，还有更快的定位方式
+
+原文讲的是 Magento 1 里开启模板路径提示（Template Hints）。在 Magento 2 里这个开关的位置变了：
+
+```
+Stores → Configuration → Advanced → Developer → Debug → Enabled Template Path Hints for Storefront
+```
+
+但要先确保当前运行模式是 `developer`：
+
+```bash
+bin/magento deploy:mode:set developer
+bin/magento cache:flush
+```
+
+补充两个比路径提示更快的定位手段：
+
+**1. 命令行查模板覆盖链。** Magento 2 里模板可能被自定义主题、模块、`app/design` 多次覆盖，路径提示只会告诉你"最终用的是哪一个"。要知道"为什么是它"，用这条命令：
+
+```bash
+bin/magento dev:template-hints:enable
+```
+
+**2. 直接搜块名。** 在 `app/code` 和 `vendor` 里搜 `block name="` 加上 layout 里的名字，比在页面上点开路径提示再回头找文件快。
+
+*本文整理于 2018 年，2026 年 11 月补写。*

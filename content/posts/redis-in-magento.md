@@ -92,4 +92,50 @@ php常用的缓存工具：memcached和redis,本文讲的是在magento框架中�
  select 1
 ```
 
+## 补充：M2 里 Redis 是官方支持的缓存后端
 
+原文讲的是 Magento 用 Redis 做缓存。M2 里这件事已经是官方配置，不再是"技巧"：
+
+```bash
+<!-- app/etc/env.php -->
+```
+
+```php
+'cache' => [
+    'frontend' => [
+        'default' => [
+            'backend' => 'Magento\\Framework\\Cache\\Backend\\Redis',
+            'backend_options' => [
+                'server' => '127.0.0.1',
+                'port' => '6379',
+                'database' => '0',
+                'password' => '',
+            ],
+        ],
+        'page_cache' => [
+            'backend' => 'Magento\\Framework\\Cache\\Backend\\Redis',
+            'backend_options' => [
+                'server' => '127.0.0.1',
+                'port' => '6379',
+                'database' => '1',
+            ],
+        ],
+    ],
+],
+'session' => [
+    'save' => 'redis',
+    'redis' => [
+        'host' => '127.0.0.1',
+        'port' => '6379',
+        'database' => '2',
+    ],
+],
+```
+
+**三个实践要点**：
+
+1. **cache、page_cache、session 用不同的 database**，否则 `cache:flush` 会把登录状态也清掉。
+2. **`page_cache` 才是 FPC（整页缓存）**，只配 `default` 不配 `page_cache`，等于缓存没生效。
+3. Redis 要做内存上限与淘汰策略配置，`maxmemory-policy` 建议 `allkeys-lru`，否则容易被打满导致写入失败。
+
+*本文整理于 2017 年，2026 年 11 月补写。*

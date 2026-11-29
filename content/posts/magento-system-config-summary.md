@@ -240,3 +240,26 @@ public function saveAction()
 ```
 然后就可以在`Cron/Model/Observers.php`文件的`doSomethingAfterCronSave`方法中执行你想要的操作了
 
+## 补充：配置项的读取优先级与调试方法
+
+原文汇总了 Magento 系统配置的常见位置。补两个实用的排错手段：
+
+**1. 用命令行看某个配置项在各种 scope 下生效的值：**
+
+```bash
+bin/magento config:show web/unsecure/base_url
+```
+
+它显示的是**当前生效值**（合并了 env.php、数据库与默认值），比在后台翻页快。
+
+**2. 修改配置的优先级从高到低**：`env.php` → 数据库（后台保存的）→ `etc/config.xml`。所以"后台看到的值和代码里读到的值不一致"，先怀疑 `env.php` 被覆盖过。
+
+**3. `config:set` 可以带 scope：**
+
+```bash
+bin/magento config:set --scope=stores --scope-code=default web/unsecure/base_url https://example.com/
+```
+
+漏掉 `--scope` 时默认写到 default 层级，多站点项目里这是常见错误。
+
+*本文整理于 2018 年，2026 年 11 月补写。*

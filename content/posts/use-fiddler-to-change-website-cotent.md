@@ -84,3 +84,19 @@ A区域中显示了页面在刷新后发起的所有的请求，我们在其中�
 页面的显示结果为：
 <img src="use-fiddler-to-change-website-cotent/1467901544378.png" width="385"/>
 
+## 补充：Fiddler 现在只有 Windows 版
+
+原文讲的是用 Fiddler 的 AutoResponder 改页面内容做调试。这条思路今天依然有用，但有两点变化：
+
+**1. Fiddler 从 4.x 之后只出 Windows 版**，Mac 上要用 Fiddler Everywhere（商业授权，个人免费版功能受限）。Mac 上更常见的替代是 **Charles**（本站有单独一篇）或者 **Proxyman**。
+
+**2. 更推荐的做法是用浏览器自带的覆盖功能。** Chrome/Edge 的 DevTools 里有：
+
+- `Sources → Overrides`：把线上文件映射到本地副本，改完刷新即生效，**不用装代理**。
+- `Network → 右键请求 → Override content`：单次请求的响应改写。
+
+代理工具改内容的优势是**能覆盖 App 和终端的请求**，浏览器覆盖只能覆盖浏览器自己发的。所以选哪个取决于调试对象，而不是工具强弱。
+
+**3. AutoResponder 的规则要写 `regex:` 前缀**才能用正则匹配，否则是前缀匹配。这个细节原文没写，踩过的人不少。
+
+*本文整理于 2017 年，2026 年 11 月补写。*

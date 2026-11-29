@@ -84,3 +84,37 @@ public function getStreet($line=0)
     }
 }
 ```
+
+## 补充：M2 的读取方式
+
+原文讲的是 M1 里通过订单拿到地址数据。M2 里订单与地址的关联是：
+
+```php
+$order = $this->orderRepository->get($orderId);
+
+foreach ($order->getAddresses() as $address) {
+    // address_type: 'billing' | 'shipping'
+    $type = $address->getAddressType();
+    $street = $address->getStreet();   // 返回值是数组，不是字符串
+    $city = $address->getCity();
+    $postcode = $address->getPostcode();
+}
+```
+
+容易踩的两个坑：
+
+1. **`getStreet()` 返回数组**（多行地址），直接当字符串用会报 `Array to string conversion`。
+2. **`getData('billing_address')` 拿不到东西**。M2 的 `Order` 对象默认不加载地址对象，必须先 `getAddresses()` 或者用 Repository 显式加载。这是从 M1 迁过来最容易翻车的一处。
+
+获取 billing 地址的另一种写法：
+
+```php
+if ($order instanceof \Magento\Sales\Api\Data\OrderAddressInterface) {
+    // ...
+}
+$billing = $order->getBillingAddress();
+```
+
+但 `getBillingAddress()` 在部分场景（如纯 API 加载的实例）返回 null，所以用 `getAddresses()` 遍历更稳妥。
+
+*本文整理于 2017 年，2026 年 11 月补写。*

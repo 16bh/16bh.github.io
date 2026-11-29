@@ -30,3 +30,27 @@ Yes. Just as the error said, in HTML, attributes are #PCDATA meaning they're par
 >Keep this point in mind; if you're not escaping & to &amp;, it's bad enough for data that you create (where the code could very well be invalid), you might also not be escaping tag delimiters, which is a huge problem for user-submitted data, which could very well lead to HTML and script injection, cookie stealing and other exploits.
 
 >Please just escape your code. It will save you a lot of trouble in the future.
+
+## 补充：这个错误的本质是"裸的 &"
+
+原文讲的是 XML 里的 `Unescaped or nonterminated character entity reference`。这个报错只有一种根因：**正文里出现了 `&`，但不是合法实体（`&amp;`、`&lt;` 这种）的开头**。
+
+最常见的三种场景：
+
+1. **URL 里的参数没转义**：`<link>https://example.com/?a=1&b=2</link>` —— 这里的 `&b` 会被当成实体开头。
+2. **手写 `&` 又忘了分号**：`&nbsp` 少了 `;`。
+3. **中文标点被误输入**：全角 `＆` 其实没问题，但复制粘贴时常混进半角。
+
+修法就是转义成 `&amp;`。命令行快速定位：
+
+```bash
+xmllint --noout 文件.xml
+```
+
+会直接给出**行号**，比在浏览器里看一片红快得多。批量检查一个目录：
+
+```bash
+find . -name "*.xml" -exec xmllint --noout {} \;
+```
+
+*本文整理于 2017 年，2026 年 11 月补写。*

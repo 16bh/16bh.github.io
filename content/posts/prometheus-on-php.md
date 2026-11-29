@@ -177,3 +177,19 @@ $histogram = $registry->getOrRegisterHistogram('test', 'some_histogram', 'it obs
 $histogram->observe(3.5, ['blue']);
 ```
 
+## 补充：Prometheus 拉取模型的那几个坑
+
+原文讲的是给 PHP 应用接 Prometheus。PHP-FPM 这种请求模型的特殊性，决定了几个必须知道的前提：
+
+**1. 用 Pull 模型就必须有个常驻的 endpoint。** PHP-FPM 每次请求独立，指标无法在进程内累积，所以业内的做法是：
+
+- 写进 **Redis**，暴露 endpoint 时从 Redis 汇总（`prometheus/client_php` 官方库支持 Redis 存储适配器）。
+- 或者用 **pushgateway** 反向推送，但 pushgateway 只适合批处理，不适合高频 Web 请求。
+
+**2. 拉取间隔短于请求量时，指标会"抖"。** 如果拉取时刚好没有请求，counter 不会减少（counter 是累计值），但直方图的桶分布会出现毛刺。
+
+**3. 别把高基数标签写进去。** 把 `user_id`、`url`（带参数的那种）当 label，会导致 Prometheus 内存爆炸。这是 Prometheus 最常见的生产事故，叫 **cardinality explosion**。
+
+判断标准：**任何 label 的取值集合超过几十个，就该警惕**。路径类标签要先归一化（把 `/order/12345` 变成 `/order/{id}`）。
+
+*本文整理于 2018 年，2026 年 11 月补写。*

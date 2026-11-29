@@ -64,3 +64,27 @@ vim .git/config
 
 第四步，【数据库】，填写数据库信息后，点`continue`，安装完成
 （这里比较简单，故略去）
+
+## 补充：Magento 2 的安装已经完全不是这套流程
+
+原文装的是 Magento 1。Magento 1 已于 2020 年 6 月停止官方支持，**现在新项目不存在装 M1 的场景**。
+
+Magento 2 的安装流程（Composer 方式）：
+
+```bash
+composer create-project --repository-url=https://repo.magento.com/ magento/project-community-edition=2.4.7 .
+bin/magento setup:install \
+  --base-url=http://magento.local/ \
+  --db-host=127.0.0.1 --db-name=magento --db-user=magento --db-password=*** \
+  --admin-firstname=Admin --admin-lastname=User \
+  --admin-email=admin@example.com --admin-user=admin --admin-password=***
+```
+
+几个原文没提但必需的：
+
+- **`repo.magento.com` 需要认证**，要在 `~/.composer/auth.json` 里放 Commerce Marketplace 的 public/private key。
+- **PHP 扩展要求**：`bcmath`、`ctype`、`curl`、`dom`、`gd`、`intl`、`mbstring`、`openssl`、`pdo_mysql`、`simplexml`、`soap`、`xsl`、`zip`，缺一个就装不上。
+- **Elasticsearch/OpenSearch 是硬依赖**，2.4 起没有它连安装都过不去。
+- 装完一定要 `bin/magento deploy:mode:set developer`，否则改模板看不到效果。
+
+*本文整理于 2016 年，2026 年 11 月补写。Magento 1 已停止支持，原文作为历史记录保留；如需了解 M2 安装，以本文补充的流程为准。*

@@ -75,3 +75,42 @@ summary: "模块是magento的基本功能单位 因为业务的需求而新增�
 <img src="how-to-add-module-in-magento/1467908876033.png"/>
 
 如果能在列表中找到刚建立的模块 `Tecent_App`,那么就说明模块新建成功了
+
+## 补充：M2 的模块结构对照
+
+原文是 Magento 1 的模块创建流程。Magento 2 的目录结构和声明方式都变了，对照如下：
+
+| 用途 | M1 | M2 |
+|---|---|---|
+| 模块声明 | `app/etc/modules/Vendor_Module.xml` | `app/code/Vendor/Module/registration.php` + `etc/module.xml` |
+| 依赖声明 | `etc/modules/Vendor_Module.xml` | `etc/module.xml` 里的 `<sequence>` |
+| 路由 | `etc/config.xml` 的 `<routers>` | `etc/frontend/routes.xml` |
+| 布局 | `app/design/.../layout/*.xml` | `view/frontend/layout/*.xml` |
+| 控制器 | `controllers/XxxController.php` | `Controller/Xxx/Index.php` |
+
+M2 的最小骨架：
+
+```php
+// registration.php
+\Magento\Framework\Component\ComponentRegistrar::register(
+    \Magento\Framework\Component\ComponentRegistrar::MODULE,
+    'Vendor_Module',
+    __DIR__
+);
+```
+
+```xml
+<!-- etc/module.xml -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
+    <module name="Vendor_Module">
+        <sequence>
+            <module name="Magento_Catalog"/>
+        </sequence>
+    </module>
+</config>
+```
+
+M2 用 `Vendor_Module` 下划线命名，但目录是 `Vendor/Module`，**这个下划线与斜杠的对应关系是新手最常犯的错**。另外改完一定要 `bin/magento setup:upgrade` 才会生效。
+
+*本文整理于 2017 年，2026 年 11 月补写。*

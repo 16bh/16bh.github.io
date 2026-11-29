@@ -171,3 +171,25 @@ protected function _afterSave()
 
 
 最后，真爱生命，远离magento
+
+## 补充：M2 的 save 是 Repository 的事
+
+原文拆解的是 M1 `Order` 的 `save()` 做了什么。M2 里对应的入口是：
+
+```php
+$this->orderRepository->save($order);
+```
+
+**关键区别**：
+
+| 行为 | M1 `Model::save()` | M2 `Repository::save()` |
+|---|---|---|
+| 事件 | 自动触发 `_beforeSave`、`_afterSave` | 不再有这两个魔术方法，改为 dispatch 领域事件 |
+| 校验 | 由 Model 自己管 | 由 Repository 在保存前校验并抛异常 |
+| 索引 | 不涉及 | 触发对应的 indexer 标记为"需重算" |
+
+最容易踩的坑：**`save()` 抛出的异常类型变了**。M1 时期 `save()` 失败往往返回 false，M2 里会抛 `CouldNotSaveException`。原来写 `if (!$order->save())` 的代码，在 M2 里会直接崩。
+
+另外，**M2 的 `save()` 不会自动重算索引**，只是把 indexer 标脏，价格和库存要等 cron 或手动 `indexer:reindex` 才更新。
+
+*本文整理于 2018 年，2026 年 11 月补写。*

@@ -107,3 +107,15 @@ ShowToc: true
 - [一个合格的程序员应该读过哪些书](http://justjavac.com/other/2012/05/15/qualified-programmer-should-read-what-books.html)
 - [亚马逊发布2017年「年中图书排行榜」，你错过这些好书了吗？](https://mp.weixin.qq.com/s?__biz=MzAwOTEzMTkzNw==&mid=2663317800&idx=1&sn=94d9b33cd10b3b4583c575cc6b92784c&chksm=802fe3e6b7586af098f249fa918f69d38e094fab0a67507a72ad45016af7ab356138cb23bca1&scene=0&key=edbc4bce6a6454e85f600b7226992889819a89ac457f62a882e806d0e02863b0c1c0d4417e7ed0646b21f141b1f0946e7b268b1f3b210295b42df4d4822129424087796c6f176383a7a0de56c0b39685&ascene=0&uin=MTEwMTU2ODg0MQ%3D%3D&devicetype=iMac+Macmini7%2C1+OSX+OSX+10.12.5+build(16F73)&version=12020810&nettype=WIFI&fontScale=100&pass_ticket=rv0%2BqdK7p3KYwRpkx7OD6umvDwQE8y%2BHU37tvE92RVIUiI7QwLnMlQbXVbqM75ra)
 - [有什么适合碎片时间看的计算机基础书籍推荐？](https://www.zhihu.com/question/43605497)
+
+## 补充：为什么把建号前的书单单独列出来
+
+这篇记录的是 2017 年之前读过的书。放在今天看，它的作用不是"推荐书"，而是给后面每年的阅读总结提供一个基线：能看出哪些题材是会一直读下去的，哪些只是一阵子。
+
+几个可以留意的观察点：
+
+- **题材集中度**。这个阶段的阅读在大类上比 2017 年更散，说明当时的选书没有形成稳定的偏好路径，更多是碰到什么读什么。
+- **技术书的比例很低**。这和当时的职业阶段一致：技术积累主要在项目里完成，而不是靠读书。
+- **重读比例**。文中如果有条目是读过第二遍的，那些往往是真正对味口的，比"最喜欢"的自评可靠。
+
+*本文整理于 2017 年之前，2026 年 11 月补写。原有的书目与短评保持原样。*
