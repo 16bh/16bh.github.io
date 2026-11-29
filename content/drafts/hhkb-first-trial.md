@@ -6,7 +6,6 @@ ShowToc: true
 comments: true
 ---
 
-<img src="http://o9xbyqajf.bkt.clouddn.com/20170817150294391984465.jpg" width="492" height="297"/>
 
 
 

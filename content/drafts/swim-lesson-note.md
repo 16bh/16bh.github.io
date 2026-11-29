@@ -6,7 +6,6 @@ ShowToc: true
 comments: true
 ---
 
-![20170721150060414881033.png](http://o9xbyqajf.bkt.clouddn.com/20170721150060414881033.png)
 
 
 炎炎夏日，学个游泳再好不过了,这篇文章记录学游泳时候的经验，以后教人用

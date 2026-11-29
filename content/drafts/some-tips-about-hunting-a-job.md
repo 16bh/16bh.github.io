@@ -6,7 +6,6 @@ ShowToc: true
 comments: true
 ---
 
-![20170721150060418621462.png](http://o9xbyqajf.bkt.clouddn.com/20170721150060418621462.png)
 (图片来源：[pixabay](https://pixabay.com/zh/))
 
 上个月花了20多天的时间找工作

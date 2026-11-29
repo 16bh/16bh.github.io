@@ -6,7 +6,6 @@ ShowToc: true
 comments: true
 ---
 
-<img src="http://o9xbyqajf.bkt.clouddn.com/20170731150149640472260.png" width="492" height="297"/>
 
 对数据库的一些思考
 

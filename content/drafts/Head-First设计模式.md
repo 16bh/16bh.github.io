@@ -6,7 +6,6 @@ tags: ["架构", "读书"]
 comments: true
 ---
 
-![20170406149146133941116.png](http://o9xbyqajf.bkt.clouddn.com/20170406149146133941116.png)
 
 << Head First 设计模式 >>阅读笔记
 
