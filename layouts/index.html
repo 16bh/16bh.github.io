@@ -6,11 +6,6 @@
 {{- $pages = site.RegularPages }}
 {{- end }}
 
-<header class="page-header">
-  <h1>{{ site.Params.homeInfoParams.Title }}</h1>
-  {{- with site.Params.homeInfoParams.Content }}<div class="post-description">{{ . }}</div>{{ end }}
-</header>
-
 <nav class="archive-nav" aria-label="按年份筛选">
   {{- range $pages.GroupByPublishDate "2006" }}
   {{- if ne .Key "0001" }}
