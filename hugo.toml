@@ -66,8 +66,9 @@ ShowCodeCopyButtons = true
 ShowWordCount = true
 ShowRssButtonInSectionTermList = false
 ShowFullTextinRSS = true
-# 站内文章都不长，默认不自动展开目录
+# 目录按文章用 ShowToc 单独开启；开启后详情页默认展开
 ShowToc = false
+TocOpen = true
 comments = false
 mainSections = ["posts"]
 DateFormat = "2006-01-02"
